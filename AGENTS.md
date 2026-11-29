@@ -177,8 +177,11 @@ Turborepo runs the tasks and skips the ones whose files did not change.
 | ------ | --------------------------------------------------------------------- |
 | `lint` | Biome over our own code. `npm run format` fixes what it can.          |
 | `test` | The repo's checks, and the `test` script of every extension           |
-| `scan` | SkillSpector over every skill; needs `uvx`                            |
 | `docs` | Builds the site into `site/`; needs `uvx`                             |
+
+`npm run scan` runs SkillSpector over every skill and needs `uvx`. It is slow,
+so it is not part of `check`: the Scan workflow runs it every Monday, and a
+failed run is the warning to look at. Run it yourself after adding a skill.
 
 Each folder in `extensions/` is an npm workspace. To give an extension its own
 tests, add a `test` script to its `package.json`; nothing else needs wiring.
