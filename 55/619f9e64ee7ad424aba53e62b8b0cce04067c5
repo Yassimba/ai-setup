@@ -1,0 +1,167 @@
+.github/skillspector-baseline.yaml
+  s_32fe00931bdc1f::t_e8777238ce3cb1 13-90
+.github/workflows/ci.yml
+  s_32fe00931bdc1f::t_69b3c1ee425fdc 11-14,18,21-30,33-50
+.gitignore
+  s_32fe00931bdc1f::t_d74d66c14e033d 4-5
+biome.json
+  s_32fe00931bdc1f::t_257bbc90d2b007 1-24
+docs/index.md
+  s_554f0f11a6ef79::t_a675142ff05b2e 1
+extensions/loom-banner/.claude-plugin/plugin.json
+  s_4a1beaabdffc9a::t_257dbc78dca9f3 1-6
+extensions/loom-banner/hooks/hooks.json
+  s_4a1beaabdffc9a::t_f71a7abdb69a88 1
+extensions/loom-banner/src/update.ts
+  s_4a1beaabdffc9a::t_caf5a80ab02b94 1-16
+extensions/loom-banner/tsconfig.json
+  s_4a1beaabdffc9a::t_72c4a501cf0e38 1-3
+extensions/loom-mermaid/hooks/register.tsx
+  s_554f0f11a6ef79::t_d0dc67a1e70ca8 28,37,45,106
+extensions/loom-mermaid/package.json
+  s_554f0f11a6ef79::t_19be0bab3cc3d4 7-16,22-32
+extensions/loom-mermaid/src/fences.ts
+  s_32fe00931bdc1f::t_ca9face91ada7d 34
+extensions/loom-mermaid/src/shared.ts
+  s_554f0f11a6ef79::t_17ce2b084c5547 21,97-98
+extensions/loom-mermaid/src/streaming.ts
+  s_554f0f11a6ef79::t_1b9f82a85f0953 22
+extensions/pi-fast/LICENSE
+  s_4a1beaabdffc9a::t_31c7b030549501 1-21
+extensions/pi-fast/README.md
+  s_4a1beaabdffc9a::t_8906b8ff50ab3c 1-122
+extensions/pi-fast/package.json
+  s_32fe00931bdc1f::t_5b211a003e6496 1-39
+extensions/pi-fast/tests/footer.test.mjs
+  s_32fe00931bdc1f::t_c4e8cbc433a5e1 1-185
+hosts/opencode-tui.ts
+  s_32fe00931bdc1f::t_e773a82b39aa6c 1-12,16,26,28-41
+hosts/opencode.ts
+  s_32fe00931bdc1f::t_3b80bcfd6e625e 13-26,32,41-44,49,54-55,58-60,65,71-72,74
+hosts/pi.ts
+  s_32fe00931bdc1f::t_862f1c875fd1a8 3-4,7,12-13,18-41,43
+hosts/roles.ts
+  s_32fe00931bdc1f::t_30015265fcb4c2 6
+renovate.json
+  s_32fe00931bdc1f::t_6466481057cb49 11,15,17-19,22,24-26
+scripts/check.mjs
+  s_554f0f11a6ef79::t_69553812af1316 4,15-18
+skills/code-review/SKILL.md
+  s_e7a28998dfb204::t_b1953682a5accf 1-89
+skills/code-review/agents/openai.yaml
+  s_e7a28998dfb204::t_1b0a77576fc5c2 1-3
+skills/codebase-design/DEEPENING.md
+  s_e7a28998dfb204::t_2d57dbb9af3985 1-37
+skills/codebase-design/DESIGN-IT-TWICE.md
+  s_e7a28998dfb204::t_f19881bd2bc181 1-44
+skills/codebase-design/SKILL.md
+  s_e7a28998dfb204::t_3c75b761b7200e 1-114
+skills/codebase-design/agents/openai.yaml
+  s_e7a28998dfb204::t_32db8a720d4c28 1-3
+skills/diagnosing-bugs/SKILL.md
+  s_e7a28998dfb204::t_5a4ee2a422eee4 1-138
+skills/diagnosing-bugs/agents/openai.yaml
+  s_e7a28998dfb204::t_4bd45ffdfe945a 1-3
+skills/diagnosing-bugs/scripts/hitl-loop.template.sh
+  s_e7a28998dfb204::t_0c18d0bd16b548 1-44
+skills/domain-modeling/ADR-FORMAT.md
+  s_e7a28998dfb204::t_8a5f69185da865 1-47
+skills/domain-modeling/GLOSSARY-FORMAT.md
+  s_e7a28998dfb204::t_9390c7bf2230b1 1-61
+skills/domain-modeling/SKILL.md
+  s_e7a28998dfb204::t_aee64ac8610504 1-74
+skills/domain-modeling/agents/openai.yaml
+  s_e7a28998dfb204::t_700827ed053c6d 1-3
+skills/grill-me/SKILL.md
+  s_e7a28998dfb204::t_c40ec03a8f9595 1-7
+skills/grill-me/agents/openai.yaml
+  s_e7a28998dfb204::t_30dbc3d715a4ee 1-5
+skills/grilling/SKILL.md
+  s_e7a28998dfb204::t_de3c730f968434 1-30
+skills/grilling/agents/openai.yaml
+  s_e7a28998dfb204::t_b015253aa7fb27 1-3
+skills/handoff/SKILL.md
+  s_e7a28998dfb204::t_126d55d8e77718 1-16
+skills/handoff/agents/openai.yaml
+  s_e7a28998dfb204::t_08f1163bcd7087 1-5
+skills/i-have-adhd/SKILL.md
+  s_32fe00931bdc1f::t_8c564ebf5b9582 1-142
+skills/i-have-adhd/agents/gemini.toml
+  s_32fe00931bdc1f::t_7a1438020eab8b 1-24
+skills/i-have-adhd/agents/openai.yaml
+  s_32fe00931bdc1f::t_06a0d7f9d71974 1-7
+skills/improve-codebase-architecture/HTML-REPORT.md
+  s_e7a28998dfb204::t_1c66fc0a85d162 1-123
+skills/improve-codebase-architecture/SKILL.md
+  s_e7a28998dfb204::t_776d39195e49bc 1-71
+skills/improve-codebase-architecture/agents/openai.yaml
+  s_e7a28998dfb204::t_55839ed62c50a6 1-5
+skills/prototype/LOGIC.md
+  s_e7a28998dfb204::t_ed8c278abe4e4c 1-67
+skills/prototype/SKILL.md
+  s_e7a28998dfb204::t_a5cb447ad188d4 1-26
+skills/prototype/UI.md
+  s_e7a28998dfb204::t_921d464345c4ab 1-112
+skills/prototype/agents/openai.yaml
+  s_e7a28998dfb204::t_e24aebb5a768d6 1-3
+skills/research/SKILL.md
+  s_e7a28998dfb204::t_e8d4ddc19e7fd0 1-12
+skills/research/agents/openai.yaml
+  s_e7a28998dfb204::t_606706de1a2088 1-3
+skills/to-spec/SKILL.md
+  s_e7a28998dfb204::t_1955cec51b7cea 1-75
+skills/to-spec/agents/openai.yaml
+  s_e7a28998dfb204::t_b4ab769250b9f3 1-5
+skills/to-tickets/SKILL.md
+  s_e7a28998dfb204::t_4b4d786e85fac5 1-105
+skills/to-tickets/agents/openai.yaml
+  s_e7a28998dfb204::t_27219b7ba8a173 1-5
+skills/wayfinder/SKILL.md
+  s_e7a28998dfb204::t_a4985f7155a10a 1-128
+skills/wayfinder/agents/openai.yaml
+  s_e7a28998dfb204::t_acc1f5ed4641e6 1-5
+turbo.json
+  s_32fe00931bdc1f::t_c85c5389e5e19f 1-17
+zensical.toml
+  s_32fe00931bdc1f::t_1b5a8a8468c52b 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "55619f9e64ee7ad424aba53e62b8b0cce04067c5",
+  "prompts": {},
+  "sessions": {
+    "s_32fe00931bdc1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf728710-e7d5-4f9e-9b21-37820d9b8bc9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_4a1beaabdffc9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7678fb5f-5eea-4eab-a43c-8e2e9cf234d9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_554f0f11a6ef79": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "15e1ffe6-cd89-4267-b46d-478d25ae6d21",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_e7a28998dfb204": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59cf084a-7b92-445c-956e-e15b2c75f8ac",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
