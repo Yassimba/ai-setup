@@ -1,0 +1,1097 @@
+skills/blueprint/SKILL.md
+  s_b2c89a36dceba8::t_aabc4a7dedcd0e 1-21
+skills/explain-simply/SKILL.md
+  s_b2c89a36dceba8::t_fc9a0c7ec8fc86 1-86
+skills/security-review/SKILL.md
+  s_b2c89a36dceba8::t_72fa7860e8522f 1-511
+skills/update-docstrings/SKILL.md
+  s_b2c89a36dceba8::t_668aac59b2f28e 1-42
+.changeset/pi-fast-no-settings.md
+  s_4a1beaabdffc9a::t_c7bb6f58ac74dc 1-5
+README.md
+  s_4a1beaabdffc9a::t_793f14b7bfc40c 120-121,127-134,141-143,169
+extensions/loom-banner/hooks/register.tsx
+  s_83b007213db947::t_851912823b3737 42,45-46,48
+extensions/loom-banner/pi.ts
+  s_4a1beaabdffc9a::t_1e5ec0c23bf880 8
+extensions/loom-banner/src/logo.ts
+  s_4a1beaabdffc9a::t_106ef1dc277b80 1-3,17
+extensions/loom-banner/src/update.ts
+  s_4a1beaabdffc9a::t_f486a940822792 3-4,6,8
+extensions/loom-banner/tests/update.test.mjs
+  s_4a1beaabdffc9a::t_a2eb821966af90 6,9,13-14,18
+extensions/loom-mermaid/hooks/register.tsx
+  s_4a1beaabdffc9a::t_1ee0a88d3968ac 8,17-27,29,51-52,61-74,84,88,90,94,103,120,142,145
+extensions/loom-mermaid/pi.ts
+  s_4a1beaabdffc9a::t_6d63f91cbcab9b 15
+extensions/loom-mermaid/src/fences.ts
+  s_4a1beaabdffc9a::t_09f39a365b9b75 20-22,26,28-29,34-35,70-72
+extensions/loom-mermaid/src/shared.ts
+  s_4a1beaabdffc9a::t_881afed576dc0c 23,28,30-31,37-38,50-54,57
+extensions/loom-mermaid/src/streaming.ts
+  s_4a1beaabdffc9a::t_74101699a8cfdc 3-7,11
+extensions/pi-fast/README.md
+  s_4a1beaabdffc9a::t_de42be44e8a201 3,13,19,21,23,25,29,31,33,35,37-39
+extensions/pi-fast/package.json
+  s_4a1beaabdffc9a::t_a70b5ad6b835c7 16,35
+extensions/pi-fast/pi.ts
+  s_4a1beaabdffc9a::t_7c38d34f2307c8 1,3-5,7-9,11-14,17-18,20-21,23,27-32,36-43,46,48
+extensions/pi-fast/tests/extension.test.mjs
+  s_83b007213db947::t_8ea138d04eb683 2-3,5-6,8,10-12,14-16,18-26,29-84
+hosts/opencode-tui.ts
+  s_4a1beaabdffc9a::t_fe87b1723b2181 13-28,43
+hosts/opencode.ts
+  s_4a1beaabdffc9a::t_92d838821df32c 77,80
+scripts/update-skills.mjs
+  s_4a1beaabdffc9a::t_1337f9402a34d2 11-12
+skills/bdd/README.md
+  s_e7a28998dfb204::t_6293648e51d8bf 1-56
+skills/bdd/SKILL.md
+  s_e7a28998dfb204::t_41e34d019dca4f 1-41
+skills/bdd/references/behave.md
+  s_e7a28998dfb204::t_79095632c1ebee 1-91
+skills/bdd/references/gherkin.md
+  s_e7a28998dfb204::t_e92475fa3174d4 1-123
+skills/bdd/references/practice.md
+  s_e7a28998dfb204::t_bf366abff0a44f 1-68
+skills/bdd/references/pytest-bdd.md
+  s_e7a28998dfb204::t_b273a19e302bc5 1-109
+skills/commit/SKILL.md
+  s_e7a28998dfb204::t_7e8514a7cae3d1 1-143
+skills/confluence-export/SKILL.md
+  s_afacaf037bcdf2::t_c4cdf6c7e2a3f4 1-112
+skills/confluence-export/scripts/search.py
+  s_e7a28998dfb204::t_e56cda4f7e3b37 1-146
+skills/datadog/LICENSE
+  s_e7a28998dfb204::t_d546933ef4a064 1-183
+skills/datadog/NOTICE
+  s_e7a28998dfb204::t_ec28be66fa774a 1-4
+skills/datadog/SKILL.md
+  s_afacaf037bcdf2::t_b7196ee4c7ebe6 1-40
+skills/datadog/references/apm.md
+  s_e7a28998dfb204::t_f5e128301de2d1 1-195
+skills/datadog/references/cli.md
+  s_e7a28998dfb204::t_e575d1277440a0 1-315
+skills/datadog/references/debugger.md
+  s_e7a28998dfb204::t_028fc7900a444e 1-286
+skills/datadog/references/docs.md
+  s_e7a28998dfb204::t_e4735836b9d44a 1-64
+skills/datadog/references/logs.md
+  s_e7a28998dfb204::t_7c7f7c4077b433 1-189
+skills/datadog/references/monitors.md
+  s_e7a28998dfb204::t_1fbe10fbde3b37 1-172
+skills/diagram-design/SKILL.md
+  s_4a1beaabdffc9a::t_9c206aacafd9b2 1-387
+skills/diagram-design/assets/example-arc-diagram-dark.html
+  s_4a1beaabdffc9a::t_3ebdb97b7d1c60 1-111
+skills/diagram-design/assets/example-arc-diagram-full.html
+  s_4a1beaabdffc9a::t_6558626144c8fd 1-143
+skills/diagram-design/assets/example-arc-diagram.html
+  s_4a1beaabdffc9a::t_d2581088242f77 1-111
+skills/diagram-design/assets/example-architecture-containment-dark.html
+  s_4a1beaabdffc9a::t_07dbe08db72b9f 1-205
+skills/diagram-design/assets/example-architecture-containment-full.html
+  s_4a1beaabdffc9a::t_c393472768a627 1-224
+skills/diagram-design/assets/example-architecture-containment.html
+  s_4a1beaabdffc9a::t_deae0078416c21 1-205
+skills/diagram-design/assets/example-architecture-dark.html
+  s_4a1beaabdffc9a::t_5ab90fec64b3fc 1-182
+skills/diagram-design/assets/example-architecture-delta-dark.html
+  s_4a1beaabdffc9a::t_9270a0b93e1d47 1-193
+skills/diagram-design/assets/example-architecture-delta-full.html
+  s_4a1beaabdffc9a::t_45885ca1eb0e78 1-210
+skills/diagram-design/assets/example-architecture-delta.html
+  s_4a1beaabdffc9a::t_b443c18e4b3578 1-193
+skills/diagram-design/assets/example-architecture-full.html
+  s_4a1beaabdffc9a::t_7e12192f21f8a5 1-194
+skills/diagram-design/assets/example-architecture.html
+  s_4a1beaabdffc9a::t_3ee9ef96c3a341 1-183
+skills/diagram-design/assets/example-axonometric-plan-campus-animated.html
+  s_4a1beaabdffc9a::t_2428e0f8670a16 1-442
+skills/diagram-design/assets/example-axonometric-plan-campus-dark.html
+  s_4a1beaabdffc9a::t_023996e251ad12 1-108
+skills/diagram-design/assets/example-axonometric-plan-campus-full.html
+  s_4a1beaabdffc9a::t_2aa603f41b99c7 1-107
+skills/diagram-design/assets/example-axonometric-plan-campus.html
+  s_4a1beaabdffc9a::t_c427815de22cd1 1-108
+skills/diagram-design/assets/example-axonometric-plan-coffee-shop-animated.html
+  s_4a1beaabdffc9a::t_e9a190ad72c4b0 1-448
+skills/diagram-design/assets/example-axonometric-plan-coffee-shop-dark.html
+  s_4a1beaabdffc9a::t_1a12a64e2d52c1 1-121
+skills/diagram-design/assets/example-axonometric-plan-coffee-shop-full.html
+  s_4a1beaabdffc9a::t_209cdf5e42ed36 1-120
+skills/diagram-design/assets/example-axonometric-plan-coffee-shop.html
+  s_4a1beaabdffc9a::t_c4f4c9656c279c 1-121
+skills/diagram-design/assets/example-axonometric-plan-dark.html
+  s_4a1beaabdffc9a::t_0df9f132281d75 1-114
+skills/diagram-design/assets/example-axonometric-plan-full.html
+  s_4a1beaabdffc9a::t_c7e41927b5a2e6 1-113
+skills/diagram-design/assets/example-axonometric-plan-warehouse-animated.html
+  s_4a1beaabdffc9a::t_011472a04126dd 1-448
+skills/diagram-design/assets/example-axonometric-plan-warehouse-dark.html
+  s_4a1beaabdffc9a::t_474b34bbdbedb5 1-127
+skills/diagram-design/assets/example-axonometric-plan-warehouse-full.html
+  s_4a1beaabdffc9a::t_e0371a646c4576 1-126
+skills/diagram-design/assets/example-axonometric-plan-warehouse.html
+  s_4a1beaabdffc9a::t_fec80e3d7a20a5 1-127
+skills/diagram-design/assets/example-axonometric-plan.html
+  s_4a1beaabdffc9a::t_a79cf2ba21dfa0 1-114
+skills/diagram-design/assets/example-bar-dark.html
+  s_4a1beaabdffc9a::t_3a759581a1aed0 1-129
+skills/diagram-design/assets/example-bar-full.html
+  s_4a1beaabdffc9a::t_6254f6de4de9d6 1-105
+skills/diagram-design/assets/example-bar.html
+  s_4a1beaabdffc9a::t_649a8bd1b8716f 1-129
+skills/diagram-design/assets/example-beeswarm-dark.html
+  s_4a1beaabdffc9a::t_521c56736ee0f9 1-384
+skills/diagram-design/assets/example-beeswarm-full.html
+  s_4a1beaabdffc9a::t_42c421df2174ec 1-416
+skills/diagram-design/assets/example-beeswarm.html
+  s_4a1beaabdffc9a::t_8a4890b95cf159 1-384
+skills/diagram-design/assets/example-box-plot-dark.html
+  s_4a1beaabdffc9a::t_ef30c11c3b2029 1-127
+skills/diagram-design/assets/example-box-plot-full.html
+  s_4a1beaabdffc9a::t_f987b288802b8a 1-159
+skills/diagram-design/assets/example-box-plot.html
+  s_4a1beaabdffc9a::t_b6a4339040e75e 1-127
+skills/diagram-design/assets/example-bubble-dark.html
+  s_4a1beaabdffc9a::t_030c95c70101be 1-147
+skills/diagram-design/assets/example-bubble-full.html
+  s_4a1beaabdffc9a::t_9f77f0e6e38e91 1-177
+skills/diagram-design/assets/example-bubble.html
+  s_4a1beaabdffc9a::t_b1e75f61c19a53 1-147
+skills/diagram-design/assets/example-bump-dark.html
+  s_4a1beaabdffc9a::t_2d57c18a7a6b92 1-142
+skills/diagram-design/assets/example-bump-full.html
+  s_4a1beaabdffc9a::t_8ae41a52e6418f 1-172
+skills/diagram-design/assets/example-bump.html
+  s_4a1beaabdffc9a::t_a09b47c9ed181d 1-142
+skills/diagram-design/assets/example-data-flow-dark.html
+  s_4a1beaabdffc9a::t_ecb9bd73e8df15 1-143
+skills/diagram-design/assets/example-data-flow-full.html
+  s_4a1beaabdffc9a::t_3aec628fae704d 1-185
+skills/diagram-design/assets/example-data-flow.html
+  s_4a1beaabdffc9a::t_bdd21e025f17ae 1-143
+skills/diagram-design/assets/example-datalake-dark.html
+  s_4a1beaabdffc9a::t_5e59c898d7c4e3 1-243
+skills/diagram-design/assets/example-datalake-full.html
+  s_4a1beaabdffc9a::t_35c23fcc9552ca 1-248
+skills/diagram-design/assets/example-datalake.html
+  s_4a1beaabdffc9a::t_da5384fbda8bd1 1-269
+skills/diagram-design/assets/example-db-schema-dark.html
+  s_e7a28998dfb204::t_b2f1aaf558c278 1-302
+skills/diagram-design/assets/example-db-schema-full.html
+  s_e7a28998dfb204::t_523cd2728605d7 1-305
+skills/diagram-design/assets/example-db-schema.html
+  s_e7a28998dfb204::t_97b33794e68d31 1-302
+skills/diagram-design/assets/example-dependency-dark.html
+  s_e7a28998dfb204::t_c0aaed0b46f0a3 1-224
+skills/diagram-design/assets/example-dependency-full.html
+  s_e7a28998dfb204::t_884258419488bd 1-227
+skills/diagram-design/assets/example-dependency.html
+  s_e7a28998dfb204::t_9f806d2a968383 1-224
+skills/diagram-design/assets/example-deployment-dark.html
+  s_e7a28998dfb204::t_f0085f3df96be7 1-190
+skills/diagram-design/assets/example-deployment-full.html
+  s_e7a28998dfb204::t_0d8f9a5ac65c31 1-202
+skills/diagram-design/assets/example-deployment.html
+  s_e7a28998dfb204::t_63da8d5222e15b 1-190
+skills/diagram-design/assets/example-dp-integration-dark.html
+  s_e7a28998dfb204::t_fa4ff542a1c847 1-81
+skills/diagram-design/assets/example-dp-integration-full.html
+  s_e7a28998dfb204::t_b20e47f1c082ed 1-91
+skills/diagram-design/assets/example-dp-integration.html
+  s_e7a28998dfb204::t_affbab6bf3e20c 1-81
+skills/diagram-design/assets/example-dp-security-matrix-dark.html
+  s_e7a28998dfb204::t_c901e0d19b306e 1-31
+skills/diagram-design/assets/example-dp-security-matrix-full.html
+  s_e7a28998dfb204::t_09b87c7133ecdc 1-32
+skills/diagram-design/assets/example-dp-security-matrix.html
+  s_e7a28998dfb204::t_381a236c2b8af4 1-88
+skills/diagram-design/assets/example-er-dark.html
+  s_e7a28998dfb204::t_1e9676e459cc3c 1-202
+skills/diagram-design/assets/example-er-full.html
+  s_e7a28998dfb204::t_c94a28cd9c2305 1-205
+skills/diagram-design/assets/example-er.html
+  s_e7a28998dfb204::t_24d6dd36135872 1-202
+skills/diagram-design/assets/example-event-modeling-dark.html
+  s_e7a28998dfb204::t_28ca986b5727fc 1-64
+skills/diagram-design/assets/example-event-modeling-full.html
+  s_e7a28998dfb204::t_7f0482bca5abb2 1-64
+skills/diagram-design/assets/example-event-modeling.html
+  s_e7a28998dfb204::t_38f9d1bf8d008a 1-64
+skills/diagram-design/assets/example-exploded-ai-stack-animated.html
+  s_e7a28998dfb204::t_39dd3558419e2e 1-438
+skills/diagram-design/assets/example-exploded-ai-stack-dark.html
+  s_e7a28998dfb204::t_18527d1ee28d96 1-85
+skills/diagram-design/assets/example-exploded-ai-stack-full.html
+  s_e7a28998dfb204::t_1629b314017f14 1-84
+skills/diagram-design/assets/example-exploded-ai-stack.html
+  s_e7a28998dfb204::t_6dd9c325b75960 1-85
+skills/diagram-design/assets/example-exploded-dark.html
+  s_e7a28998dfb204::t_2a0d60eac4d0c9 1-83
+skills/diagram-design/assets/example-exploded-full.html
+  s_e7a28998dfb204::t_c0363bbb3b2fd7 1-82
+skills/diagram-design/assets/example-exploded-keyboard-animated.html
+  s_e7a28998dfb204::t_60eea83ade057d 1-437
+skills/diagram-design/assets/example-exploded-keyboard-dark.html
+  s_e7a28998dfb204::t_da8fa56470a769 1-84
+skills/diagram-design/assets/example-exploded-keyboard-full.html
+  s_e7a28998dfb204::t_2b4c001aab25b8 1-83
+skills/diagram-design/assets/example-exploded-keyboard.html
+  s_e7a28998dfb204::t_3b27c4c43caa2f 1-84
+skills/diagram-design/assets/example-exploded-phone-animated.html
+  s_e7a28998dfb204::t_180594301705e2 1-436
+skills/diagram-design/assets/example-exploded-phone-dark.html
+  s_e7a28998dfb204::t_53bb3e3924243a 1-83
+skills/diagram-design/assets/example-exploded-phone-full.html
+  s_e7a28998dfb204::t_7b9661dea1a0ed 1-82
+skills/diagram-design/assets/example-exploded-phone.html
+  s_e7a28998dfb204::t_c51b85cc4f767a 1-83
+skills/diagram-design/assets/example-exploded-unboxing-animated.html
+  s_e7a28998dfb204::t_379d369429d068 1-437
+skills/diagram-design/assets/example-exploded-unboxing-dark.html
+  s_e7a28998dfb204::t_c47a0ad6e19510 1-84
+skills/diagram-design/assets/example-exploded-unboxing-full.html
+  s_e7a28998dfb204::t_867334085bea24 1-83
+skills/diagram-design/assets/example-exploded-unboxing.html
+  s_e7a28998dfb204::t_fe9c0fd45299f1 1-84
+skills/diagram-design/assets/example-exploded.html
+  s_e7a28998dfb204::t_33a38d1d31857a 1-83
+skills/diagram-design/assets/example-fishbone-dark.html
+  s_e7a28998dfb204::t_61f13b006858f1 1-152
+skills/diagram-design/assets/example-fishbone-full.html
+  s_e7a28998dfb204::t_7657f48229d31b 1-146
+skills/diagram-design/assets/example-fishbone.html
+  s_e7a28998dfb204::t_7b085a84f62d2c 1-152
+skills/diagram-design/assets/example-flowchart-dark.html
+  s_e7a28998dfb204::t_bba3cdafc3f5af 1-163
+skills/diagram-design/assets/example-flowchart-full.html
+  s_e7a28998dfb204::t_d4ef5528ac5a1c 1-160
+skills/diagram-design/assets/example-flowchart.html
+  s_e7a28998dfb204::t_001d824b26dc8d 1-163
+skills/diagram-design/assets/example-gantt-dark.html
+  s_e7a28998dfb204::t_7a9e4c53337cd8 1-137
+skills/diagram-design/assets/example-gantt-full.html
+  s_e7a28998dfb204::t_9a935c4d8de45b 1-127
+skills/diagram-design/assets/example-gantt.html
+  s_e7a28998dfb204::t_a919c8f9885703 1-137
+skills/diagram-design/assets/example-git-graph-dark.html
+  s_e7a28998dfb204::t_a1951883eb3747 1-103
+skills/diagram-design/assets/example-git-graph-full.html
+  s_e7a28998dfb204::t_ce7f1d0dffb90d 1-130
+skills/diagram-design/assets/example-git-graph.html
+  s_e7a28998dfb204::t_cbbd97d2057e70 1-103
+skills/diagram-design/assets/example-heatmap-dark.html
+  s_e7a28998dfb204::t_f7818b057e0e09 1-224
+skills/diagram-design/assets/example-heatmap-full.html
+  s_e7a28998dfb204::t_4d30e9511490f0 1-270
+skills/diagram-design/assets/example-heatmap.html
+  s_e7a28998dfb204::t_c3b6192540f0ff 1-224
+skills/diagram-design/assets/example-high-level-dark.html
+  s_e7a28998dfb204::t_1a03ee90688b15 1-251
+skills/diagram-design/assets/example-high-level-full.html
+  s_e7a28998dfb204::t_6677367a1ec031 1-247
+skills/diagram-design/assets/example-high-level-vertical-dark.html
+  s_e7a28998dfb204::t_90b4708a2f11ed 1-274
+skills/diagram-design/assets/example-high-level-vertical-full.html
+  s_e7a28998dfb204::t_2a032058da7a9f 1-252
+skills/diagram-design/assets/example-high-level-vertical.html
+  s_e7a28998dfb204::t_1080b829d09080 1-325
+skills/diagram-design/assets/example-high-level.html
+  s_e7a28998dfb204::t_03901cf535e931 1-301
+skills/diagram-design/assets/example-import-drawio.html
+  s_e7a28998dfb204::t_1202f566c7d306 1-185
+skills/diagram-design/assets/example-import-excalidraw.html
+  s_e7a28998dfb204::t_606187d6254b9e 1-70
+skills/diagram-design/assets/example-import-mermaid.html
+  s_e7a28998dfb204::t_c4fa972c629901 1-70
+skills/diagram-design/assets/example-import-plantuml.html
+  s_e7a28998dfb204::t_7931849a5256bc 1-107
+skills/diagram-design/assets/example-it-state-dark.html
+  s_e7a28998dfb204::t_0d33c59ff9add9 1-90
+skills/diagram-design/assets/example-it-state-full.html
+  s_e7a28998dfb204::t_5547438adeb240 1-69
+skills/diagram-design/assets/example-it-state.html
+  s_e7a28998dfb204::t_e6bf204b44f904 1-128
+skills/diagram-design/assets/example-journey-dark.html
+  s_e7a28998dfb204::t_eb1eea9c06428b 1-148
+skills/diagram-design/assets/example-journey-full.html
+  s_e7a28998dfb204::t_a329239bacfa01 1-142
+skills/diagram-design/assets/example-journey.html
+  s_e7a28998dfb204::t_5e345a11cc7b0a 1-148
+skills/diagram-design/assets/example-kanban-dark.html
+  s_e7a28998dfb204::t_ecdbe86056c695 1-174
+skills/diagram-design/assets/example-kanban-full.html
+  s_e7a28998dfb204::t_c9cc04a62224a3 1-178
+skills/diagram-design/assets/example-kanban.html
+  s_e7a28998dfb204::t_9d939ac342dfb6 1-174
+skills/diagram-design/assets/example-layers-dark.html
+  s_e7a28998dfb204::t_251bc5b6ea0cab 1-123
+skills/diagram-design/assets/example-layers-full.html
+  s_e7a28998dfb204::t_c23154ad51aa27 1-126
+skills/diagram-design/assets/example-layers.html
+  s_e7a28998dfb204::t_2ac97528469a52 1-123
+skills/diagram-design/assets/example-line-dark.html
+  s_e7a28998dfb204::t_2276b15297e1f0 1-111
+skills/diagram-design/assets/example-line-full.html
+  s_e7a28998dfb204::t_57fb0fe5065a7c 1-105
+skills/diagram-design/assets/example-line.html
+  s_e7a28998dfb204::t_a06ff78c8fb5ea 1-111
+skills/diagram-design/assets/example-loop-dark.html
+  s_e7a28998dfb204::t_7ccdd15dfb23f0 1-100
+skills/diagram-design/assets/example-loop-full.html
+  s_e7a28998dfb204::t_b154b9b91bae27 1-137
+skills/diagram-design/assets/example-loop-terminal.html
+  s_e7a28998dfb204::t_701286a7e06f67 1-347
+skills/diagram-design/assets/example-loop.html
+  s_e7a28998dfb204::t_ffe1b32b4c53ed 1-100
+skills/diagram-design/assets/example-marimekko-dark.html
+  s_e7a28998dfb204::t_720574263d4910 1-148
+skills/diagram-design/assets/example-marimekko-full.html
+  s_e7a28998dfb204::t_880693a88fcdb4 1-172
+skills/diagram-design/assets/example-marimekko.html
+  s_e7a28998dfb204::t_77e7462b1a26b8 1-148
+skills/diagram-design/assets/example-medallion-dark.html
+  s_e7a28998dfb204::t_8b7e2d22a10539 1-159
+skills/diagram-design/assets/example-medallion-full.html
+  s_e7a28998dfb204::t_3bc7748da0f90e 1-201
+skills/diagram-design/assets/example-medallion.html
+  s_e7a28998dfb204::t_7008bf50840818 1-159
+skills/diagram-design/assets/example-nested-dark.html
+  s_e7a28998dfb204::t_3158f1b60873e2 1-132
+skills/diagram-design/assets/example-nested-full.html
+  s_e7a28998dfb204::t_39f42f7e0f3d8e 1-135
+skills/diagram-design/assets/example-nested.html
+  s_e7a28998dfb204::t_1e7b9d5154f448 1-136
+skills/diagram-design/assets/example-org-chart-dark.html
+  s_e7a28998dfb204::t_6abfd6099b35c7 1-45
+skills/diagram-design/assets/example-org-chart-full.html
+  s_e7a28998dfb204::t_4cc8dc580f50bc 1-45
+skills/diagram-design/assets/example-org-chart.html
+  s_e7a28998dfb204::t_6ee06897a98566 1-45
+skills/diagram-design/assets/example-paved-road-animated.html
+  s_e7a28998dfb204::t_b56875223e0c92 1-546
+skills/diagram-design/assets/example-polar-dark.html
+  s_e7a28998dfb204::t_f33aa88c4e271f 1-116
+skills/diagram-design/assets/example-polar-full.html
+  s_e7a28998dfb204::t_71709d66db475b 1-147
+skills/diagram-design/assets/example-polar.html
+  s_e7a28998dfb204::t_c19f2899da8820 1-116
+skills/diagram-design/assets/example-policy-trace-animated.html
+  s_e7a28998dfb204::t_3d6f6c39f22387 1-490
+skills/diagram-design/assets/example-process-dark.html
+  s_e7a28998dfb204::t_1ac6eea8d79460 1-64
+skills/diagram-design/assets/example-process-full.html
+  s_e7a28998dfb204::t_0825c00489ffc2 1-74
+skills/diagram-design/assets/example-process.html
+  s_e7a28998dfb204::t_3a5e4dcb3adf00 1-64
+skills/diagram-design/assets/example-pyramid-dark.html
+  s_e7a28998dfb204::t_8761e9358a192d 1-119
+skills/diagram-design/assets/example-pyramid-full.html
+  s_e7a28998dfb204::t_629c8d8638cc69 1-122
+skills/diagram-design/assets/example-pyramid.html
+  s_e7a28998dfb204::t_2bed9c5603b0f6 1-119
+skills/diagram-design/assets/example-quadrant-consultant.html
+  s_e7a28998dfb204::t_b719f9bb38a20a 1-166
+skills/diagram-design/assets/example-quadrant-dark.html
+  s_e7a28998dfb204::t_0f00923589ce18 1-135
+skills/diagram-design/assets/example-quadrant-full.html
+  s_e7a28998dfb204::t_1091ebe17cfbfd 1-138
+skills/diagram-design/assets/example-quadrant.html
+  s_e7a28998dfb204::t_f1c3b6e4d46bbb 1-135
+skills/diagram-design/assets/example-queue-animated.html
+  s_e7a28998dfb204::t_f5b5833f2ed005 1-577
+skills/diagram-design/assets/example-radar-dark.html
+  s_e7a28998dfb204::t_4d24e210c24893 1-139
+skills/diagram-design/assets/example-radar-full.html
+  s_e7a28998dfb204::t_8525c0674eafe0 1-135
+skills/diagram-design/assets/example-radar.html
+  s_e7a28998dfb204::t_25e7a614cc6580 1-139
+skills/diagram-design/assets/example-requirement-traceability-dark.html
+  s_e7a28998dfb204::t_7962edbcb9ad64 1-122
+skills/diagram-design/assets/example-requirement-traceability-full.html
+  s_e7a28998dfb204::t_ac62bb9fabdcc0 1-126
+skills/diagram-design/assets/example-requirement-traceability.html
+  s_e7a28998dfb204::t_1de5f05d459dce 1-122
+skills/diagram-design/assets/example-ridgeline-dark.html
+  s_e7a28998dfb204::t_32d989d472b12e 1-104
+skills/diagram-design/assets/example-ridgeline-full.html
+  s_e7a28998dfb204::t_ab081e9d2b2571 1-134
+skills/diagram-design/assets/example-ridgeline.html
+  s_e7a28998dfb204::t_8940a6bd1730a9 1-104
+skills/diagram-design/assets/example-sankey-dark.html
+  s_e7a28998dfb204::t_0ed93061737dfd 1-150
+skills/diagram-design/assets/example-sankey-full.html
+  s_e7a28998dfb204::t_0145bc8662d790 1-151
+skills/diagram-design/assets/example-sankey.html
+  s_e7a28998dfb204::t_8f7a7f78984db8 1-150
+skills/diagram-design/assets/example-sbgn-dark.html
+  s_e7a28998dfb204::t_7f37750db9ef61 1-213
+skills/diagram-design/assets/example-sbgn-full.html
+  s_e7a28998dfb204::t_124387a45feffb 1-232
+skills/diagram-design/assets/example-sbgn.html
+  s_e7a28998dfb204::t_b222f12f11bf9a 1-213
+skills/diagram-design/assets/example-scatter-dark.html
+  s_e7a28998dfb204::t_ebf125cbc5394e 1-141
+skills/diagram-design/assets/example-scatter-full.html
+  s_e7a28998dfb204::t_794820772c232a 1-116
+skills/diagram-design/assets/example-scatter.html
+  s_e7a28998dfb204::t_09e72ff97235a5 1-141
+skills/diagram-design/assets/example-schedule-network-dark.html
+  s_e7a28998dfb204::t_072df346a24ede 1-15
+skills/diagram-design/assets/example-schedule-network-full.html
+  s_e7a28998dfb204::t_961a8ee0a33a1a 1-15
+skills/diagram-design/assets/example-schedule-network.html
+  s_e7a28998dfb204::t_803a07c6c3e124 1-15
+skills/diagram-design/assets/example-sequence-dark.html
+  s_e7a28998dfb204::t_18de2ce465e7ee 1-222
+skills/diagram-design/assets/example-sequence-full.html
+  s_e7a28998dfb204::t_6ae042cb2aa41c 1-388
+skills/diagram-design/assets/example-sequence-oauth-dark.html
+  s_e7a28998dfb204::t_041e0bdb7983a2 1-188
+skills/diagram-design/assets/example-sequence-oauth-full.html
+  s_e7a28998dfb204::t_c548ddb110e56c 1-350
+skills/diagram-design/assets/example-sequence-oauth.html
+  s_e7a28998dfb204::t_7fb62aeb4ca19d 1-227
+skills/diagram-design/assets/example-sequence.html
+  s_e7a28998dfb204::t_9b61467989c7e5 1-222
+skills/diagram-design/assets/example-service-blueprint-dark.html
+  s_e7a28998dfb204::t_7fcfb1f7117d54 1-170
+skills/diagram-design/assets/example-service-blueprint-full.html
+  s_e7a28998dfb204::t_0ff9b9ba3d1527 1-263
+skills/diagram-design/assets/example-service-blueprint.html
+  s_e7a28998dfb204::t_951a1bc8bcfc9e 1-185
+skills/diagram-design/assets/example-slopegraph-dark.html
+  s_e7a28998dfb204::t_188cd500b04c4d 1-119
+skills/diagram-design/assets/example-slopegraph-full.html
+  s_e7a28998dfb204::t_a83ccb6ed03568 1-149
+skills/diagram-design/assets/example-slopegraph.html
+  s_e7a28998dfb204::t_a405bdab110568 1-119
+skills/diagram-design/assets/example-state-dark.html
+  s_e7a28998dfb204::t_99f25bdd832abe 1-147
+skills/diagram-design/assets/example-state-full.html
+  s_e7a28998dfb204::t_e167804b833c02 1-150
+skills/diagram-design/assets/example-state-lifecycle-dark.html
+  s_e7a28998dfb204::t_e893146533b54f 1-88
+skills/diagram-design/assets/example-state-lifecycle-full.html
+  s_e7a28998dfb204::t_595115875ee1c2 1-112
+skills/diagram-design/assets/example-state-lifecycle.html
+  s_e7a28998dfb204::t_ff6e7d8ac21011 1-92
+skills/diagram-design/assets/example-state.html
+  s_e7a28998dfb204::t_6267cb9b6c21b9 1-147
+skills/diagram-design/assets/example-steps-dark.html
+  s_e7a28998dfb204::t_b2fb0002229760 1-67
+skills/diagram-design/assets/example-steps-full.html
+  s_e7a28998dfb204::t_53ed32e4a8320d 1-47
+skills/diagram-design/assets/example-steps.html
+  s_e7a28998dfb204::t_095e5fd584ca2c 1-78
+skills/diagram-design/assets/example-story-map-dark.html
+  s_e7a28998dfb204::t_093c8a3c0fa4cb 1-184
+skills/diagram-design/assets/example-story-map-full.html
+  s_e7a28998dfb204::t_2c5aabe62ff3a3 1-188
+skills/diagram-design/assets/example-story-map.html
+  s_e7a28998dfb204::t_cc0cafca1811f9 1-184
+skills/diagram-design/assets/example-streamgraph-dark.html
+  s_e7a28998dfb204::t_d735c70684a685 1-99
+skills/diagram-design/assets/example-streamgraph-full.html
+  s_e7a28998dfb204::t_bff1be8427e590 1-129
+skills/diagram-design/assets/example-streamgraph.html
+  s_e7a28998dfb204::t_03a892c1aa2d22 1-99
+skills/diagram-design/assets/example-swimlane-dark.html
+  s_e7a28998dfb204::t_91a7f24a0bab35 1-172
+skills/diagram-design/assets/example-swimlane-full.html
+  s_e7a28998dfb204::t_856aea968b2117 1-175
+skills/diagram-design/assets/example-swimlane.html
+  s_e7a28998dfb204::t_9cc92b09c84d20 1-172
+skills/diagram-design/assets/example-timeline-dark.html
+  s_e7a28998dfb204::t_5b1ba8d3028cbf 1-135
+skills/diagram-design/assets/example-timeline-full.html
+  s_e7a28998dfb204::t_e683e41e1d4295 1-138
+skills/diagram-design/assets/example-timeline.html
+  s_e7a28998dfb204::t_d92a14074bc0d8 1-135
+skills/diagram-design/assets/example-tree-block-decomposition-dark.html
+  s_e7a28998dfb204::t_6e5be1c69783e1 1-151
+skills/diagram-design/assets/example-tree-block-decomposition-full.html
+  s_e7a28998dfb204::t_820d46d45c24d7 1-154
+skills/diagram-design/assets/example-tree-block-decomposition.html
+  s_e7a28998dfb204::t_3c9c0bf4e35dac 1-151
+skills/diagram-design/assets/example-tree-dark.html
+  s_e7a28998dfb204::t_25b9fc080569e0 1-173
+skills/diagram-design/assets/example-tree-full.html
+  s_e7a28998dfb204::t_bb86305c46f054 1-176
+skills/diagram-design/assets/example-tree.html
+  s_e7a28998dfb204::t_a2dc5f8b7b8958 1-173
+skills/diagram-design/assets/example-treemap-dark.html
+  s_e7a28998dfb204::t_7e092ad1e1a133 1-107
+skills/diagram-design/assets/example-treemap-full.html
+  s_e7a28998dfb204::t_304f45e914e41e 1-134
+skills/diagram-design/assets/example-treemap.html
+  s_e7a28998dfb204::t_18a8207720a76d 1-107
+skills/diagram-design/assets/example-uml-class-dark.html
+  s_e7a28998dfb204::t_3522635eed8ba1 1-188
+skills/diagram-design/assets/example-uml-class-full.html
+  s_e7a28998dfb204::t_dddbd05f7a4f72 1-191
+skills/diagram-design/assets/example-uml-class.html
+  s_e7a28998dfb204::t_11aa941039743b 1-188
+skills/diagram-design/assets/example-unit-grid-dark.html
+  s_e7a28998dfb204::t_da34a934926d9c 1-141
+skills/diagram-design/assets/example-unit-grid-full.html
+  s_e7a28998dfb204::t_9e548c3eddcf01 1-146
+skills/diagram-design/assets/example-unit-grid.html
+  s_e7a28998dfb204::t_e99299f37bae23 1-141
+skills/diagram-design/assets/example-venn-dark.html
+  s_e7a28998dfb204::t_62c647a02af084 1-132
+skills/diagram-design/assets/example-venn-full.html
+  s_e7a28998dfb204::t_15a7ac57ba1a8f 1-135
+skills/diagram-design/assets/example-venn.html
+  s_e7a28998dfb204::t_161ff07516ece8 1-110
+skills/diagram-design/assets/example-wardley-dark.html
+  s_e7a28998dfb204::t_c1aa33420d32da 1-153
+skills/diagram-design/assets/example-wardley-full.html
+  s_e7a28998dfb204::t_221a5064272ce2 1-146
+skills/diagram-design/assets/example-wardley.html
+  s_e7a28998dfb204::t_8eb64d08d6913a 1-153
+skills/diagram-design/assets/example-waterfall-dark.html
+  s_e7a28998dfb204::t_b18a7b20ec1375 1-129
+skills/diagram-design/assets/example-waterfall-full.html
+  s_e7a28998dfb204::t_0d212957cdcc6d 1-106
+skills/diagram-design/assets/example-waterfall.html
+  s_e7a28998dfb204::t_5b298484454d6b 1-129
+skills/diagram-design/assets/icons.html
+  s_e7a28998dfb204::t_aec8f1ef9b2681 1-230
+skills/diagram-design/assets/index.html
+  s_e7a28998dfb204::t_a520e4cc9fdf88 1-712
+skills/diagram-design/assets/template-dark.html
+  s_e7a28998dfb204::t_bbfb4d7cf03724 1-99
+skills/diagram-design/assets/template-full.html
+  s_e7a28998dfb204::t_f8be617c7eaafd 1-421
+skills/diagram-design/assets/template-motion.html
+  s_e7a28998dfb204::t_908ef50998007c 1-448
+skills/diagram-design/assets/template-terminal.html
+  s_e7a28998dfb204::t_caae17f66070dc 1-188
+skills/diagram-design/assets/template.html
+  s_e7a28998dfb204::t_e7ed4a69e9eb67 1-100
+skills/diagram-design/references/animation.md
+  s_4a1beaabdffc9a::t_ac631192877180 1-146
+skills/diagram-design/references/doctor.md
+  s_4a1beaabdffc9a::t_b3f9c7c78fc96a 1-130
+skills/diagram-design/references/export-registry.md
+  s_4a1beaabdffc9a::t_497bc4ae6a6745 1-78
+skills/diagram-design/references/export.md
+  s_4a1beaabdffc9a::t_c190fd39c19436 1-394
+skills/diagram-design/references/import-drawio.md
+  s_4a1beaabdffc9a::t_e6b72cf34fd63a 1-181
+skills/diagram-design/references/import-excalidraw.md
+  s_4a1beaabdffc9a::t_4d0e5e2cb881d1 1-130
+skills/diagram-design/references/import-mermaid.md
+  s_4a1beaabdffc9a::t_e6c3d0c791b7d6 1-150
+skills/diagram-design/references/import-plantuml.md
+  s_4a1beaabdffc9a::t_5a26b723f785fb 1-133
+skills/diagram-design/references/layout-budget.md
+  s_4a1beaabdffc9a::t_f695eb8643ac2d 1-105
+skills/diagram-design/references/onboarding.md
+  s_4a1beaabdffc9a::t_34b6a547798092 1-368
+skills/diagram-design/references/output-spec.md
+  s_4a1beaabdffc9a::t_4e9c75cc40fe77 1-278
+skills/diagram-design/references/primitive-annotation.md
+  s_4a1beaabdffc9a::t_120ac89d8f8e8a 1-36
+skills/diagram-design/references/primitive-icons.md
+  s_4a1beaabdffc9a::t_6b5e6bf083a6ad 1-827
+skills/diagram-design/references/primitive-sketchy.md
+  s_4a1beaabdffc9a::t_3ffe003cb6d0c3 1-43
+skills/diagram-design/references/primitive-terminal.md
+  s_4a1beaabdffc9a::t_cd7a7f2a91ef6d 1-76
+skills/diagram-design/references/primitives-core.md
+  s_4a1beaabdffc9a::t_13cfb8f7efe0d1 1-146
+skills/diagram-design/references/profiles.md
+  s_4a1beaabdffc9a::t_7a47269a21e923 1-183
+skills/diagram-design/references/semantic-patterns.md
+  s_4a1beaabdffc9a::t_521aeb713400f7 1-154
+skills/diagram-design/references/style-guide.md
+  s_4a1beaabdffc9a::t_b9d36ecab541f2 1-232
+skills/diagram-design/references/type-architecture-delta.md
+  s_4a1beaabdffc9a::t_9724bed7019348 1-143
+skills/diagram-design/references/type-architecture.md
+  s_4a1beaabdffc9a::t_47a16d271ea1c8 1-117
+skills/diagram-design/references/type-axonometric-plan.md
+  s_4a1beaabdffc9a::t_7b5d69ce02d8c0 1-83
+skills/diagram-design/references/type-bar.md
+  s_4a1beaabdffc9a::t_92231dd6543d5e 1-108
+skills/diagram-design/references/type-data-flow.md
+  s_4a1beaabdffc9a::t_8ec978c336604d 1-371
+skills/diagram-design/references/type-db-schema.md
+  s_4a1beaabdffc9a::t_08fb43ad51bc99 1-48
+skills/diagram-design/references/type-dependency.md
+  s_4a1beaabdffc9a::t_448515b7e2290e 1-115
+skills/diagram-design/references/type-deployment.md
+  s_4a1beaabdffc9a::t_ec900971bee78f 1-45
+skills/diagram-design/references/type-dp-integration.md
+  s_4a1beaabdffc9a::t_545ea4c57fee2a 1-407
+skills/diagram-design/references/type-dp-security-matrix.md
+  s_4a1beaabdffc9a::t_cd1a0af09cb7bb 1-379
+skills/diagram-design/references/type-er.md
+  s_4a1beaabdffc9a::t_8a9e23b347290b 1-25
+skills/diagram-design/references/type-event-modeling.md
+  s_4a1beaabdffc9a::t_4832b33cc61a13 1-36
+skills/diagram-design/references/type-exploded.md
+  s_4a1beaabdffc9a::t_c6880d81fd413e 1-115
+skills/diagram-design/references/type-fishbone.md
+  s_4a1beaabdffc9a::t_ebb876559e7c01 1-75
+skills/diagram-design/references/type-flowchart.md
+  s_4a1beaabdffc9a::t_757945de546c02 1-23
+skills/diagram-design/references/type-gantt.md
+  s_4a1beaabdffc9a::t_3940a04d81b01c 1-47
+skills/diagram-design/references/type-git-graph.md
+  s_4a1beaabdffc9a::t_3533027a8b50da 1-196
+skills/diagram-design/references/type-heatmap.md
+  s_4a1beaabdffc9a::t_8dd4bfd0137c65 1-80
+skills/diagram-design/references/type-high-level.md
+  s_4a1beaabdffc9a::t_d6ec16b0aa3cda 1-470
+skills/diagram-design/references/type-it-state.md
+  s_4a1beaabdffc9a::t_5a4fd09b7453ea 1-468
+skills/diagram-design/references/type-journey.md
+  s_4a1beaabdffc9a::t_1511c292d4a2c7 1-55
+skills/diagram-design/references/type-kanban.md
+  s_4a1beaabdffc9a::t_0937338ff5162e 1-49
+skills/diagram-design/references/type-layers.md
+  s_4a1beaabdffc9a::t_6e24e41840a57c 1-26
+skills/diagram-design/references/type-line.md
+  s_4a1beaabdffc9a::t_e152eb252f89b8 1-337
+skills/diagram-design/references/type-loop.md
+  s_4a1beaabdffc9a::t_813f2faba552c9 1-223
+skills/diagram-design/references/type-medallion.md
+  s_4a1beaabdffc9a::t_c37b73dbc9b940 1-356
+skills/diagram-design/references/type-nested.md
+  s_4a1beaabdffc9a::t_8326587388b66d 1-22
+skills/diagram-design/references/type-org-chart.md
+  s_4a1beaabdffc9a::t_5a974a3f065b2e 1-44
+skills/diagram-design/references/type-polar.md
+  s_4a1beaabdffc9a::t_a366542e153a90 1-136
+skills/diagram-design/references/type-process.md
+  s_4a1beaabdffc9a::t_9e518f7da43cfd 1-490
+skills/diagram-design/references/type-pyramid.md
+  s_4a1beaabdffc9a::t_970c68d56ddf11 1-33
+skills/diagram-design/references/type-quadrant.md
+  s_4a1beaabdffc9a::t_645b34b01a9d9e 1-81
+skills/diagram-design/references/type-radar.md
+  s_4a1beaabdffc9a::t_fa0bc16d1f0bcc 1-82
+skills/diagram-design/references/type-requirement-traceability.md
+  s_4a1beaabdffc9a::t_744867c714cfe5 1-45
+skills/diagram-design/references/type-sankey.md
+  s_4a1beaabdffc9a::t_c677deb9229d98 1-75
+skills/diagram-design/references/type-sbgn.md
+  s_4a1beaabdffc9a::t_5cbcc1c4eaa017 1-80
+skills/diagram-design/references/type-scatter.md
+  s_4a1beaabdffc9a::t_847ae8f7d0435c 1-276
+skills/diagram-design/references/type-schedule-network.md
+  s_4a1beaabdffc9a::t_5c07cdc527a6ff 1-146
+skills/diagram-design/references/type-sequence.md
+  s_4a1beaabdffc9a::t_5a87d29d0ee3b8 1-130
+skills/diagram-design/references/type-service-blueprint.md
+  s_4a1beaabdffc9a::t_50a8db896bdebe 1-103
+skills/diagram-design/references/type-state.md
+  s_4a1beaabdffc9a::t_d57906749ebe07 1-30
+skills/diagram-design/references/type-steps.md
+  s_4a1beaabdffc9a::t_d3e0e2a945ca4a 1-180
+skills/diagram-design/references/type-story-map.md
+  s_4a1beaabdffc9a::t_3f977b3a30f175 1-46
+skills/diagram-design/references/type-swimlane.md
+  s_4a1beaabdffc9a::t_286db2ab46e59b 1-22
+skills/diagram-design/references/type-timeline.md
+  s_4a1beaabdffc9a::t_483a1596c33dd0 1-20
+skills/diagram-design/references/type-tree.md
+  s_4a1beaabdffc9a::t_2559135953761f 1-24
+skills/diagram-design/references/type-treemap.md
+  s_4a1beaabdffc9a::t_538fb5f8579388 1-137
+skills/diagram-design/references/type-uml-class.md
+  s_4a1beaabdffc9a::t_64ca44d3ecd0bb 1-65
+skills/diagram-design/references/type-unit-grid.md
+  s_4a1beaabdffc9a::t_df231dcd99343c 1-63
+skills/diagram-design/references/type-venn.md
+  s_4a1beaabdffc9a::t_f9288a06bbe9a0 1-26
+skills/diagram-design/references/type-wardley.md
+  s_4a1beaabdffc9a::t_7d24e5cc3c45a5 1-39
+skills/diagram-design/references/type-waterfall.md
+  s_4a1beaabdffc9a::t_5f6c0db7170e0a 1-75
+skills/diagram-design/scripts/drawio_extract.py
+  s_4a1beaabdffc9a::t_90a0c8d2139f86 1-995
+skills/diagram-design/scripts/excalidraw_extract.py
+  s_4a1beaabdffc9a::t_7b56247bd884ac 1-736
+skills/diagram-design/scripts/export_pdf.py
+  s_4a1beaabdffc9a::t_08f69f523d0500 1-256
+skills/diagram-design/scripts/export_png.py
+  s_4a1beaabdffc9a::t_6aaa1dc4cba33a 1-93
+skills/diagram-design/scripts/export_svg.py
+  s_4a1beaabdffc9a::t_5fd2b23de73ecb 1-1624
+skills/diagram-design/scripts/mermaid_extract.py
+  s_4a1beaabdffc9a::t_bb4c0a42770c1b 1-2073
+skills/diagram-design/scripts/plantuml_extract.py
+  s_4a1beaabdffc9a::t_2a54d21f494862 1-2118
+skills/diagram-design/scripts/self_check.py
+  s_4a1beaabdffc9a::t_63fa3dc9807c9a 1-1177
+skills/diagram-design/scripts/verify_geometry.py
+  s_4a1beaabdffc9a::t_cd7767cd872b0f 1-696
+skills/e2e-test/SKILL.md
+  s_e7a28998dfb204::t_7a830769336249 1-123
+skills/e2e-test/references/api-recipes.md
+  s_e7a28998dfb204::t_3bcd291d7e202a 1-38
+skills/e2e-test/references/browser-recipes.md
+  s_e7a28998dfb204::t_c5884445cbadbc 1-61
+skills/e2e-test/references/cli-recipes.md
+  s_e7a28998dfb204::t_1d79c37c61023e 1-46
+skills/e2e-test/references/db-validation.md
+  s_e7a28998dfb204::t_8ffa59457ab72a 1-55
+skills/e2e-test/references/research-prompts.md
+  s_e7a28998dfb204::t_5a5ab40728a09e 1-56
+skills/excalidraw/SKILL.md
+  s_32fe00931bdc1f::t_b1abb43d65b41e 1-122
+skills/excalidraw/references/recipes.md
+  s_32fe00931bdc1f::t_2c2dde69645052 1-70
+skills/explain-code-flow/SKILL.md
+  s_32fe00931bdc1f::t_8c40012b5a2b4c 1-53
+skills/explain-code-flow/references/authoring-invariants.md
+  s_32fe00931bdc1f::t_d77856c4ee9e64 1-42
+skills/explain-code-flow/references/content-brief-by-type.md
+  s_32fe00931bdc1f::t_e8bd4355436abd 1-41
+skills/explain-code-flow/references/diagram-diff.md
+  s_32fe00931bdc1f::t_3f3a318812ab8b 1-9
+skills/explain-code-flow/references/repository-evidence.md
+  s_32fe00931bdc1f::t_f4a6722eb7c213 1-38
+skills/glab/SKILL.md
+  s_afacaf037bcdf2::t_5c8ce6b8a1c1cb 1-89
+skills/implement/SKILL.md
+  s_e7a28998dfb204::t_6db9657efbb6eb 1-23
+skills/jira/SKILL.md
+  s_afacaf037bcdf2::t_0a851c03007ed3 1-146
+skills/jira/references/commands.md
+  s_32fe00931bdc1f::t_80e6490f8ce411 1-251
+skills/markitdown/SKILL.md
+  s_e7a28998dfb204::t_e532ae801d1d78 1-30
+skills/modularity-design/LICENSE
+  s_e7a28998dfb204::t_5082077b3f40cc 1-7
+skills/modularity-design/SKILL.md
+  s_e7a28998dfb204::t_937f1a90d7d617 1-245
+skills/modularity-review/LICENSE
+  s_e7a28998dfb204::t_d990dc8f38cf05 1-7
+skills/modularity-review/SKILL.md
+  s_e7a28998dfb204::t_e9d23caba32d66 1-85
+skills/modularity-review/assets/template.html
+  s_e7a28998dfb204::t_de9bfbb771cc6f 1-317
+skills/modularity-review/references/document.md
+  s_e7a28998dfb204::t_5d5f957d2d586d 1-144
+skills/pptx/LICENSE.txt
+  s_e7a28998dfb204::t_b73224b1234239 1-202
+skills/pptx/SKILL.md
+  s_e7a28998dfb204::t_a5fe8f32fa406e 1-271
+skills/pptx/scripts/add_slide.py
+  s_e7a28998dfb204::t_4a0eb5d2024661 1-463
+skills/pptx/scripts/apply_theme.js
+  s_e7a28998dfb204::t_14ab383ae5b3bf 1-107
+skills/pptx/scripts/clean.py
+  s_e7a28998dfb204::t_0716697101df68 1-309
+skills/pptx/scripts/office/helpers/__init__.py
+  s_e7a28998dfb204::t_8b704fd61c58e9 1-129
+skills/pptx/scripts/office/helpers/pptx_chart.py
+  s_e7a28998dfb204::t_40dce001fb7389 1-283
+skills/pptx/scripts/office/helpers/pptx_slide.py
+  s_e7a28998dfb204::t_05e46debf201c8 1-100
+skills/pptx/scripts/office/helpers/pptx_theme.py
+  s_e7a28998dfb204::t_7547c78587da87 1-114
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd
+  s_e7a28998dfb204::t_fcc8bee0289308 1-1499
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd
+  s_e7a28998dfb204::t_cb7f5bbaed4fec 1-146
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd
+  s_e7a28998dfb204::t_c45c36e55f86bb 1-1085
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd
+  s_e7a28998dfb204::t_6abbee0ac2f920 1-11
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd
+  s_e7a28998dfb204::t_bbb4db24ddb37b 1-3081
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd
+  s_e7a28998dfb204::t_64d7059bfb0a19 1-23
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd
+  s_e7a28998dfb204::t_c628184e8dc42b 1-185
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd
+  s_e7a28998dfb204::t_895f64fc7a91d4 1-287
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd
+  s_e7a28998dfb204::t_7e436dbe97acf9 1-1676
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd
+  s_e7a28998dfb204::t_9e24a555f678c6 1-28
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd
+  s_e7a28998dfb204::t_5375d9cb533188 1-144
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd
+  s_e7a28998dfb204::t_76a9615c303e51 1-174
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd
+  s_e7a28998dfb204::t_b15f855e7ae512 1-25
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd
+  s_e7a28998dfb204::t_0de1b2f4ebd747 1-18
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd
+  s_e7a28998dfb204::t_e37b1287126115 1-59
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd
+  s_e7a28998dfb204::t_58b672a6940a0e 1-56
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd
+  s_e7a28998dfb204::t_7445bcb96b50ec 1-195
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd
+  s_e7a28998dfb204::t_44d46188814496 1-582
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd
+  s_e7a28998dfb204::t_ddcaaf91a43108 1-25
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd
+  s_e7a28998dfb204::t_9ba87ffe2b7bc3 1-4439
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd
+  s_e7a28998dfb204::t_fd02ea01d8a2f4 1-570
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd
+  s_e7a28998dfb204::t_a674ccc8a391dd 1-509
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd
+  s_e7a28998dfb204::t_24aee3ce9b2770 1-12
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd
+  s_e7a28998dfb204::t_a73bcd459d459e 1-108
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd
+  s_e7a28998dfb204::t_4596d61439a09b 1-96
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd
+  s_e7a28998dfb204::t_abdad59e347757 1-3646
+skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd
+  s_e7a28998dfb204::t_411e3042390e88 1-116
+skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd
+  s_e7a28998dfb204::t_442f18b5e072c8 1-42
+skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd
+  s_e7a28998dfb204::t_720222c457653c 1-50
+skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd
+  s_e7a28998dfb204::t_762d40060eac73 1-49
+skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd
+  s_e7a28998dfb204::t_0d95ee2c16f13f 1-33
+skills/pptx/scripts/office/schemas/mce/mc.xsd
+  s_e7a28998dfb204::t_5b4792ab86e17b 1-75
+skills/pptx/scripts/office/schemas/microsoft/wml-2010.xsd
+  s_e7a28998dfb204::t_fd20aac709e20c 1-560
+skills/pptx/scripts/office/schemas/microsoft/wml-2012.xsd
+  s_e7a28998dfb204::t_a79bd52e3d48d7 1-67
+skills/pptx/scripts/office/schemas/microsoft/wml-2018.xsd
+  s_e7a28998dfb204::t_d1c5eff1748c29 1-14
+skills/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd
+  s_e7a28998dfb204::t_bcece56e2e06bf 1-20
+skills/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd
+  s_e7a28998dfb204::t_1d65b5e6272b15 1-13
+skills/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd
+  s_e7a28998dfb204::t_a4e441fa41f33c 1-4
+skills/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd
+  s_e7a28998dfb204::t_e3840138308dee 1-8
+skills/pptx/scripts/office/soffice.py
+  s_e7a28998dfb204::t_6758037444fd3e 1-276
+skills/pptx/scripts/office/validate.py
+  s_e7a28998dfb204::t_b6e158a04c90aa 1-216
+skills/pptx/scripts/office/validators/__init__.py
+  s_e7a28998dfb204::t_e7ad3ff8c067fe 1-15
+skills/pptx/scripts/office/validators/base.py
+  s_e7a28998dfb204::t_722bf4e1b4df9b 1-887
+skills/pptx/scripts/office/validators/docx.py
+  s_e7a28998dfb204::t_e4ea452d47ec58 1-519
+skills/pptx/scripts/office/validators/pptx.py
+  s_e7a28998dfb204::t_906a8e10e5f7f8 1-549
+skills/pptx/scripts/office/validators/redlining.py
+  s_e7a28998dfb204::t_86af19ec14b9b6 1-478
+skills/pptx/scripts/slide_text.py
+  s_e7a28998dfb204::t_631e8cc9ad806e 1-132
+skills/pptx/scripts/thumbnail.py
+  s_e7a28998dfb204::t_cc729e1a9e297f 1-311
+skills/refactor/.skillspector-baseline.yaml
+  s_e7a28998dfb204::t_90a6b253668d99 1-5
+skills/refactor/SKILL.md
+  s_e7a28998dfb204::t_71777ad826b40d 1-40
+skills/refactor/agents/openai.yaml
+  s_e7a28998dfb204::t_17c5bc749b65fd 1-4
+skills/refactor/references/oss-javascript.md
+  s_e7a28998dfb204::t_ca0a3e2badd8fc 1-24
+skills/refactor/references/oss-libraries.md
+  s_e7a28998dfb204::t_ed7bce5203500a 1-19
+skills/refactor/references/oss-python.md
+  s_e7a28998dfb204::t_6bf2cd3d629496 1-55
+skills/refactor/references/oss-scan.md
+  s_e7a28998dfb204::t_212d8d007738c6 1-27
+skills/refactor/references/python-patterns/README.md
+  s_e7a28998dfb204::t_1b2b71fd032f0c 1-184
+skills/refactor/references/python-patterns/patterns/behavioral/catalog.py
+  s_e7a28998dfb204::t_9b83cc8843fc85 1-66,68-103,105-137,139-173
+skills/refactor/references/python-patterns/patterns/behavioral/chain_of_responsibility.py
+  s_e7a28998dfb204::t_11e2f6fda2900c 1-123
+skills/refactor/references/python-patterns/patterns/behavioral/chaining_method.py
+  s_e7a28998dfb204::t_f8f385841f3e55 1-37
+skills/refactor/references/python-patterns/patterns/behavioral/command.py
+  s_e7a28998dfb204::t_8a4eed68edb32d 1-105
+skills/refactor/references/python-patterns/patterns/behavioral/iterator.py
+  s_e7a28998dfb204::t_ae13670e7ee2b0 1-47
+skills/refactor/references/python-patterns/patterns/behavioral/iterator_alt.py
+  s_e7a28998dfb204::t_79c623634e903f 1-62
+skills/refactor/references/python-patterns/patterns/behavioral/mediator.py
+  s_e7a28998dfb204::t_60957a0fd78f6d 1-53
+skills/refactor/references/python-patterns/patterns/behavioral/memento.py
+  s_e7a28998dfb204::t_4eb43f724a6433 1-146
+skills/refactor/references/python-patterns/patterns/behavioral/observer.py
+  s_e7a28998dfb204::t_4ea1a9063381e0 1-135
+skills/refactor/references/python-patterns/patterns/behavioral/publish_subscribe.py
+  s_e7a28998dfb204::t_d5ce6e3b680e55 1-95
+skills/refactor/references/python-patterns/patterns/behavioral/registry.py
+  s_e7a28998dfb204::t_b81511aa1197ca 1-45
+skills/refactor/references/python-patterns/patterns/behavioral/servant.py
+  s_e7a28998dfb204::t_409b04e1b17bf3 1-131
+skills/refactor/references/python-patterns/patterns/behavioral/specification.py
+  s_e7a28998dfb204::t_ab054cced053ae 1-110
+skills/refactor/references/python-patterns/patterns/behavioral/state.py
+  s_e7a28998dfb204::t_b6bf10b0bd6365 1-96
+skills/refactor/references/python-patterns/patterns/behavioral/strategy.py
+  s_e7a28998dfb204::t_d1c8e87f7c8cfb 1-99
+skills/refactor/references/python-patterns/patterns/behavioral/template.py
+  s_e7a28998dfb204::t_5d8fc56ae8c01b 1-73
+skills/refactor/references/python-patterns/patterns/behavioral/visitor.py
+  s_e7a28998dfb204::t_e17a48a1c0d336 1-74
+skills/refactor/references/python-patterns/patterns/creational/abstract_factory.py
+  s_e7a28998dfb204::t_a40108c7330451 1-98
+skills/refactor/references/python-patterns/patterns/creational/borg.py
+  s_e7a28998dfb204::t_3bebbe8ef1dbe4 1-109
+skills/refactor/references/python-patterns/patterns/creational/builder.py
+  s_e7a28998dfb204::t_a08f35c8b7bae1 1-117
+skills/refactor/references/python-patterns/patterns/creational/factory.py
+  s_e7a28998dfb204::t_576e11f33c1587 1-78
+skills/refactor/references/python-patterns/patterns/creational/lazy_evaluation.py
+  s_e7a28998dfb204::t_fec8920a0ba762 1-120
+skills/refactor/references/python-patterns/patterns/creational/pool.py
+  s_e7a28998dfb204::t_0122a34ce048a3 1-94
+skills/refactor/references/python-patterns/patterns/creational/prototype.py
+  s_e7a28998dfb204::t_56ab1cf6b7b29b 1-83
+skills/refactor/references/python-patterns/patterns/dependency_injection.py
+  s_e7a28998dfb204::t_ea6a086ed35458 1-116
+skills/refactor/references/python-patterns/patterns/fundamental/delegation_pattern.py
+  s_e7a28998dfb204::t_cfd8bd6804e677 1-60
+skills/refactor/references/python-patterns/patterns/other/blackboard.py
+  s_e7a28998dfb204::t_4c4701895814f8 1-138
+skills/refactor/references/python-patterns/patterns/other/graph_search.py
+  s_e7a28998dfb204::t_e188e34b541082 1-158
+skills/refactor/references/python-patterns/patterns/other/hsm/hsm.py
+  s_e7a28998dfb204::t_d970a13de05a1d 1-177
+skills/refactor/references/python-patterns/patterns/structural/3-tier.py
+  s_e7a28998dfb204::t_e661856ceb615d 1-95
+skills/refactor/references/python-patterns/patterns/structural/adapter.py
+  s_e7a28998dfb204::t_b7cc83c246815c 1-126
+skills/refactor/references/python-patterns/patterns/structural/bridge.py
+  s_e7a28998dfb204::t_405ca710087aa4 1-56
+skills/refactor/references/python-patterns/patterns/structural/composite.py
+  s_e7a28998dfb204::t_460d7c52e9dff5 1-92
+skills/refactor/references/python-patterns/patterns/structural/decorator.py
+  s_e7a28998dfb204::t_e74e017a257880 1-74
+skills/refactor/references/python-patterns/patterns/structural/facade.py
+  s_e7a28998dfb204::t_cd015db626c5a3 1-97
+skills/refactor/references/python-patterns/patterns/structural/flyweight.py
+  s_e7a28998dfb204::t_2f735d2f7806b3 1-88
+skills/refactor/references/python-patterns/patterns/structural/flyweight_with_metaclass.py
+  s_e7a28998dfb204::t_4b7c79a4cd1949 1-63
+skills/refactor/references/python-patterns/patterns/structural/front_controller.py
+  s_e7a28998dfb204::t_42d748df0794ea 1-95
+skills/refactor/references/python-patterns/patterns/structural/mvc.py
+  s_e7a28998dfb204::t_e2bad0f8b0f782 1-216
+skills/refactor/references/python-patterns/patterns/structural/proxy.py
+  s_e7a28998dfb204::t_eeadaa8f8274b9 1-89
+skills/refactor/references/python-typing.md
+  s_e7a28998dfb204::t_27722d60f59288 1-36
+skills/refactor/references/review-contract.md
+  s_e7a28998dfb204::t_f9e1b1a5f2eef6 1-34
+skills/refactor/topics/nuclear.md
+  s_e7a28998dfb204::t_e3ab9a39bcb107 1-158
+skills/refactor/topics/oss.md
+  s_e7a28998dfb204::t_ce4e848dcb0a3d 1-21
+skills/refactor/topics/patterns.md
+  s_e7a28998dfb204::t_fd5d6002c94444 1-23
+skills/refactor/topics/tests.md
+  s_e7a28998dfb204::t_43156b66326d66 1-23
+skills/refactor/topics/types.md
+  s_e7a28998dfb204::t_22af736992dfdf 1-34
+skills/release/SKILL.md
+  s_e7a28998dfb204::t_7b9b2ab87f1f73 1-222
+skills/release/references/release-notes-template.md
+  s_e7a28998dfb204::t_5ff6a15ac3089d 1-33
+skills/security-review/cloud-infrastructure-security.md
+  s_e7a28998dfb204::t_5d3410044881d3 1-366
+skills/tdd/SKILL.md
+  s_e7a28998dfb204::t_582d5ce663774e 1-44
+skills/tdd/mocking.md
+  s_e7a28998dfb204::t_df6dc5ded90fb1 1-59
+skills/tdd/tests.md
+  s_e7a28998dfb204::t_1e9f3ece1657e8 1-77
+skills/update-docstrings/references/python.md
+  s_e7a28998dfb204::t_ceca070757f132 1-104
+skills/update-docstrings/references/rust.md
+  s_e7a28998dfb204::t_0bb1fae0a2890d 1-71
+skills/update-docstrings/references/typescript.md
+  s_e7a28998dfb204::t_1e39a53cd58886 1-75
+skills/write-documentation/SKILL.md
+  s_e7a28998dfb204::t_a2d337c2fff7b0 1-44
+skills/write-documentation/references/compass.md
+  s_e7a28998dfb204::t_f2a5bdecc369d9 1-39
+skills/write-documentation/references/explanation.md
+  s_e7a28998dfb204::t_067c8e8f1117b4 1-61
+skills/write-documentation/references/how-to.md
+  s_e7a28998dfb204::t_4ae9ba7638ac2b 1-66
+skills/write-documentation/references/reference.md
+  s_e7a28998dfb204::t_d599e78c3dd810 1-65
+skills/write-documentation/references/tutorial.md
+  s_e7a28998dfb204::t_12db9128f4c058 1-59
+skills/write-documentation/references/workflow.md
+  s_e7a28998dfb204::t_86c623fddb9604 1-36
+skills/wtf/SKILL.md
+  s_e7a28998dfb204::t_5585e5c65aa658 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "df247c0fb6daf338b10b272e2474d4cb32d0eaff",
+  "prompts": {},
+  "sessions": {
+    "s_32fe00931bdc1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf728710-e7d5-4f9e-9b21-37820d9b8bc9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_4a1beaabdffc9a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7678fb5f-5eea-4eab-a43c-8e2e9cf234d9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_83b007213db947": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-affa2932766168313",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_afacaf037bcdf2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ae134ba-450f-4cb2-9fba-5d8ab0d5e8c7",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_b2c89a36dceba8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777a2e21-240d-44d5-90f6-cdc488200c63",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_e7a28998dfb204": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59cf084a-7b92-445c-956e-e15b2c75f8ac",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
