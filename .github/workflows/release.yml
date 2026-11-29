@@ -3,7 +3,7 @@ name: Release
 on:
   push:
     branches: [main]
-    paths: [extensions/loom-mermaid/package.json]
+    paths: ["extensions/*/package.json"]
 
 permissions:
   contents: read
@@ -18,4 +18,8 @@ jobs:
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org
-      - run: npm publish extensions/loom-mermaid
+      - name: Publish every extension whose version is not on npm yet
+        run: |
+          for package in extensions/*/package.json; do
+            npm view $(jq -r '.name + "@" + .version' $package) version | grep -q . || npm publish $(dirname $package)
+          done
