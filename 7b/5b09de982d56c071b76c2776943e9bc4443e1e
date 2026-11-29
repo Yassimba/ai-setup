@@ -1,0 +1,131 @@
+.claude-plugin/marketplace.json
+  s_579ec55bd140f3::t_66da183081c413 1-21
+.gitignore
+  s_04c1ed08763cc9::t_0e68927d03662f 1-2
+.mcp.json
+  s_66a06ab5316241::t_122d7d4e8bcb67 1-5
+README.md
+  s_fbc5e7dba74fd7::t_9bf27cd8834c1b 1-88
+agents/comment-sicko.md
+  s_b11292f5030e4a::t_03cff2d822bdfc 1-32
+hooks/hooks.json
+  s_fbc5e7dba74fd7::t_da4da93c19d7ee 1-5
+hosts/hooks.ts
+  s_802111a7ea8c53::t_8240cae2f8c7ca 1-9
+hosts/opencode.ts
+  s_fbc5e7dba74fd7::t_4cbf26596a8470 1-82
+hosts/pi.ts
+  s_802111a7ea8c53::t_b4745e96af9ef7 1-7
+package-lock.json
+  s_579ec55bd140f3::t_f4503f438e9371 1-1787
+package.json
+  s_579ec55bd140f3::t_79257761118734 1-39
+renovate.json
+  s_579ec55bd140f3::t_9ec8cf55b04369 1-17
+skills-lock.json
+  s_b11292f5030e4a::t_486d703e5cece1 1-13
+skills/cleanup/SKILL.md
+  s_579ec55bd140f3::t_34320364accdb1 1-27
+skills/no-comments/SKILL.md
+  s_b11292f5030e4a::t_cdc1ea095e0617 1-26
+skills/write-readme/README.md
+  s_579ec55bd140f3::t_bb94a417c86d01 1-180
+skills/write-readme/SKILL.md
+  s_579ec55bd140f3::t_c54cd670aae6eb 1-82
+skills/write-readme/references/art-of-readme.md
+  s_579ec55bd140f3::t_85f0b87b7d6dc9 1-518
+skills/write-readme/references/make-a-readme.md
+  s_579ec55bd140f3::t_a72084fc0961dc 1-119
+skills/write-readme/references/standard-readme-example-maximal.md
+  s_579ec55bd140f3::t_a9ed9d02456723 1-68
+skills/write-readme/references/standard-readme-example-minimal.md
+  s_579ec55bd140f3::t_6cb7ad34682cb8 1-21
+skills/write-readme/references/standard-readme-spec.md
+  s_579ec55bd140f3::t_6b4c40f82375d8 1-242
+skills/write-readme/section-checklist.md
+  s_579ec55bd140f3::t_7991edb31b19b3 1-17
+skills/write-readme/style-guide.md
+  s_579ec55bd140f3::t_21e4a793ede76d 1-13
+skills/write-readme/templates/internal.md
+  s_579ec55bd140f3::t_0bb1f729e48a58 1-106
+skills/write-readme/templates/oss.md
+  s_579ec55bd140f3::t_19578620c3ae14 1-77
+skills/write-readme/templates/personal.md
+  s_579ec55bd140f3::t_c9ce2fe39f2c33 1-51
+skills/write-readme/templates/xdg-config.md
+  s_579ec55bd140f3::t_f27e28bb84390d 1-71
+skills/write-readme/using-references.md
+  s_579ec55bd140f3::t_d70d9188b516bf 1-35
+skills/write-simply/SKILL.md
+  s_579ec55bd140f3::t_be8cfbd2375192 1-60
+skills/write-simply/references/ai-patterns.md
+  s_579ec55bd140f3::t_57310e25353a29 1-47
+skills/write-simply/references/elements-of-style/02-elementary-rules-of-usage.md
+  s_579ec55bd140f3::t_0990674a9a0aaf 1-214
+skills/write-simply/references/elements-of-style/03-elementary-principles-of-composition.md
+  s_579ec55bd140f3::t_f299f1697464e6 1-398
+skills/write-simply/references/elements-of-style/04-a-few-matters-of-form.md
+  s_579ec55bd140f3::t_acde945f373ea5 1-89
+skills/write-simply/references/elements-of-style/05-words-and-expressions-commonly-misused.md
+  s_579ec55bd140f3::t_bff25cfb4ede3f 1-348
+skills/write-simply/references/humanizer.md
+  s_579ec55bd140f3::t_9b9466331dfe00 1-496
+skills/write-simply/references/signs-of-ai-writing.md
+  s_579ec55bd140f3::t_92ce9343e45fc5 1-902
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "7b5b09de982d56c071b76c2776943e9bc4443e1e",
+  "prompts": {},
+  "sessions": {
+    "s_04c1ed08763cc9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "002ae704-d10d-410b-9e48-1b592d4016e2",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_579ec55bd140f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6989ab02-fa69-417f-abfd-19e5af789057",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_66a06ab5316241": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e5b313f3-1300-4ca9-ac3e-6b4fa6ed6baf",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_802111a7ea8c53": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a4332d77763e55b5c",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_b11292f5030e4a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb9d8ec5-6c1a-4e09-86f3-798411e49f6e",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_fbc5e7dba74fd7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9e4e11d1-1cc3-4ae4-bab7-3ff9be31c837",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
