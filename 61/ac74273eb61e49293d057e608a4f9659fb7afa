@@ -1,0 +1,21 @@
+README.md
+  s_9082247bc838fe::t_c349ce07ef4e9e 57-119
+docs/assets/engineering-flow.html
+  s_9082247bc838fe::t_71714ce1c4acd8 1-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "61ac74273eb61e49293d057e608a4f9659fb7afa",
+  "prompts": {},
+  "sessions": {
+    "s_9082247bc838fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4f3a81e-a58c-49a8-87ce-9a69def098ef",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
