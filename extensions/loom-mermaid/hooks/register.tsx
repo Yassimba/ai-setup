@@ -4,12 +4,9 @@ import { resolveClassStyle } from "../src/loom-mermaid/class-style.ts";
 import type { Role } from "../src/loom-mermaid/types.ts";
 import { ansiLines, type Drawn, drawMessage, fenced, GUIDANCE } from "../src/shared.ts";
 
-/** The width a surface draws at before it has measured. */
 const DEFAULT_COLUMNS = 100;
-/** The columns the transcript keeps for a reply's bullet. */
-const GUTTER = 2;
+const BULLET_COLUMNS = 2;
 
-/** Dim frame, plain labels, cyan connectors: the renderer's ANSI theme as Text props. */
 const THEME: Partial<Record<Role, TextProps>> = {
   border: { dimColor: true },
   edge: { color: "cyan" },
@@ -17,32 +14,24 @@ const THEME: Partial<Record<Role, TextProps>> = {
   title: { bold: true },
 };
 
+type Span = Drawn["art"]["styled"][number][number];
+
+function spanStyle(span: Span, art: Drawn["art"]): TextProps {
+  const cls = resolveClassStyle(span.classes, art.classDefs);
+  const bold = cls?.bold === true;
+  const stroke = span.role === "border" ? cls?.stroke : undefined;
+  // It is never drawn dim: `dimColor` replaces a Text's color with the theme's grey.
+  if (stroke !== undefined) return { color: stroke, bold };
+  return { ...THEME[span.role], ...(bold ? { bold } : {}) };
+}
+
 function runs({ art }: Drawn) {
-  return art.styled.map((row) =>
-    row.map((span) => {
-      const themed = THEME[span.role] ?? {};
-      const cls = resolveClassStyle(span.classes, art.classDefs);
-      // Only `stroke` colors a border; fills and text colors stay with the theme.
-      // It is never drawn dim: `dimColor` replaces a Text's color with the theme's grey.
-      const stroke = span.role === "border" ? cls?.stroke : undefined;
-      const style =
-        stroke === undefined
-          ? { ...themed, ...(cls?.bold === true ? { bold: true } : {}) }
-          : { color: stroke, bold: cls?.bold === true };
-      return { text: span.text, href: span.href, style };
-    }),
-  );
+  return art.styled.map((row) => row.map((span) => ({ text: span.text, href: span.href, style: spanStyle(span, art) })));
 }
 
 const PENDING = "Drawing Mermaid…";
 
-/** The diagram as one Text per row, each run in its own style. */
-function diagram(
-  { Box, Link, Text }: Pick<Elements[RenderSurface], "Box" | "Link" | "Text">,
-  drawn: Drawn,
-  indent: string,
-  key: string,
-) {
+function diagram({ Box, Link, Text }: Pick<Elements[RenderSurface], "Box" | "Link" | "Text">, drawn: Drawn, indent: string, key: string) {
   return (
     <Box key={key} flexDirection="column">
       {runs(drawn).map((row, y) => (
@@ -50,11 +39,7 @@ function diagram(
           {indent}
           {row.map((run, x) => (
             <Text key={`run-${x}`} {...run.style}>
-              {run.href === undefined || run.text.trim() === "" ? (
-                run.text
-              ) : (
-                <Link href={run.href}>{run.text}</Link>
-              )}
+              {run.href === undefined || run.text.trim() === "" ? run.text : <Link href={run.href}>{run.text}</Link>}
             </Text>
           ))}
         </Text>
@@ -63,15 +48,8 @@ function diagram(
   );
 }
 
-/**
- * A streaming reply as its lines are shown: a Mermaid fence is withheld while
- * open and shows as its drawing once it closes. Lines only ever add to the end
- * of it, so what a new batch shows is what it adds; the band above the prompt
- * shows the fence still open, and the finished reply is drawn again by the
- * `AssistantMessage` site.
- */
-function shown(text: string, columns: number): string {
-  return drawMessage(text, columns, false)
+function transcriptText(text: string, columns: number): string {
+  return drawMessage(text, columns, { arriving: false })
     .map(({ raw, indent, drawing, fence }) => {
       if (fence === "open") return "";
       if (drawing === null || drawing === "pending") return raw;
@@ -80,46 +58,52 @@ function shown(text: string, columns: number): string {
     .join("");
 }
 
+function appendedTranscriptText(before: string, text: string, columns: number): string {
+  return transcriptText(text, columns).slice(transcriptText(before, columns).length);
+}
+
+const MAX_ARRIVING_REPLIES = 32;
+
+function rememberArriving(arriving: Map<string, string>, id: string, text: string): void {
+  arriving.delete(id);
+  arriving.set(id, text);
+  if (arriving.size > MAX_ARRIVING_REPLIES) arriving.delete(arriving.keys().next().value as string);
+}
+
+const drawsCharacterArt = (surfaces: readonly string[]) => surfaces.every((surface) => surface === "terminal");
+
 const arrivingFence = atom({ plugin: "loom-mermaid", key: "arriving" } as const, null);
 
 export const register: Register = (on) => {
   // The streaming event carries no width, so it draws at the last one a site was drawn at.
   let columns = DEFAULT_COLUMNS;
-  // ponytail: a reply that never sends its final batch keeps its text here; cap it if sessions leak.
   const arriving = new Map<string, string>();
 
   on("classic.MessageDisplay", async ($, e, next) => {
     const result = await next(e);
-    // Only the terminal shows character art: the apps draw Mermaid themselves and show ANSI codes as text.
-    if ((await $.session.surfaces()).some((surface) => surface !== "terminal")) return result;
+    if (!drawsCharacterArt(await $.session.surfaces())) return result;
     const before = arriving.get(e.message_id) ?? "";
     const text = before + e.delta;
     if (e.final) arriving.delete(e.message_id);
-    else arriving.set(e.message_id, text);
+    else rememberArriving(arriving, e.message_id, text);
 
-    const last = drawMessage(text, columns, true).at(-1);
+    const last = drawMessage(text, columns, { arriving: true }).at(-1);
     const open = !e.final && last?.fence === "open" ? last.raw : null;
     if ((await read($, arrivingFence)) !== open) await update($, arrivingFence, () => open);
 
-    const width = columns - GUTTER;
-    const displayContent = shown(text, width).slice(shown(before, width).length);
+    const displayContent = appendedTranscriptText(before, text, columns - BULLET_COLUMNS);
     return displayContent === e.delta ? result : { ...result, displayContent };
   });
 
-  // The open fence of a streaming reply, growing statement by statement above the prompt.
   on("ui.render", { component: "AbovePrompt" }, async ($, e, next) => {
     if (e.surface !== "terminal") return next(e);
     columns = e.viewport?.columns ?? columns;
     const fence = await read($, arrivingFence);
     if (fence === null || e.props.hasSurvey) return next(e);
-    const drawing = drawMessage(fence, e.props.bodyColumns, true)[0]?.drawing ?? null;
+    const drawing = drawMessage(fence, e.props.bodyColumns, { arriving: true })[0]?.drawing ?? null;
     if (drawing === null) return next(e);
     const ui = $.ui.resolve(e);
-    return drawing === "pending" ? (
-      <ui.Text italic>{PENDING}</ui.Text>
-    ) : (
-      diagram(ui, drawing, "", "preview")
-    );
+    return drawing === "pending" ? <ui.Text italic>{PENDING}</ui.Text> : diagram(ui, drawing, "", "preview");
   });
 
   on("prompt.compose", async (_$, e, next) => {
@@ -133,7 +117,7 @@ export const register: Register = (on) => {
     if (e.surface !== "terminal") return next(e);
     // The site carries no streaming flag, so an unclosed fence is one still arriving.
     columns = e.viewport?.columns ?? DEFAULT_COLUMNS;
-    const parts = drawMessage(e.props.text, columns - GUTTER, true);
+    const parts = drawMessage(e.props.text, columns - BULLET_COLUMNS, { arriving: true });
     if (parts.every((part) => part.drawing === null)) return next(e);
 
     const ui = $.ui.resolve(e);
@@ -155,11 +139,10 @@ export const register: Register = (on) => {
         })}
       </Box>
     );
-    // A hook that draws the reply draws its chrome too: the
-    // blank row above it, the bullet and the gutter.
+    const bullet = e.props.isFirstOfReply ? "⏺ " : "  ";
     return (
       <Box flexDirection="row" marginTop={1}>
-        <Text>{e.props.isFirstOfReply ? "⏺ " : "  "}</Text>
+        <Text>{bullet}</Text>
         {body}
       </Box>
     );

@@ -12,7 +12,7 @@ function codeSpan(line: string): string {
 export default function (pi: ExtensionAPI): void {
   pi.registerMarkdownTransformer((markdown, context) => {
     if (context.messageType === "assistant-thinking") return markdown;
-    return drawMessage(markdown, context.availableWidth, context.isStreaming === true)
+    return drawMessage(markdown, context.availableWidth, { arriving: context.isStreaming === true })
       .map(({ raw, indent, drawing }) => {
         if (drawing === null) return raw;
         if (drawing === "pending") return "_Drawing Mermaid…_\n";

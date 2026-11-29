@@ -1,13 +1,23 @@
 # Loom
 
-My favorite skills, subagents, MCP servers, hooks and extensions for coding
-agents, in one repo.
+My favorite add-ons for AI coding agents, in one repo. Install it once and
+your agent gets all of them.
+
+Loom works with Claude Code, GitHub Copilot CLI, Codex, Pi and OpenCode.
+
+## What you get
+
+| Part       | What it is                                                         |
+| ---------- | ------------------------------------------------------------------ |
+| Skill      | Instructions the agent follows for one kind of task, such as a code review |
+| Subagent   | A helper agent that the main agent hands a task to                 |
+| MCP server | A connection that lets the agent use an outside tool or service    |
+| Hook       | A script that runs by itself at a set moment, such as when a session starts |
+| Extension  | Code that changes the agent's own screen or commands               |
 
 ## Install
 
-Pick the coding agent you use and use the install command below to install the complete setup.
-
-If you only want a specific selection check the commands in the next section.
+Run the lines for the agent you use.
 
 **Claude Code**
 
@@ -42,61 +52,58 @@ pi install git:github.com/Yassimba/loom
 opencode plugin add github:Yassimba/loom
 ```
 
-## Don't want everything?
+On OpenCode 1, leave out `add`.
 
-`loom` gives you all of it. If that is too much, install a role: a smaller set
-of skills for one kind of work.
+## Install only part of it
 
-| Role           | For                            |
-| -------------- | ------------------------------ |
-| `loom-general` | The skills every role includes |
-| `loom-dev`     | Developers                     |
+`loom` installs every skill. If that is too much, install roles instead. A
+role is a group of skills for one kind of work.
 
-Use the role's name where the install lines say `loom`:
+| Role            | For              |
+| --------------- | ---------------- |
+| `loom-general`  | Any kind of work |
+| `loom-dev`      | Developers       |
+| `loom-frontend` | Frontend work    |
+
+Use a role's name in place of `loom`, once for each role you want:
 
 ```bash
+claude plugin install loom-general@loom
 claude plugin install loom-dev@loom
 ```
 
-OpenCode has no install line for a role. Set it in `opencode.json`:
+In Pi and OpenCode 2, install Loom and type `/roles` to pick them.
 
-```json
-{
-  "plugins": [
-    { "package": "github:Yassimba/loom", "options": { "role": "loom-dev" } }
-  ]
-}
-```
+[More about roles](https://yassimba.github.io/loom/roles/), including
+OpenCode 1 and Copilot.
 
-Copilot and Pi can't do roles yet. They always get everything.
+## Extras
 
-## Mermaid diagrams in the terminal
+Pi gets all of these with Loom. In Claude Code, each one is its own install.
 
-[loom-mermaid](extensions/loom-mermaid) draws the Mermaid diagrams in a reply
-as colored character art, and tells the agent to use a diagram when one is
-clearer than text. It works in Pi and Claude Code.
+| Extra          | What it does                                                | Claude Code                               |
+| -------------- | ----------------------------------------------------------- | ----------------------------------------- |
+| `loom-mermaid` | Draws the diagrams in a reply in your terminal              | `claude plugin install loom-mermaid@loom` |
+| `loom-banner`  | Shows the Loom logo, and tells you when Loom has an update  | `claude plugin install loom-banner@loom`  |
+| `ponytail`     | Keeps the agent to the smallest change that solves the task | `claude plugin install ponytail@loom`     |
+| `pi-fast`      | Adds `/fast` to Pi, which asks for quicker responses        | Pi only                                   |
 
-```
-┌─────┐    ┌─────┐    ╔═══════╗
-│ Old ├───▶│ New ├───▶║ Ship? ║
-└─────┘    └─────┘    ╚═══════╝
-```
+[More about the extras](https://yassimba.github.io/loom/extras/): setup in
+each agent, and the Pi packages from other authors that come with Loom.
 
-**Pi** gets it with Loom. Turn off Pi's own Mermaid drawing so that this one
-can draw: set `markdown.mermaid` to `"off"` in `~/.pi/agent/settings.json`,
-then run `/reload`.
+## Update
 
-**Claude Code** installs it as its own plugin:
+**Claude Code**
 
 ```bash
-claude plugin install loom-mermaid@loom
+claude plugin marketplace update loom
+claude plugin update loom@loom
 ```
 
-Want only the diagrams in Pi, without the rest of Loom? Install the npm
-package:
+**Pi**
 
 ```bash
-pi install npm:@yassimba/pi-loom-mermaid
+pi update
 ```
 
 ## What works where
@@ -109,9 +116,11 @@ pi install npm:@yassimba/pi-loom-mermaid
 | Hooks       |      ✓      |    ✓    |       |  ✓  |    ✓     |
 | Extensions  |      ✓      |    ✓    |       |  ✓  |    ✓     |
 
-Two catches in Copilot: hooks only run in a folder you trust, and extensions
-only load when you start it with `--experimental`.
+In Copilot, hooks only run in a folder you trust, and extensions only load
+when you start it with `--experimental`.
 
 ## Credits
 
-This repo is made up of great existing skills and extensions and some of my own edits, original skills.
+Loom collects skills and extensions by other people, next to some of my own.
+Each one from someone else is listed with its source in
+[`skills-lock.json`](https://github.com/Yassimba/loom/blob/main/skills-lock.json).

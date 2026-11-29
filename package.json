@@ -1,9 +1,19 @@
 {
   "name": "loom",
-  "version": "0.1.0",
+  "version": "1.17.0",
+  "private": true,
   "type": "module",
+  "workspaces": [
+    ".",
+    "extensions/*"
+  ],
   "scripts": {
-    "test": "node scripts/check.mjs",
+    "check": "turbo run lint test scan docs",
+    "test": "node scripts/check.mjs && claude plugin validate . && bun hosts/opencode.ts",
+    "lint": "biome check",
+    "format": "biome check --write",
+    "scan": "ls -d skills/* | xargs -P 4 -I {} uvx --from git+https://github.com/NVIDIA/skillspector.git@v2.13.7 skillspector scan {} --no-llm --baseline .github/skillspector-baseline.yaml",
+    "docs": "uvx zensical@0.1.4 build --clean",
     "update-skills": "node scripts/update-skills.mjs"
   },
   "keywords": [
@@ -11,17 +21,25 @@
   ],
   "main": "./hosts/opencode.ts",
   "exports": {
-    ".": "./hosts/opencode.ts"
+    ".": "./hosts/opencode.ts",
+    "./tui": "./hosts/opencode-tui.ts"
   },
   "pi": {
     "extensions": [
       "./hosts/pi.ts",
       "./extensions/*/pi.ts",
-      "./node_modules/@tintinweb/pi-subagents/src/index.ts"
+      "./node_modules/@dietrichgebert/ponytail/pi-extension/index.js",
+      "./node_modules/@ff-labs/pi-fff/src/index.ts",
+      "./node_modules/@gotgenes/pi-anthropic-auth/src/index.ts",
+      "./node_modules/@tintinweb/pi-subagents/src/index.ts",
+      "./node_modules/i-have-adhd/extensions/i-have-adhd.ts",
+      "./node_modules/pi-autoresearch/extensions/pi-autoresearch/index.ts",
+      "./node_modules/pi-rewind-hook/index.ts",
+      "./node_modules/pi-web-access/dist/index.js"
     ],
     "skills": [
-      "./skills",
-      "./node_modules/@tintinweb/pi-subagents/skills"
+      "./node_modules/@tintinweb/pi-subagents/skills",
+      "./node_modules/pi-autoresearch/skills"
     ],
     "subagents": {
       "agents": [
@@ -30,19 +48,36 @@
     }
   },
   "dependencies": {
-    "@tintinweb/pi-subagents": "0.26.3"
+    "@dietrichgebert/ponytail": "5.3.3",
+    "@ff-labs/pi-fff": "0.11.0",
+    "@gotgenes/pi-anthropic-auth": "3.7.0",
+    "@tintinweb/pi-subagents": "0.26.3",
+    "i-have-adhd": "github:ayghri/i-have-adhd#v0.4.1",
+    "pi-autoresearch": "1.9.0",
+    "pi-rewind-hook": "1.8.9",
+    "pi-web-access": "0.48.0"
   },
   "importedAgents": {
-    "no-comments": [
-      "harness/pstack/claude-code/agents/comment-sicko.md"
+    "impeccable": [
+      "plugin/agents/impeccable-asset-producer.md",
+      "plugin/agents/impeccable-documenter.md",
+      "plugin/agents/impeccable-finish-reviewer.md",
+      "plugin/agents/impeccable-manual-edit-applier.md",
+      "plugin/agents/impeccable-motion-reviewer.md"
     ]
   },
-  "private": true,
-  "workspaces": [
-    ".",
-    "extensions/*"
-  ],
   "devDependencies": {
-    "@changesets/cli": "3.1.0"
+    "@anthropic-ai/claude-code": "2.1.332",
+    "@biomejs/biome": "2.6.9",
+    "@changesets/cli": "3.1.0",
+    "bun": "1.4.5",
+    "turbo": "2.11.13"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "npm",
+      "version": "^11",
+      "onFail": "warn"
+    }
   }
 }

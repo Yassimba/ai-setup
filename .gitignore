@@ -1,3 +1,6 @@
 ai-docs/
 node_modules/
 extensions/*/.claude-plugin/types/
+site/
+.turbo/
+.cache/

@@ -8,24 +8,22 @@
       "description": "Other people's plugins in the marketplace, written as repo, ref, sha",
       "customType": "regex",
       "managerFilePatterns": ["/^\\.claude-plugin/marketplace\\.json$/"],
-      "matchStrings": [
-        "\"repo\": \"(?<depName>[^\"]+)\",\\s*\"ref\": \"(?<currentValue>[^\"]+)\",\\s*\"sha\": \"(?<currentDigest>[a-f0-9]{40})\""
-      ],
+      "matchStrings": ["\"repo\": \"(?<depName>[^\"]+)\",\\s*\"ref\": \"(?<currentValue>[^\"]+)\",\\s*\"sha\": \"(?<currentDigest>[a-f0-9]{40})\""],
       "datasourceTemplate": "github-tags"
     },
     {
-      "description": "npm tools that CI runs with npx, written as npx -y name@version",
+      "description": "The skill scanner that the scan script runs with uvx, written as github.com/owner/repo.git@tag",
       "customType": "regex",
-      "managerFilePatterns": ["/^\\.github/workflows/"],
-      "matchStrings": ["npx -y (?<depName>\\S+)@(?<currentValue>\\S+)"],
-      "datasourceTemplate": "npm"
-    },
-    {
-      "description": "GitHub tools that CI installs with pipx, written as github.com/owner/repo.git@tag",
-      "customType": "regex",
-      "managerFilePatterns": ["/^\\.github/workflows/"],
+      "managerFilePatterns": ["/^package\\.json$/"],
       "matchStrings": ["github\\.com/(?<depName>[^/\\s]+/[^/\\s]+)\\.git@(?<currentValue>\\S+)"],
       "datasourceTemplate": "github-tags"
+    },
+    {
+      "description": "Python tools that scripts run with uvx, written as uvx name@version",
+      "customType": "regex",
+      "managerFilePatterns": ["/^package\\.json$/"],
+      "matchStrings": ["uvx (?<depName>[^\\s@]+)@(?<currentValue>[^\\s\"]+)"],
+      "datasourceTemplate": "pypi"
     }
   ]
 }

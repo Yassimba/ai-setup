@@ -1,13 +1,10 @@
 export type Fence = {
-  /** The diagram source, the fence's own indentation removed. */
   source: string;
   indent: string;
   closed: boolean;
-  /** Inside a list item, where the drawing keeps the item's indentation. */
   nested: boolean;
 };
 
-/** A run of a markdown document: text passed through as written, or one Mermaid fence. */
 export type Segment = { raw: string; mermaid?: Fence };
 
 const OPENER = /^([ \t]*)(`{3,}|~{3,})[ \t]*(.*)$/;
@@ -15,34 +12,27 @@ const LIST_ITEM = /^ {0,3}(?:[-*+]|\d{1,9}[.)])(?:[ \t]|$)/;
 
 type Opener = { indent: string; fence: string; info: string; nested: boolean };
 
-/**
- * The fence a line opens, if any. Outside a list four columns of indent make
- * an indented code block, and a backtick fence's info string holds no backtick.
- */
 function opener(body: string, inList: boolean): Opener | null {
   const open = body.match(OPENER);
   if (open === null) return null;
   const [, indent = "", fence = "", info = ""] = open;
   const nested = inList && indent.length > 0;
-  if (!nested && indent.replaceAll("\t", "    ").length > 3) return null;
-  if (fence.startsWith("`") && info.includes("`")) return null;
+  const isIndentedCodeBlock = !nested && indent.replaceAll("\t", "    ").length > 3;
+  const isInlineCode = fence.startsWith("`") && info.includes("`");
+  if (isIndentedCodeBlock || isInlineCode) return null;
   return { indent, fence, info, nested };
 }
 
-/** The line closing the fence opened at `start`, or `lines.length` when none does. */
-function closerAt(lines: string[], start: number, { fence, nested }: Opener): number {
-  const closer = new RegExp(
-    `^${nested ? "[ \\t]*" : " {0,3}"}${fence[0]}{${fence.length},}[ \\t]*\\r?\\n?$`,
-  );
-  let end = start + 1;
-  while (end < lines.length && !closer.test(lines[end] as string)) end++;
-  return end;
+function closerAt(lines: string[], start: number, { fence, nested }: Opener): number | undefined {
+  const closer = new RegExp(`^${nested ? "[ \\t]*" : " {0,3}"}${fence[0]}{${fence.length},}[ \\t]*\\r?\\n?$`);
+  const at = lines.findIndex((line, i) => i > start && closer.test(line));
+  return at === -1 ? undefined : at;
 }
 
-/** A list stays open until an unindented line follows a blank one. */
 function isListOpen(body: string, inList: boolean, afterBlank: boolean): boolean {
   if (LIST_ITEM.test(body)) return true;
-  return inList && !(afterBlank && !/^[ \t]/.test(body));
+  const endsList = afterBlank && !/^[ \t]/.test(body);
+  return inList && !endsList;
 }
 
 function mermaidFence(content: string[], open: Opener, closed: boolean): Fence | undefined {
@@ -57,11 +47,6 @@ function mermaidFence(content: string[], open: Opener, closed: boolean): Fence |
   };
 }
 
-/**
- * Split markdown at its Mermaid fences. Every fence is tracked, so a Mermaid
- * example quoted inside another code block stays text; joining each `raw`
- * gives the document back.
- */
 export function scanFences(markdown: string): Segment[] {
   const lines = markdown.match(/[^\n]*\n|[^\n]+/g) ?? [];
   const segments: Segment[] = [];
@@ -82,8 +67,9 @@ export function scanFences(markdown: string): Segment[] {
       continue;
     }
 
-    const end = closerAt(lines, i, open);
-    const closed = end < lines.length;
+    const closer = closerAt(lines, i, open);
+    const closed = closer !== undefined;
+    const end = closer ?? lines.length;
     const next = closed ? end + 1 : end;
     const raw = lines.slice(i, next).join("");
     const mermaid = mermaidFence(lines.slice(i + 1, end), open, closed);
