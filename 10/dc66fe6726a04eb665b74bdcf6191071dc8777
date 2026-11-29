@@ -1,0 +1,19 @@
+.changeset/trim-release-skill.md
+  s_ebdbc225597934::t_16ad49845c510a 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "10dc66fe6726a04eb665b74bdcf6191071dc8777",
+  "prompts": {},
+  "sessions": {
+    "s_ebdbc225597934": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a23ccb9-11e3-422a-9af0-c73d6de285b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
