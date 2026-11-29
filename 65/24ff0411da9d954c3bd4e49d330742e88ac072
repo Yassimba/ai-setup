@@ -1,0 +1,33 @@
+skills/setup-loom/SKILL.md
+  s_c0f6e0b312e180::t_cafb59758a09ec 1-57
+skills/setup-loom/issue-tracker-beads.md
+  s_8633b4d2cf598f::t_556e242063b983 1-55
+skills/setup-loom/issue-tracker-local.md
+  s_8633b4d2cf598f::t_516bb234c86b9e 1-29
+skills/setup-matt-pocock-skills/SKILL.md
+  s_8633b4d2cf598f::t_c44b9968090728 3,6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6524ff0411da9d954c3bd4e49d330742e88ac072",
+  "prompts": {},
+  "sessions": {
+    "s_8633b4d2cf598f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c61e254a-f6a9-480a-9c28-6ffcbfe6902e",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_c0f6e0b312e180": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0eb8482d-e520-481d-aca4-58f9b1d8356c",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
