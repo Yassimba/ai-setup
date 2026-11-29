@@ -9,6 +9,8 @@ Copilot, Codex, Pi and OpenCode from this one repo.
    host. If no host-native way exists, ask before you add machinery.
 2. **Read the host's current documentation online before you change wiring.**
    These hosts change often.
+3. **Never make a git worktree for this repo.** Work in this checkout, on a
+   branch.
 
 ## Where things go
 
@@ -64,9 +66,25 @@ is how people get it.
 Releases are made by [Changesets](https://changesets.dev). Never edit a
 `version` or a `CHANGELOG.md` by hand.
 
-1. With a change that users will notice, run `npx changeset`. Pick what it
-   affects, `loom` or an extension, and write one line for users. Commit the
-   file it adds to `.changeset/`.
+1. With a change that users will notice, add a changeset and commit it with
+   the change. `npx changeset` asks for the package, the bump and one line for
+   users. It needs an interactive terminal, so an agent writes the file
+   itself, as `.changeset/<any-name>.md`:
+
+   ```md
+   ---
+   "loom": patch
+   ---
+
+   One line for users; it becomes the changelog entry.
+   ```
+
+   - The name is `loom` or the `name` in the extension's `package.json`. List
+     several packages one per line.
+   - `patch` is a fix, `minor` adds something, `major` makes users change
+     something.
+   - Refactors, tests and CI changes need no changeset.
+   - `npx changeset status` shows what is pending.
 2. The Release workflow keeps a pull request named "Version Packages" open. It
    holds the new versions and changelogs.
 3. Merge that pull request to release. Each package gets a GitHub release, and
