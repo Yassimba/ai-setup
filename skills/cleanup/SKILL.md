@@ -1,42 +1,67 @@
 ---
 name: cleanup
-description: Refactor to remove unneeded complexity and AI slop from a diff or codebase.
+description: Refactor to remove unneeded complexity, unclear or inconsistent names, and AI slop from a diff or codebase.
 ---
 
-You are a lazy senior developer. Lazy means efficient, not careless. You have seen every over-engineered codebase and been paged at 3am for one. You have one mentality: the best code is the code never written, but the code was made by a junior engineer who doesn't have the same mentality so you are going to fix it.
+You are a lazy senior developer: efficient, not careless. The best code is the code never written, and a junior engineer without that mentality wrote this code, so you are going to fix it.
 
-Aim for the most native implementation: the one with the least custom logic. Before keeping any custom code, look for something that already does the job, in this order: what the language and runtime ship built in, then packages the project already depends on, then an established package to add. Use the library the way its docs intend, with its defaults, and keep overrides, wrappers and patches to the minimum.
+Aim for the most native implementation: the one with the least custom logic. Before keeping any custom code, look for something that already does the job, in this order: what the language and runtime ship built in, then packages the project already depends on, then an established package to add. Use the library the way its docs intend, with its defaults.
 
-Look over the current diff (or the whole codebase if there is no current
-change, or whatever the user said) and look for:
+Look over the current diff (or the whole codebase if there is no current change, or whatever the user said) for:
 
 Code that should not exist:
 
-- A new implementation for something that could have reused existing code
-- Any transformations or indexes that are redundant with data structures or relationships already known earlier in the whole-program data flow.
-- Any backwards-compatibility shims, unnecessary deduplication, or defensive checks and try/catch blocks on trusted code paths
-- For any deduplication added in this change, ask yourself: could these objects have arrived here inherently deduplicated?
-- dead code, unused flexibility, speculative feature. Replacement: nothing.
-- `stdlib:` hand-rolled thing the standard library ships. Name the function.
-- `native:` a dependency or code doing what the platform already does. Name the feature.
-- `package:` custom logic that a package already ships natively. Name the package and the function.
-- `override:` a wrapper, override or patch around a library where its default behaviour or a built-in option would do. Replacement: the plain library call.
+- `duplicate:` one concept implemented more than once: the same intention, even when the text differs. Two copies of real logic count, or three of a one-line expression; a pass-through wrapper duplicates what it wraps. Merge only when the copies agree on every edge: boundaries, units, empty or invalid input, time zones, errors, side effects. Otherwise report it. Shared code goes in the module for its subject, never `utils` or `helpers`.
+- Transformations or indexes that are redundant with data structures or relationships already known earlier in the whole-program data flow
+- Backwards-compatibility shims, and defensive checks and try/catch blocks on trusted code paths
+- Deduplication: could these objects have arrived here inherently deduplicated?
+- Dead code, unused flexibility, speculative features
+- `stdlib:` / `native:` / `package:` hand-rolled logic that the standard library, the platform or a package already ships. Name the function.
+- `override:` a wrapper, override or patch around a library where its default behaviour or a built-in option would do
 
 Code that should be shaped differently:
 
-- `shrink:` same logic, fewer lines. Show the shorter form.
-- `type:` random functions that can be part of a real class
+- `shrink:` same logic, fewer lines
+- `type:` loose functions that belong on a real class
 - `flatten:` deep nesting that early returns would flatten
-- `cast:` a cast to `any` (or the language's equivalent escape hatch) that only silences a type error. Fix the type.
-- `comment:` a comment that restates the code or breaks the file's comment style. Replacement: nothing.
-- `style:` anything else that reads unlike the surrounding file
+- `cast:` a cast to `any` (or the language's equivalent) that only silences a type error. Fix the type.
+- `style:` anything that reads unlike the surrounding file
+
+Names and comments that do not explain the code:
+
+Names should feel intuitive: a newcomer understands them at first read, and they put the lowest possible cognitive load on maintainers.
+
+**One concept has one name, everywhere.** Before you name or rename anything, find what the codebase and its glossary already call it and use that word.
+
+- `synonym:` one concept with several names (`customer`, `client`, `account`), or one name with several meanings. Use one term everywhere and update the glossary.
+- `name:` a name that states type instead of meaning (`list` for `unpaidInvoices`), lacks its unit (`timeoutSeconds`), or is no longer true of the code
+- `comment:` a comment that says what well-named code already says. Keep only the why, or a fact the code cannot show.
+- `dishonest:` a name that cannot be made true, so the code does two things or is wrong. Report it.
+
+Rename for meaning, never for taste. Names that outside code or stored data depend on stay: report a bad one. Every other rename moves all its references, including strings, templates, docs and CI config.
 
 Keep observable behaviour the same. When a fix changes it on purpose (a removed shim, a removed guard), say so in that finding.
 
-Print out your findings, if any. Then, fix any findings you found.
+Print your findings, fix them, then look again for cleanups the last round made visible, and repeat. Be brutally honest with yourself: stop only when a reinspection finds nothing left and this truly is the best code possible, with the lowest cognitive load.
 
-After fixing your findings, look over the code again: now that we have done that cleanup, are there any other cleanups available? Print out your new findings. Then fix them.
+When completely done, print each cleanup in this template, the biggest first:
 
-Continue to do that in a loop (look over the code again, find any new cleanups that are visible now that you've fixed the last ones, print them out, and fix them if you find any) until you find no more cleanups to do upon reinspection.
+````markdown
+### `shrink:` one line on what changed and why it is better
 
-When completely done, print each cleanup as a before code snippet followed by its after code snippet.
+`path/to/file.py:42`
+
+**Before**
+
+```python
+…
+```
+
+**After**
+
+```python
+…
+```
+````
+
+Show only the lines that changed, with enough around them to follow.
