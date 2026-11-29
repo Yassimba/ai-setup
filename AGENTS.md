@@ -54,10 +54,13 @@ Put the logic in `src/` with no host or npm imports, as plain `.mjs`, or as
 Code and OpenCode do). The host files only pass calls between the host and
 `src/`.
 
-`loom-mermaid` is also on npm, for people who want it in Pi without the rest
-of Loom. To release it, raise `version` in its `package.json`. The Release
-workflow publishes it when that change reaches `main`. Do not rename
-`release.yml`: npm trusts the workflow by its file name.
+To also offer an extension on its own in Pi, give it a `package.json` with a
+name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. The
+Release workflow publishes every extension whose `version` is not on npm yet,
+so raise `version` to release. An extension for Claude Code only needs no
+`package.json`: its marketplace entry is how people get it.
+
+Do not rename `release.yml`: npm trusts the workflow by its file name.
 
 ## Role
 
