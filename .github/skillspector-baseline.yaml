@@ -88,3 +88,45 @@ rules:
   - id: E1
     path: scripts/live-browser.js
     reason: impeccable, the live preview page posts to its own local server on localhost
+  - id: TM1
+    path: SKILL.md
+    reason: pptx, documents deleting the old output file before zipping the new one
+  - id: TM2
+    path: SKILL.md
+    reason: pptx, documents deleting the old output file before zipping the new one
+  - id: E2
+    path: scripts/office/soffice.py
+    reason: pptx, copies the environment to start LibreOffice headless, sends it nowhere
+  - id: P2
+    path: assets/example-high-level-dark.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: P2
+    path: assets/example-high-level.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: AR2
+    path: assets/example-journey-dark.html
+    reason: diagram-design, label text in an example user-journey diagram ("no warning at 80%")
+  - id: AR2
+    path: assets/example-journey-full.html
+    reason: diagram-design, label text in an example user-journey diagram ("no warning at 80%")
+  - id: AR2
+    path: assets/example-journey.html
+    reason: diagram-design, label text in an example user-journey diagram ("no warning at 80%")
+  - id: PE3
+    path: assets/example-sequence-oauth-full.html
+    reason: diagram-design, prose in an example OAuth sequence diagram that mentions an access token
+  - id: P2
+    path: assets/example-sequence-oauth.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: P2
+    path: assets/example-timeline-dark.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: P2
+    path: assets/example-timeline-full.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: P2
+    path: assets/example-timeline.html
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: P2
+    path: references/export.md
+    reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
