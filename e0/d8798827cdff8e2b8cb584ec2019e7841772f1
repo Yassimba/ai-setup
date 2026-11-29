@@ -1,0 +1,337 @@
+.changeset/always-on-skills.md
+  s_87a9bec40a8ed0::t_690d2f13ba6805 1-5
+.changeset/blueprint-modularity.md
+  s_451cf1d9812b50::t_0f89f62a805627 1-5
+.changeset/cleanup-deslop.md
+  s_87a9bec40a8ed0::t_907dc6325ac7cb 1-5
+.changeset/code-review-quality.md
+  s_451cf1d9812b50::t_98b312c056fe54 1-5
+.changeset/deepen.md
+  s_8f61322818d69f::t_0059dbc4ae013c 1-5
+.changeset/fix-modularity-skills.md
+  s_451cf1d9812b50::t_307d8704b7eee2 1-5
+.changeset/grill-bdd.md
+  s_7ea19f8d4357b0::t_dcd6485965f9a2 1-5
+.changeset/new-skills.md
+  s_26a6dcedb855f9::t_e79a4c62f5e963 5
+.changeset/refactor-tests-landmines.md
+  s_4f49d94896d66b::t_b22a0b5340ce30 1-5
+.changeset/refactor-tests-mutation.md
+  s_9082247bc838fe::t_bc724de05ce292 1-5
+.changeset/security-audit.md
+  s_55b43f466a32cb::t_5dd65a7d926f5e 1-5
+.claude-plugin/marketplace.json
+  s_87a9bec40a8ed0::t_0107615141d72b 19
+AGENTS.md
+  s_87a9bec40a8ed0::t_adf2c27c2d6fa4 36-40,42-46
+README.md
+  s_9082247bc838fe::t_146a0a8ed8d96a 79
+docs/extras.md
+  s_87a9bec40a8ed0::t_d8e8ec2ee52f3f 53,55,57-62,64-65,67-68,70-71
+hooks/hooks.json
+  s_87a9bec40a8ed0::t_c8b491f7e36f9d 3-21
+hooks/scripts/load-skill.mjs
+  s_87a9bec40a8ed0::t_b1fd86f4344e17 1-16
+hosts/hooks.ts
+  s_87a9bec40a8ed0::t_99b3f10c7676f4 3,8,10-30
+hosts/pi.ts
+  s_87a9bec40a8ed0::t_a3cadc247e06f4 14-21
+package-lock.json
+  s_87a9bec40a8ed0::t_17e2d1d718913f 3,9,41
+skills-lock.json
+  s_24017ce00d541c::t_3a9b0858ab5620 133-140
+skills/bdd/SKILL.md
+  s_7ea19f8d4357b0::t_6f1e3f2ddbf0da 3,6,8,10,12,14,16-23,25,27,29,31,33-36,38-40,42,44-75
+skills/bdd/references/automate.md
+  s_ddabe24d6b0cfd::t_5b6f5166201531 1-43
+skills/blueprint/references/modularity-design.md
+  s_451cf1d9812b50::t_a39405520e6227 1,3,5,7,9,11,13-15,17,19-22,24,26,28,34-36,38,40-43,45,47,49,51-53,55,57,59,61
+skills/cleanup/SKILL.md
+  s_8e1dd01a3a7fbe::t_65b35861ac30b2 44-50
+skills/code-review/SKILL.md
+  s_8633b4d2cf598f::t_55da5d71b65622 3,6,9-10,12,18,20-22,26,46,61,63,67,69,73,79-80,83,87,89,93
+skills/code-review/agents/openai.yaml
+  s_451cf1d9812b50::t_c8b30750786287 3
+skills/code-review/quality-reviewer.md
+  s_451cf1d9812b50::t_9862a4da657a34 1-7,9-12,16-20,23-25,27,31-35,39,41,44,46,49,53-54,58-59,61,63-65,67
+skills/deepen/SKILL.md
+  s_8f61322818d69f::t_8182ae3c3ca1b5 1-23
+skills/diagnosing-bugs/SKILL.md
+  s_c7ef162ec132e7::t_228055e2169a0f 116-128,152
+skills/irrefutable-formal-proof/SKILL.md
+  s_26a6dcedb855f9::t_49f47350a83508 1-5,7,9,11,13,15-17,19,21,23-29
+skills/irrefutable-formal-proof/chart.md
+  s_451cf1d9812b50::t_5494a2673e69b8 1
+skills/irrefutable-formal-proof/create.md
+  s_26a6dcedb855f9::t_3eb109982fced9 1,3,17-25,27,39,43,45
+skills/irrefutable-formal-proof/maintain.md
+  s_26a6dcedb855f9::t_99445650a1a9df 1,3,16,29-30
+skills/irrefutable-formal-proof/references/everystate.md
+  s_26a6dcedb855f9::t_e23b61456403ab 1-104
+skills/irrefutable-formal-proof/references/tla.md
+  s_26a6dcedb855f9::t_df1201d6d35e8b 3-14,67
+skills/irrefutable-formal-proof/scripts/backends/report.ts
+  s_24017ce00d541c::t_f5c95b83666c6f 5,48
+skills/irrefutable-formal-proof/scripts/frontends/config.ts
+  s_8e1dd01a3a7fbe::t_2a8a5b8848beca 7
+skills/irrefutable-formal-proof/scripts/frontends/marks.ts
+  s_24017ce00d541c::t_4fa480b23c6b41 1-2,84-85
+skills/irrefutable-formal-proof/scripts/frontends/messages.ts
+  s_24017ce00d541c::t_1174aba7526fd2 1-2,14,47,53-62
+skills/irrefutable-formal-proof/scripts/frontends/trace.ts
+  s_24017ce00d541c::t_426b8d4e50e892 2,15-16
+skills/irrefutable-formal-proof/scripts/ir.ts
+  s_24017ce00d541c::t_a1af482e9fe008 16,48,87,245
+skills/irrefutable-formal-proof/scripts/janitor.ts
+  s_26a6dcedb855f9::t_c97f013b028b3f 10
+skills/irrefutable-formal-proof/scripts/kill.ts
+  s_26a6dcedb855f9::t_1403c67bf33c4e 3-5,8
+skills/irrefutable-formal-proof/scripts/lean/backends/lemma-chart.ts
+  s_d39dce059b8f84::t_d06d4089aa128f 2,9,18,20-21,23,25,38,58-63,82,90,127-134,186,188,213,217,228
+skills/irrefutable-formal-proof/scripts/lean/backends/mermaid.ts
+  s_d39dce059b8f84::t_fa282a8559c683 1,23-24,29,49-50,54-55,67,79,109,118,157-158,160
+skills/irrefutable-formal-proof/scripts/lean/backends/proof-chart.ts
+  s_d39dce059b8f84::t_0bf95289bdfe5c 6,21,25-26,31,33,36,57,62,64-68,71,73,92,113,137-138,182-183,186,206,234-247,257,259,264-281,283-286,289,291-300,302-304,313,333,397
+skills/irrefutable-formal-proof/scripts/lean/backends/report.ts
+  s_d39dce059b8f84::t_a5ff1a95ecf04f 5,12,14,21,23,41-42,79,102,168-169,190,194-197,211,234
+skills/irrefutable-formal-proof/scripts/lean/frontends/facts.ts
+  s_d39dce059b8f84::t_c389ac9f787de4 36-37,39,48,53-56,58,62,74,79,109,139,182-183,201,204-208,226,238-241
+skills/irrefutable-formal-proof/scripts/lean/frontends/view.ts
+  s_d39dce059b8f84::t_b4c231a92e10ed 97,144
+skills/irrefutable-formal-proof/scripts/lean/ir.ts
+  s_d39dce059b8f84::t_7b976011fbab43 3-8,12,25,34-36,338,341,347-348,358-362,365-369,382-388,429,432-433,435-438,450-484,487-497,499-509,536,547-555,559,561
+skills/irrefutable-formal-proof/scripts/lean/passes/attribute.ts
+  s_d39dce059b8f84::t_e1409b8aaf1283 1,10,38,49,53,80,144-145
+skills/irrefutable-formal-proof/scripts/lean/passes/budget.ts
+  s_d39dce059b8f84::t_d84412df47861b 4,26
+skills/irrefutable-formal-proof/scripts/lean/passes/check.ts
+  s_d39dce059b8f84::t_a5c361041facdb 2,43
+skills/irrefutable-formal-proof/scripts/lean/passes/contract.ts
+  s_d39dce059b8f84::t_f1956802b35a21 4,37-38,60
+skills/irrefutable-formal-proof/scripts/lean/passes/fold.ts
+  s_d39dce059b8f84::t_fce5b52e9b331b 3,9-10,18-39,56,58,64-65,70-71,73-79,85,89
+skills/irrefutable-formal-proof/scripts/lean/passes/inline.ts
+  s_d39dce059b8f84::t_24781adca536db 3,12-13,15,34,40,59,79
+skills/irrefutable-formal-proof/scripts/lean/passes/mark.ts
+  s_d39dce059b8f84::t_011e273fd1e20e 2,4,15-16,24,28,42-45,73-74,110,181,185-186,188-192,196-197,202-207,210-212,222-223,225,244,248,257-258,271,297,304-305,311,350,359-360,363-365
+skills/irrefutable-formal-proof/scripts/lean/passes/reduce.ts
+  s_d39dce059b8f84::t_dc23c54afd0bcf 1-8,33
+skills/irrefutable-formal-proof/scripts/lean/passes/trust.ts
+  s_d39dce059b8f84::t_3f59d6b3955ead 2,65,79
+skills/irrefutable-formal-proof/scripts/lean/passes/view-lemmas.ts
+  s_d39dce059b8f84::t_62bb7dad126b17 10,48
+skills/irrefutable-formal-proof/scripts/lean/pipeline.ts
+  s_d39dce059b8f84::t_c26e9d2239c285 10,14,29-30,65,83-84
+skills/irrefutable-formal-proof/scripts/lean/run.ts
+  s_d39dce059b8f84::t_74122a73f3753b 105,175,178,228-229,231,233,236-239,270,286-290,293-297,299-306,312,319-321,361-373,399,405-406,416-417
+skills/irrefutable-formal-proof/scripts/lean/toolchain.ts
+  s_d39dce059b8f84::t_15c7b160cf803e 5,9
+skills/irrefutable-formal-proof/scripts/package.json
+  s_26a6dcedb855f9::t_15e381d5326d5e 2
+skills/irrefutable-formal-proof/scripts/passes/label.ts
+  s_24017ce00d541c::t_cd08896c213c0b 234-237,239,241-246
+skills/irrefutable-formal-proof/scripts/passes/lift.ts
+  s_24017ce00d541c::t_eaa55f6f6daa4f 12,15
+skills/irrefutable-formal-proof/scripts/passes/paths.ts
+  s_24017ce00d541c::t_51ac05f1439a2f 13,23,31
+skills/irrefutable-formal-proof/scripts/pipeline.ts
+  s_24017ce00d541c::t_f5e1f3f221ab90 53
+skills/irrefutable-formal-proof/scripts/run.ts
+  s_26a6dcedb855f9::t_523f60165093dd 67,184-211,214,286,291,295,297,304,315,325,365,441
+skills/irrefutable-formal-proof/scripts/statechart.ts
+  s_26a6dcedb855f9::t_d4a7aff74d4394 200
+skills/irrefutable-formal-proof/scripts/worker.ts
+  s_26a6dcedb855f9::t_ce0ca0fde31c2e 15-16,18-19,22,24-25,28-40,45
+skills/modularity-review/SKILL.md
+  s_c02156d8ba6d1b::t_84e51079b0832c 13,15
+skills/modularity-review/references/balanced-coupling.md
+  s_c02156d8ba6d1b::t_612ae33847f03d 1,3,5,7,9,11,13,15,17,19-22,24,26,29,32,34,36,38-39,41,43,45,47,49,51,53,55,57,59,61,63,65,67,69,71,73,75,77-148,150,152,154-156,158,160,162,164-165,167,169-207,210,212-218,221-317,319,321-323,325
+skills/modularity-review/references/document.md
+  s_c02156d8ba6d1b::t_13fb3cc78755ef 122,124-125
+skills/refactor-tests/SKILL.md
+  s_9082247bc838fe::t_8408b639816d14 27,29,34-37,117-118
+skills/refactor-tests/references/landmines.md
+  s_4f49d94896d66b::t_a81a77aa10c78d 1-79
+skills/refactor-tests/references/mutation.md
+  s_9082247bc838fe::t_487d5bb9d35f09 1-38
+skills/release/SKILL.md
+  s_8633b4d2cf598f::t_8fe45060f655d1 16,20-21
+skills/security-audit/AI-AND-LLM.md
+  s_dd3052826dbb0d::t_53242b6d3fdbf1 1-83
+skills/security-audit/ATTACK-CLASSES.md
+  s_dd3052826dbb0d::t_3e229235736909 1-130
+skills/security-audit/CLIENT-SIDE.md
+  s_dd3052826dbb0d::t_f7f7559f782c4e 1-83
+skills/security-audit/CLOUD-AND-DEPLOYMENT.md
+  s_dd3052826dbb0d::t_1d8b4b05a3cbee 1-86
+skills/security-audit/DATA-ISOLATION-AND-LIFECYCLE.md
+  s_dd3052826dbb0d::t_c16e648dc776ec 1,3,5,7,9,12-16,19,21-22,24-25,27-28,30-31,33,35-36,38-39,41-42,44,46-47,49-50,52-53,55-56,58,60-61,63-64,66-67,69-70,72,74-76,78,80-84
+skills/security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md
+  s_dd3052826dbb0d::t_96fe5ea697e5b2 1-89
+skills/security-audit/HUNTING.md
+  s_dd3052826dbb0d::t_da226454189f9e 1-251
+skills/security-audit/MEMORY-SAFETY-AND-BINARY.md
+  s_dd3052826dbb0d::t_3c78e371f76c0a 1,3,5,7-9,11-16,19,21-22,24-25,27-28,30-31,33,35-36,38-39,41-42,44-45,47-48,50,52-53,55-56,58-59,61,63-64,66-67,69-70,72-73,75-76,78,80-81,83-84,86-87,89,91-93,95,97-101
+skills/security-audit/PROTOCOLS-RPC-AND-MESSAGING.md
+  s_dd3052826dbb0d::t_8f6059fbf6560e 1-81
+skills/security-audit/RECONNAISSANCE.md
+  s_dd3052826dbb0d::t_63f20a476e3bfd 1-156
+skills/security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md
+  s_dd3052826dbb0d::t_e4d3b521059671 1-78
+skills/security-audit/SKILL.md
+  s_dd3052826dbb0d::t_65c70ee42f61e2 1-192
+skills/security-audit/SUPPLY-CHAIN-AND-RELEASE.md
+  s_dd3052826dbb0d::t_34af07ab55a314 1-73
+skills/security-audit/VALIDATION-AND-REPORTING.md
+  s_dd3052826dbb0d::t_230af49bb679f1 1-186
+skills/security-audit/WEB-PROTOCOL-AND-AUTH.md
+  s_dd3052826dbb0d::t_a3b147e92312fb 1-105
+skills/security-audit/report-schema.json
+  s_dd3052826dbb0d::t_d8d831061418c4 1-461
+skills/security-audit/validate-coverage-ledger.cjs
+  s_dd3052826dbb0d::t_2556df1966f864 1-872
+skills/security-audit/validate-coverage-ledger.test.cjs
+  s_dd3052826dbb0d::t_8864e2403410f8 1-740
+skills/security-audit/validate-findings.cjs
+  s_dd3052826dbb0d::t_6dcf18b540a024 1-773
+skills/security-audit/validate-findings.test.cjs
+  s_dd3052826dbb0d::t_c7de7d7c491549 1-652
+skills/technical-writing/references/commits-and-requests.md
+  s_8633b4d2cf598f::t_c5092fb23bee12 40-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e0d8798827cdff8e2b8cb584ec2019e7841772f1",
+  "prompts": {},
+  "sessions": {
+    "s_24017ce00d541c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8807752-9144-4674-a9b5-a5125de81c1a",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_26a6dcedb855f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ec5930b-4cd9-4e93-b56f-6c5b89d827d0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_451cf1d9812b50": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f8acfeb7-1863-44d5-bb20-50ce3e669208",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_4f49d94896d66b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "95fc5efc-7043-428e-a605-57085e9c92cf",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_55b43f466a32cb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59d20342-b737-40e7-8399-6d05acecb8e9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_7ea19f8d4357b0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "695a9caa-5001-41aa-8dd3-86aaff4f7ed7",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_8633b4d2cf598f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c61e254a-f6a9-480a-9c28-6ffcbfe6902e",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_87a9bec40a8ed0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8495f842-56a1-470c-ab12-efdf0772e507",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_8e1dd01a3a7fbe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-abbf01aeccb80d36e",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_8f61322818d69f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "49a68e83-191b-4cd3-abbb-b0ad27d6f795",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_9082247bc838fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4f3a81e-a58c-49a8-87ce-9a69def098ef",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_c02156d8ba6d1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "410a2e40-2026-4460-890a-b156230ae1cd",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_c7ef162ec132e7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dd0a94a2-6280-492c-a7c4-cea90d4667d4",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_d39dce059b8f84": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a3790fc17fc86d8f3",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_dd3052826dbb0d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3f3d7c9a-be82-4735-89dc-bfc01dce1dc7",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_ddabe24d6b0cfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "00503aa8-aa5c-4fa8-99d2-c569b0c309a0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
