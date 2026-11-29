@@ -1,0 +1,129 @@
+extensions/loom-mermaid/src/loom-mermaid/canvas.ts
+  s_b2c89a36dceba8::t_86c2df43badb82 1-495
+extensions/loom-mermaid/src/loom-mermaid/diagrams/c4.ts
+  s_b2c89a36dceba8::t_5161abae2049a2 1-94
+extensions/loom-mermaid/src/loom-mermaid/diagrams/class.ts
+  s_b2c89a36dceba8::t_23e1e6af3e30d5 1-305
+extensions/loom-mermaid/src/loom-mermaid/diagrams/flowchart.ts
+  s_b2c89a36dceba8::t_f3deff2634356b 1-543
+extensions/loom-mermaid/src/loom-mermaid/diagrams/gantt.ts
+  s_b2c89a36dceba8::t_11b15e90a87b92 1-148
+extensions/loom-mermaid/src/loom-mermaid/diagrams/journey.ts
+  s_b2c89a36dceba8::t_c7e43a377f913d 1-42
+extensions/loom-mermaid/src/loom-mermaid/diagrams/kanban.ts
+  s_b2c89a36dceba8::t_ee25a3314c0cd3 1-76
+extensions/loom-mermaid/src/loom-mermaid/diagrams/quadrant.ts
+  s_b2c89a36dceba8::t_ac54901ba4836b 1-93
+extensions/loom-mermaid/src/loom-mermaid/diagrams/requirement.ts
+  s_b2c89a36dceba8::t_4ea6795d15d7ed 1-57
+extensions/loom-mermaid/src/loom-mermaid/diagrams/rows.ts
+  s_b2c89a36dceba8::t_6e92a5e8a5c731 1-63
+extensions/loom-mermaid/src/loom-mermaid/diagrams/sequence.ts
+  s_b2c89a36dceba8::t_eec2649e43a268 1-312
+extensions/loom-mermaid/src/loom-mermaid/diagrams/xychart.ts
+  s_b2c89a36dceba8::t_ab24ad4ce3effe 1-134
+extensions/loom-mermaid/src/loom-mermaid/graph-render.ts
+  s_b2c89a36dceba8::t_e22ad1aa4d952c 1-428
+extensions/loom-mermaid/src/loom-mermaid/graph.ts
+  s_b2c89a36dceba8::t_d2ef99e27325b6 1-244
+extensions/loom-mermaid/src/loom-mermaid/labels.ts
+  s_b2c89a36dceba8::t_24a3a9be1ab720 1-370
+extensions/loom-mermaid/src/loom-mermaid/layout-geom.ts
+  s_b2c89a36dceba8::t_f2d98b5be3e4ea 1-54
+extensions/loom-mermaid/src/loom-mermaid/layout-rank.ts
+  s_b2c89a36dceba8::t_b9ee094daff5b5 1-504
+extensions/loom-mermaid/src/loom-mermaid/layout-seq.ts
+  s_b2c89a36dceba8::t_e4b37f139f0ae3 1-255
+extensions/loom-mermaid/src/loom-mermaid/layout-tracks.ts
+  s_b2c89a36dceba8::t_6ec11877a60a4b 1-570
+extensions/loom-mermaid/src/loom-mermaid/layout.ts
+  s_b2c89a36dceba8::t_ac795014f5cd52 1-2352
+extensions/loom-mermaid/src/loom-mermaid/paint.ts
+  s_b2c89a36dceba8::t_d65ca1028bab20 1-411
+extensions/loom-mermaid/src/loom-mermaid/registry.ts
+  s_b2c89a36dceba8::t_3d20920ce69d08 1-114
+.claude-plugin/marketplace.json
+  s_796f2772ee4a9f::t_c45a8e4ad6d127 19-23
+.gitignore
+  s_796f2772ee4a9f::t_3a0b450b69c52d 3
+AGENTS.md
+  s_796f2772ee4a9f::t_40a1545044ce11 46,52-55
+README.md
+  s_796f2772ee4a9f::t_1101c9b2075b00 73-88
+extensions/loom-mermaid/.claude-plugin/plugin.json
+  s_796f2772ee4a9f::t_e15b8ed8f08a2d 1-8
+extensions/loom-mermaid/hooks/hooks.json
+  s_796f2772ee4a9f::t_734ba9fd904d4e 1
+extensions/loom-mermaid/hooks/register.tsx
+  s_796f2772ee4a9f::t_997450aa477c34 1-167
+extensions/loom-mermaid/pi.ts
+  s_796f2772ee4a9f::t_7c9ee6a954fdf7 1-25
+extensions/loom-mermaid/src/fences.ts
+  s_796f2772ee4a9f::t_5f19c7e2b995bf 1-104
+extensions/loom-mermaid/src/loom-mermaid/ansi.ts
+  s_796f2772ee4a9f::t_7a31bc4328df01 1-60
+extensions/loom-mermaid/src/loom-mermaid/class-style.ts
+  s_796f2772ee4a9f::t_04d17d31cdbe4d 1-65
+extensions/loom-mermaid/src/loom-mermaid/css-colors.ts
+  s_796f2772ee4a9f::t_eb4e4908184057 1-153
+extensions/loom-mermaid/src/loom-mermaid/diagrams/architecture.ts
+  s_796f2772ee4a9f::t_87c689fdacb348 1-161
+extensions/loom-mermaid/src/loom-mermaid/diagrams/er.ts
+  s_796f2772ee4a9f::t_5de13b1f1556d7 1-189
+extensions/loom-mermaid/src/loom-mermaid/diagrams/gitgraph.ts
+  s_796f2772ee4a9f::t_2c017a86a79dcd 1-230
+extensions/loom-mermaid/src/loom-mermaid/diagrams/mindmap.ts
+  s_796f2772ee4a9f::t_43858aea9714ee 1-107
+extensions/loom-mermaid/src/loom-mermaid/diagrams/pie.ts
+  s_796f2772ee4a9f::t_2515fdcfda4387 1-121
+extensions/loom-mermaid/src/loom-mermaid/diagrams/state.ts
+  s_796f2772ee4a9f::t_55b0d090ec92d6 1-279
+extensions/loom-mermaid/src/loom-mermaid/diagrams/timeline.ts
+  s_796f2772ee4a9f::t_b9ef2c50deb370 1-117
+extensions/loom-mermaid/src/loom-mermaid/index.ts
+  s_796f2772ee4a9f::t_aff0e9822af928 1-97
+extensions/loom-mermaid/src/loom-mermaid/placement.ts
+  s_796f2772ee4a9f::t_c1ed3b81a9d653 1-371
+extensions/loom-mermaid/src/loom-mermaid/source-box.ts
+  s_796f2772ee4a9f::t_087139bebc2160 1-111
+extensions/loom-mermaid/src/loom-mermaid/statements.ts
+  s_796f2772ee4a9f::t_1710fd878f8aec 1-228
+extensions/loom-mermaid/src/loom-mermaid/types.ts
+  s_796f2772ee4a9f::t_7b54003072f079 1-64
+extensions/loom-mermaid/src/loom-mermaid/width-data.ts
+  s_796f2772ee4a9f::t_128088d42b097f 1-993
+extensions/loom-mermaid/src/loom-mermaid/width.ts
+  s_796f2772ee4a9f::t_c34d3c56699d57 1-69
+extensions/loom-mermaid/src/shared.ts
+  s_796f2772ee4a9f::t_f1adcc5a507a84 1-108
+extensions/loom-mermaid/src/streaming.ts
+  s_796f2772ee4a9f::t_e2092b5ad8f366 1-32
+extensions/loom-mermaid/tsconfig.json
+  s_796f2772ee4a9f::t_876b3dcbded2b1 1-3
+extensions/loom-mermaid/types/index.d.ts
+  s_796f2772ee4a9f::t_3b851f279932a8 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "251659f71aea47876738109b1e4e66739b23d6b0",
+  "prompts": {},
+  "sessions": {
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_b2c89a36dceba8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777a2e21-240d-44d5-90f6-cdc488200c63",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
