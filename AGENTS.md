@@ -55,10 +55,22 @@ Code and OpenCode do). The host files only pass calls between the host and
 `src/`.
 
 To also offer an extension on its own in Pi, give it a `package.json` with a
-name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. The
-Release workflow publishes every extension whose `version` is not on npm yet,
-so raise `version` to release. An extension for Claude Code only needs no
-`package.json`: its marketplace entry is how people get it.
+name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. An
+extension for Claude Code only needs no `package.json`: its marketplace entry
+is how people get it.
+
+## Release
+
+Releases are made by [Changesets](https://changesets.dev). Never edit a
+`version` or a `CHANGELOG.md` by hand.
+
+1. With a change that users will notice, run `npx changeset`. Pick what it
+   affects, `loom` or an extension, and write one line for users. Commit the
+   file it adds to `.changeset/`.
+2. The Release workflow keeps a pull request named "Version Packages" open. It
+   holds the new versions and changelogs.
+3. Merge that pull request to release. Each package gets a GitHub release, and
+   each extension is published to npm.
 
 Do not rename `release.yml`: npm trusts the workflow by its file name.
 
@@ -140,18 +152,17 @@ Never copy it in. Reference it at an exact version; Renovate updates it.
 
 ## Tasks
 
-Run `npm test`, not the tools behind it. Turborepo caches each task and
-reruns only what a change touched. One task: `npx turbo run lint`.
+Turborepo runs the tasks and skips the ones whose files did not change.
+`npm run check` runs all of them, and so does CI.
 
-| Task       | Runs                                                           |
-| ---------- | -------------------------------------------------------------- |
-| `lint`     | Biome over the whole repo. `npm run format` fixes what it can. |
-| `check`    | `scripts/check.mjs`                                            |
-| `validate` | `claude plugin validate .`                                     |
-| `opencode` | loads `hosts/opencode.ts` in Bun                               |
-| `scan`     | SkillSpector over every skill; needs `uvx`                     |
-| `docs`     | builds the site into `site/`; needs `uvx`                      |
-| `test`     | the `test` script of every extension that has one              |
+| Task       | Runs                                                              |
+| ---------- | ----------------------------------------------------------------- |
+| `lint`     | Biome over the whole repo. `npm run format` fixes what it can.    |
+| `test`     | `scripts/check.mjs`, and the `test` script of every extension     |
+| `validate` | `claude plugin validate .`                                        |
+| `opencode` | loads `hosts/opencode.ts` in Bun                                  |
+| `scan`     | SkillSpector over every skill; needs `uvx`                        |
+| `docs`     | builds the site into `site/`; needs `uvx`                         |
 
 Each folder in `extensions/` is an npm workspace. To give an extension its own
 tests, add a `test` script to its `package.json`; nothing else needs wiring.

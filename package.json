@@ -1,15 +1,17 @@
 {
   "name": "loom",
-  "version": "0.0.1",
+  "version": "0.1.0",
+  "private": true,
   "type": "module",
   "workspaces": [
+    ".",
     "extensions/*"
   ],
   "scripts": {
-    "test": "turbo run lint check validate opencode scan docs test",
+    "check": "turbo run lint test validate opencode scan docs",
+    "test": "node scripts/check.mjs",
     "lint": "biome check",
     "format": "biome check --write",
-    "check": "node scripts/check.mjs",
     "validate": "claude plugin validate .",
     "opencode": "bun hosts/opencode.ts",
     "scan": "ls -d skills/* | xargs -P 4 -I {} uvx --from git+https://github.com/NVIDIA/skillspector.git@v2.13.7 skillspector scan {} --no-llm --baseline .github/skillspector-baseline.yaml",
@@ -72,6 +74,7 @@
   "devDependencies": {
     "@anthropic-ai/claude-code": "2.1.332",
     "@biomejs/biome": "2.6.9",
+    "@changesets/cli": "3.1.0",
     "bun": "1.4.5",
     "turbo": "2.11.13"
   },
