@@ -1,0 +1,19 @@
+README.md
+  s_815fdebc098525::t_392e7d8bada97b 156-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d99a224c039a0deeab31b69dd77b0536ddee39d9",
+  "prompts": {},
+  "sessions": {
+    "s_815fdebc098525": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-aa295688d32f84379",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
