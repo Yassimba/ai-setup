@@ -1,0 +1,195 @@
+.changeset/architecture-documentation.md
+  s_c02156d8ba6d1b::t_1ba9bc670672cd 5
+.changeset/stitch.md
+  s_ddabe24d6b0cfd::t_f01911a00fd307 1-5
+.changeset/technical-writing.md
+  s_7ea19f8d4357b0::t_27c46d517c17b9 1-5
+.github/skillspector-baseline.yaml
+  s_7ea19f8d4357b0::t_3beb734e717cbb 133-135
+skills-lock.json
+  s_c02156d8ba6d1b::t_a5717e5245b71a 157-164
+skills/architecture-documentation/SKILL.md
+  s_c02156d8ba6d1b::t_43906365154f7a 3,8,10,12-69
+skills/architecture-documentation/references/architecture-constraints-examples.md
+  s_c02156d8ba6d1b::t_77351e7eac9654 1-279
+skills/architecture-documentation/references/architecture-constraints.md
+  s_c02156d8ba6d1b::t_03e348df6834fd 1-62
+skills/architecture-documentation/references/architecture-decisions-examples.md
+  s_c02156d8ba6d1b::t_8ccbc44a26d571 1-1487
+skills/architecture-documentation/references/architecture-decisions.md
+  s_c02156d8ba6d1b::t_023b5bd130919a 1-268
+skills/architecture-documentation/references/building-block-view-examples.md
+  s_c02156d8ba6d1b::t_b3de8ba6a2f16c 1,3,5,7,9,11,13,15,17,19,21,23,25,27,29-37,39,41-51,53,55,57,59-62,64,66,68,70,72-76,78,80,82,84,86-88,90,92,94,96,98-102,104,106,108,110,112-116,118,120,122,124,126-128,130,132,134,136-139,141,143,145,147,149,151,153-155,157,159,161,163,165-167,169,171,173,175,177,179,181,183,185,187,189,191-193,195,197,199,201,203,205,207,209-234,236,238,240,242,244,246,248,250-254,256,258-264,266,268,270-278,280,282,284,286,288,290,292,294,296,298,300,302,304,306-312,314,316,318,320,322,324,326-1116,1118,1120,1122,1124,1126,1128,1130,1132,1134,1136,1138,1140,1142,1144,1146,1148,1150,1152,1154,1156-1160,1162-1166,1168,1170,1172,1174,1176,1178,1180,1182-1188,1190,1192,1194,1196,1198,1200,1202,1204-1211,1213,1215-1225
+skills/architecture-documentation/references/building-block-view.md
+  s_c02156d8ba6d1b::t_d466dbe7171792 1-752
+skills/architecture-documentation/references/context-and-scope-examples.md
+  s_c02156d8ba6d1b::t_dde0481579ab2f 1-374
+skills/architecture-documentation/references/context-and-scope.md
+  s_c02156d8ba6d1b::t_01d56fdeb2de27 1-386
+skills/architecture-documentation/references/crosscutting-concepts-examples.md
+  s_c02156d8ba6d1b::t_6bdf77c64358bc 1-1316
+skills/architecture-documentation/references/crosscutting-concepts.md
+  s_c02156d8ba6d1b::t_d9b09613585787 1-372
+skills/architecture-documentation/references/deployment-view-examples.md
+  s_c02156d8ba6d1b::t_1220dc15d0c393 1,3,5,7,9,11-16,18,20,22,24,26,28-33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63-73,75,77,79,81,83,85,87-93,95,97,99-100,102,104,106-115,117-121,123-125,127-129,131-132,134-135,137-138,140-141,143-145,147-148,150-154,156-159,161-162,164-166,168,170,172-173,175-176,178-179,181-183,185-186,188,190,192,194,196,198,200-205,207,209,211,213,215,217-219,221,223,225,227,229,231,233,235,237,239,241,243,245-247,249,251,253,255,257,259,261-263,265,267,269,271,273,275,277-281,283,285,287,289,291,293-297,299,301,303,305,307,309,311,313,315,317,319,321,323,325,327,329-340,342,344,346,348-353,355,357,359,361,363,365,367,369,371,373,375,377-378,380,382,384,386,388,390,392,394-396,398,400,402,404,406,408,410,412,414-447
+skills/architecture-documentation/references/deployment-view.md
+  s_c02156d8ba6d1b::t_4a5a51a66a0b7f 1-318
+skills/architecture-documentation/references/glossary-examples.md
+  s_c02156d8ba6d1b::t_0c3f650b1b0a64 1-382
+skills/architecture-documentation/references/glossary.md
+  s_c02156d8ba6d1b::t_67aa6d4827e452 1-113
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-Component-001.svg
+  s_c02156d8ba6d1b::t_d80d9dc53a2f51 1
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-Component-002.svg
+  s_c02156d8ba6d1b::t_2391fec735ad0b 1
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-Component-003.svg
+  s_c02156d8ba6d1b::t_e57a9ccd7fe944 1
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-Component-004.svg
+  s_c02156d8ba6d1b::t_a5e29054622725 1
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-Container-001.svg
+  s_c02156d8ba6d1b::t_e2ed8d483a17b2 1
+skills/architecture-documentation/references/images/building-block-view/heldenhelfer-structurizr-1-SystemContext-001.svg
+  s_c02156d8ba6d1b::t_faf18105f0591f 1
+skills/architecture-documentation/references/images/context-and-scope/heldenhelfer-structurizr-1-SystemLandscape.svg
+  s_c02156d8ba6d1b::t_63fd61333a4782 1
+skills/architecture-documentation/references/images/crosscutting-concepts/crosscutting-concerns-EN.svg
+  s_c02156d8ba6d1b::t_13768c0c94b326 1-3
+skills/architecture-documentation/references/images/deployment-view/heldenhelfer-structurizr-1-Deployment-001.svg
+  s_c02156d8ba6d1b::t_9abd3c90704458 1
+skills/architecture-documentation/references/images/quality-requirements/arc42-system-qualities-overview.svg
+  s_c02156d8ba6d1b::t_7a1e3118ec1c9b 1-169
+skills/architecture-documentation/references/images/quality-requirements/iso-25010-2023-tree-en.svg
+  s_c02156d8ba6d1b::t_a4a1054191615f 1-3
+skills/architecture-documentation/references/images/runtime-view/heldenhelfer-runtime_view_club_creation_new.svg
+  s_c02156d8ba6d1b::t_38cfe847e89d98 1-4
+skills/architecture-documentation/references/introduction-and-goals-examples.md
+  s_c02156d8ba6d1b::t_0737c2f2f65abc 1-807
+skills/architecture-documentation/references/introduction-and-goals.md
+  s_c02156d8ba6d1b::t_c648645f61eaee 29,69
+skills/architecture-documentation/references/quality-requirements-examples.md
+  s_c02156d8ba6d1b::t_69fb87cbf8c673 1-269
+skills/architecture-documentation/references/quality-requirements.md
+  s_c02156d8ba6d1b::t_ef74be7d8d1eb8 1-203
+skills/architecture-documentation/references/risks-and-technical-debt-examples.md
+  s_c02156d8ba6d1b::t_9cdc7bd7123f3b 1-204
+skills/architecture-documentation/references/risks-and-technical-debt.md
+  s_c02156d8ba6d1b::t_09842520ceb1bc 1-108
+skills/architecture-documentation/references/runtime-view-examples.md
+  s_c02156d8ba6d1b::t_0addfc30132c8f 1-508
+skills/architecture-documentation/references/runtime-view.md
+  s_c02156d8ba6d1b::t_bb353a1f5e6fbd 1-406
+skills/architecture-documentation/references/solution-strategy-examples.md
+  s_c02156d8ba6d1b::t_474d59e7ccd686 1-299
+skills/architecture-documentation/references/solution-strategy.md
+  s_c02156d8ba6d1b::t_23730800c79972 1-116
+skills/create-formal-verification-skill/SKILL.md
+  s_c02156d8ba6d1b::t_0a7a258963d4db 1-49
+skills/maintain-formal-verification-skill/SKILL.md
+  s_c02156d8ba6d1b::t_11adeac10d1eb7 1-48
+skills/refactor-tests/agents/openai.yaml
+  s_2ab2d4bc4d2039::t_65227d2ac30d03 1-3
+skills/refactor-tests/references/browser.md
+  s_7ea19f8d4357b0::t_cb998e956eb2b6 1-87
+skills/refactor-tests/references/pure-functions.md
+  s_7ea19f8d4357b0::t_572e3b9b3ed4b1 1-45
+skills/refactor-tests/references/round-trips.md
+  s_7ea19f8d4357b0::t_3468c75e852362 1-61
+skills/refactor-tests/references/route-handlers.md
+  s_7ea19f8d4357b0::t_da6aae42dbe8f8 1-89,92
+skills/refactor-tests/references/services.md
+  s_7ea19f8d4357b0::t_9e44130ae86d06 1-102
+skills/refactor-tests/references/speed.md
+  s_7ea19f8d4357b0::t_187a0345b932d1 1-51
+skills/refactor-tests/scripts/playwright-speed-reporter.mjs
+  s_2ab2d4bc4d2039::t_d81ad47a5efb5b 1-22
+skills/refactor-tests/scripts/speed-reporter.mjs
+  s_2ab2d4bc4d2039::t_637439ab5e4a14 1-18
+skills/refactor-tests/scripts/speed-table.mjs
+  s_2ab2d4bc4d2039::t_3864a24617885a 1-174
+skills/statechart/SKILL.md
+  s_c02156d8ba6d1b::t_a8a7372a680978 1-42
+skills/statechart/references/lean.md
+  s_c02156d8ba6d1b::t_64e4bcd91dc0c8 1-42
+skills/statechart/references/tla.md
+  s_c02156d8ba6d1b::t_9c4e3a0ed2f49a 1-60
+skills/stitch/SKILL.md
+  s_ddabe24d6b0cfd::t_3d1279698f98e9 1-32
+skills/stitch/reference/cli.md
+  s_c02156d8ba6d1b::t_1743affd46844a 1-88
+skills/stitch/reference/coverage.md
+  s_c02156d8ba6d1b::t_5cae916252a239 1,3-4,6-9,12,15,17-20,22-23,25-26,28-31,33-69
+skills/stitch/reference/cpp.md
+  s_c02156d8ba6d1b::t_cc53ec446beab4 1-457
+skills/stitch/reference/go.md
+  s_c02156d8ba6d1b::t_266c569ffbfcd1 1-380
+skills/stitch/reference/java.md
+  s_c02156d8ba6d1b::t_b769d8d00db974 1-366
+skills/stitch/reference/javascript.md
+  s_c02156d8ba6d1b::t_aab9284d20e8ed 1-359
+skills/stitch/reference/objc.md
+  s_c02156d8ba6d1b::t_b336fdde3cbd3a 1-396
+skills/stitch/reference/overview.md
+  s_c02156d8ba6d1b::t_66cf269737cae6 1,3-7,9-10,12,14,16-20,22-26,28,31-35,38,40-48,50,52,54-56,59,61,63-66,68-70,72-80,82-84,86-88,90,92,95-103,106-174
+skills/stitch/reference/probe.md
+  s_c02156d8ba6d1b::t_970d5a3319f994 1-41
+skills/stitch/reference/python.md
+  s_c02156d8ba6d1b::t_d9a67dabe72e67 1-339
+skills/stitch/reference/reproducers.md
+  s_c02156d8ba6d1b::t_ce021caab1100d 1-256
+skills/stitch/reference/ruby.md
+  s_c02156d8ba6d1b::t_9eeb1c2d85c929 1,3-5,7,9-12,14,16-22,24-27,29,31-34,36-38,40-42,44-46,48-49,51,53-58,60-61,63,65-68,70-71,73-76,78-81,83-87,89-95,97,99-102,104-112,114-115,117-305
+skills/stitch/reference/rust.md
+  s_c02156d8ba6d1b::t_be0fd217b80e4a 1-392
+skills/stitch/reference/severity.md
+  s_c02156d8ba6d1b::t_5c2a6d85426cea 1-170
+skills/stitch/reference/stitch-toml.md
+  s_c02156d8ba6d1b::t_133bf756ada676 1-212
+skills/stitch/reference/stubs.md
+  s_c02156d8ba6d1b::t_3bc2a9044b0103 1-92
+skills/stitch/reference/swift.md
+  s_c02156d8ba6d1b::t_d5f334ca8a6c99 1-287
+skills/stitch/reference/triage.md
+  s_c02156d8ba6d1b::t_fdf39dd9980d30 1,3,5-7,11-15,18-36,38,40-44,46,48,50,52-55,58-59,61-64,66,68-72,74-75,77,79-80
+skills/wtf/SKILL.md
+  s_7ea19f8d4357b0::t_5eae93c28a9c01 14,16-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "68d0ad0a1165df1c60bbaa63b0421150be03ae4e",
+  "prompts": {},
+  "sessions": {
+    "s_2ab2d4bc4d2039": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0823d16b-4d0e-4b4c-9640-8ca564b3a6bf",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_7ea19f8d4357b0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "695a9caa-5001-41aa-8dd3-86aaff4f7ed7",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_c02156d8ba6d1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "410a2e40-2026-4460-890a-b156230ae1cd",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_ddabe24d6b0cfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "00503aa8-aa5c-4fa8-99d2-c569b0c309a0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
