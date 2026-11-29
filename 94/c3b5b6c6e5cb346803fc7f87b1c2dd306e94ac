@@ -1,0 +1,14 @@
+skills/release/SKILL.md
+  h_f4f8b47c8af6c2 12,14-15,17,19-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "94c3b5b6c6e5cb346803fc7f87b1c2dd306e94ac",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
