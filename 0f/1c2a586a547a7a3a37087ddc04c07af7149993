@@ -1,0 +1,21 @@
+.changeset/cleanup-docstrings.md
+  s_9082247bc838fe::t_ab672c664f79cf 1-5
+skills/cleanup/SKILL.md
+  s_9082247bc838fe::t_bbd5f3ea933db1 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0f1c2a586a547a7a3a37087ddc04c07af7149993",
+  "prompts": {},
+  "sessions": {
+    "s_9082247bc838fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4f3a81e-a58c-49a8-87ce-9a69def098ef",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
