@@ -1,6 +1,6 @@
 # How to set up a repo for Loom
 
-`/setup-loom` prepares a repo for the Loom skills. It gives the planning skills an issue tracker, and it adds the checks that stop the agent from shipping broken or unsafe code.
+`/setup-loom` prepares a repo for the Loom skills. It gives the planning skills an issue tracker. It also adds checks that stop the agent from shipping broken or unsafe code.
 
 Before you start, you need a git repo and an agent with [Loom installed](../index.md#install).
 
@@ -59,6 +59,17 @@ The agent offers the parts below in groups. It skips a group that does not fit t
 
 **For Python and for TypeScript**
 
-For each language the agent offers a linter and formatter, a type checker, a limit on complexity, a search for unused code, a check on the layers of your code, a lockfile check, a dependency audit, and a two-day wait before a new release of a dependency is used.
+For each language, the agent offers these parts:
+
+| Part                 | What it does                                                |
+| -------------------- | ----------------------------------------------------------- |
+| Linter and formatter | Finds style errors and formats the code                     |
+| Type checker         | Finds type errors                                           |
+| Complexity limit     | Stops a function that is too complex                        |
+| Unused code          | Finds code that nothing uses                                |
+| Layers               | Checks that each layer of your code imports only what it may |
+| Lockfile             | Checks that the lockfile matches the dependencies           |
+| Dependency audit     | Finds dependencies with a known vulnerability               |
+| Release wait         | Waits two days before it uses a new release of a dependency |
 
 The exact tools and settings are in the [`setup-loom` skill](https://github.com/Yassimba/loom/blob/main/skills/setup-loom/SKILL.md).

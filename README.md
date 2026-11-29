@@ -159,7 +159,7 @@ Agents explain code with Mermaid, a way to write a diagram as text. A terminal
 cannot show the picture, so something must draw it with characters.
 `loom-mermaid` does that in Pi and in Claude Code.
 
-Here is one flowchart, drawn by Pi itself and by `loom-mermaid`:
+Pi and `loom-mermaid` draw the same flowchart like this:
 
 |                                                                         Pi built-in                                                                          |                                                                     loom-mermaid                                                                      |
 | :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------: |
@@ -175,8 +175,8 @@ runs:
   that run side by side, so that as few lines cross as possible.
 - **Shared trunks.** Lines that leave one box, or arrive at one box, run
   together and branch at the end.
-- **Honest crossings.** Where two lines must cross, one hops over the other
-  (`╫`), so a crossing never looks like a join.
+- **Clear crossings.** Where two lines must cross, one hops over the other
+  (`╫`). A crossing and a join look different.
 
 Red, orange and green borders mark what a change removes, changes and adds.
 [More about loom-mermaid](https://github.com/Yassimba/loom/tree/main/extensions/loom-mermaid):

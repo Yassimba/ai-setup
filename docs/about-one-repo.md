@@ -1,10 +1,10 @@
 # About one repo for five agents
 
-Loom installs in Claude Code, GitHub Copilot CLI, Codex, Pi and OpenCode from the same files. This page explains why it is built that way and what the choice costs.
+Loom installs in Claude Code, GitHub Copilot CLI, Codex, Pi and OpenCode from the same files. Why is it built that way, and what does that cost?
 
 ## Everything exists once
 
-Each agent has its own format for add-ons. The usual answer is one package for each agent, with the same skill copied into each. Copies drift apart: someone fixes a skill in one package and forgets the other four.
+Each agent has its own format for add-ons. The usual answer is one package for each agent, with the same skill copied into each. Then someone fixes a skill in one package and forgets the other four, and the copies no longer match.
 
 Loom keeps each skill, subagent, MCP server and hook in one place. Where an agent needs a different shape, a small adapter reads the same files and hands them over in that shape.
 
@@ -30,23 +30,23 @@ Pi and OpenCode have no such format. Each loads one file of code from Loom:
 | Pi       | `hosts/pi.ts`       | the `pi` key of `package.json`  |
 | OpenCode | `hosts/opencode.ts` | the `main` key of `package.json` |
 
-That file registers the skills, the subagents and the MCP servers with the agent, read from the same folders.
+That file reads the same folders and registers the skills, the subagents and the MCP servers with the agent.
 
 ## Hooks run through one script
 
-A hook is written once, as a script in `hooks/scripts/`, and listed in `hooks/hooks.json`. Claude Code and Copilot run that list themselves. Pi and OpenCode run it through `hosts/hooks.ts`.
+Loom holds each hook once, as a script in `hooks/scripts/`, and lists it in `hooks/hooks.json`. Claude Code and Copilot run that list themselves. Pi and OpenCode run it through `hosts/hooks.ts`.
 
 The always-on skills use this path. A hook prints a skill's text when a session starts, and the agent takes the text as part of its instructions.
 
 ## Skills from other people stay theirs
 
-Many skills in Loom come from other authors. Loom installs each one with a tool and records its source and version in `skills-lock.json`. Nobody edits an installed skill in Loom, so an update can replace it safely.
+Many skills in Loom come from other authors. Loom installs each one with a tool and records its source and version in `skills-lock.json`. Nobody edits an installed skill in Loom, so an update can replace it and lose no work.
 
 When Loom needs a skill to behave differently, it keeps its own version in place of the installed one. The [skills reference](reference/skills.md) says which is which.
 
 ## What the choice costs
 
-One set of files cannot use everything that each agent offers. These are the limits:
+One set of files cannot use everything that each agent offers:
 
 - **Codex** gets the skills and the MCP servers only. It has no subagents, hooks or extensions.
 - **Copilot** ignores roles and always gets every skill. It runs hooks only in a folder you trust, and extensions only with `--experimental`.
@@ -54,4 +54,4 @@ One set of files cannot use everything that each agent offers. These are the lim
 - **A role** limits skills only. Each role still brings every subagent, hook and MCP server.
 - **Two roles side by side** in Claude Code and Codex each bring their own copy of the subagents and the MCP servers.
 
-In my opinion the trade is worth it. A skill fixed once is fixed everywhere, and the limits fall on the agents that support the least.
+In my opinion the cost is worth paying. A fix to a skill reaches all five agents at once, and the limits fall on the agents that support the least.
