@@ -2,8 +2,6 @@
   "$schema": "https://turborepo.dev/schema.json",
   "tasks": {
     "//#lint": {},
-    "//#validate": {},
-    "//#opencode": {},
     "//#scan": {
       "inputs": ["skills/**", ".github/skillspector-baseline.yaml"]
     },

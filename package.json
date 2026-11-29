@@ -8,12 +8,10 @@
     "extensions/*"
   ],
   "scripts": {
-    "check": "turbo run lint test validate opencode scan docs",
-    "test": "node scripts/check.mjs",
+    "check": "turbo run lint test scan docs",
+    "test": "node scripts/check.mjs && claude plugin validate . && bun hosts/opencode.ts",
     "lint": "biome check",
     "format": "biome check --write",
-    "validate": "claude plugin validate .",
-    "opencode": "bun hosts/opencode.ts",
     "scan": "ls -d skills/* | xargs -P 4 -I {} uvx --from git+https://github.com/NVIDIA/skillspector.git@v2.13.7 skillspector scan {} --no-llm --baseline .github/skillspector-baseline.yaml",
     "docs": "uvx zensical@0.1.4 build --clean",
     "update-skills": "node scripts/update-skills.mjs"

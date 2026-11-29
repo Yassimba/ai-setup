@@ -155,14 +155,12 @@ Never copy it in. Reference it at an exact version; Renovate updates it.
 Turborepo runs the tasks and skips the ones whose files did not change.
 `npm run check` runs all of them, and so does CI.
 
-| Task       | Runs                                                              |
-| ---------- | ----------------------------------------------------------------- |
-| `lint`     | Biome over the whole repo. `npm run format` fixes what it can.    |
-| `test`     | `scripts/check.mjs`, and the `test` script of every extension     |
-| `validate` | `claude plugin validate .`                                        |
-| `opencode` | loads `hosts/opencode.ts` in Bun                                  |
-| `scan`     | SkillSpector over every skill; needs `uvx`                        |
-| `docs`     | builds the site into `site/`; needs `uvx`                         |
+| Task   | Runs                                                                  |
+| ------ | --------------------------------------------------------------------- |
+| `lint` | Biome over our own code. `npm run format` fixes what it can.          |
+| `test` | The repo's checks, and the `test` script of every extension           |
+| `scan` | SkillSpector over every skill; needs `uvx`                            |
+| `docs` | Builds the site into `site/`; needs `uvx`                             |
 
 Each folder in `extensions/` is an npm workspace. To give an extension its own
 tests, add a `test` script to its `package.json`; nothing else needs wiring.
