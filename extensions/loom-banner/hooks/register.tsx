@@ -39,12 +39,13 @@ export const register: Register = (on) => {
   on("session.start", async ($, e, next) => {
     const started = await next(e);
     const run: Run = async (argv) => {
-      const result = await $.process.run(argv, { cwd: $.plugin.root, timeoutMs: 4000 }).catch(() => undefined);
+      const result = await $.process.run(argv, { timeoutMs: 4000 }).catch(() => undefined);
       return result?.exitCode === 0 ? result.stdout : undefined;
     };
+    // Claude Code names an install's folder after the commit it was installed at.
+    const installed = $.plugin.root.match(/[\\/]([0-9a-f]{12,40})$/)?.[1];
     if (e.isInteractive)
-      // Claude Code names an install's folder after the commit it was installed at.
-      void updateAvailable($.plugin.root.match(/[\\/]([0-9a-f]{12,40})$/)?.[1], run).then((available) => {
+      void updateAvailable(installed, run).then((available) => {
         if (available)
           $.ui.toast("Loom has an update. Run `claude plugin marketplace update loom`, then `claude plugin update loom@loom`.", { timeoutMs: 12000 });
       });

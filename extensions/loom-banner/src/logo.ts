@@ -1,4 +1,6 @@
-/** The Loom logo as 24 columns of braille. */
+const ART_COLUMNS = 24;
+const GAP_BEFORE_LABELS = 4;
+
 export const LOGO = [
   "          ⢠⣴⣦⡀",
   "        ⢀⣴⣿⣿⣿⣿⣦⡀",
@@ -12,6 +14,6 @@ export const LOGO = [
   "       ⠺⣿⣿⣿⣄⣠⣿⣿⣿⠗",
   "        ⠈⠻⣿⣿⣿⣿⠟⠁",
   "          ⠘⢿⠟⠁",
-].map((line) => line.padEnd(28));
+].map((line) => line.padEnd(ART_COLUMNS + GAP_BEFORE_LABELS));
 
 export const PURPLE = "#8038E9";

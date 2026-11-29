@@ -25,6 +25,14 @@
       "computedHash": "87c78ae966e591f9ceb177789cc5cc9de69277cd26679ffd36ca5300f430d513",
       "installMode": "copy"
     },
+    "diagram-design": {
+      "source": "cathrynlavery/diagram-design",
+      "commit": "795eec47fd376e5dda0b9e056a49520060cd2f13",
+      "sourceType": "github",
+      "skillPath": "skills/diagram-design/SKILL.md",
+      "computedHash": "d48c9ab592486435222c760c347b99e6e27d89b103aaf6b2808b2dec2b57d466",
+      "installMode": "copy"
+    },
     "domain-modeling": {
       "source": "mattpocock/skills",
       "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
@@ -88,14 +96,6 @@
       "sourceType": "github",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "computedHash": "f0820b18426a7d9a6c823a890988ba0ac70bf0fd596d30d7ef07c88558728c23",
-      "installMode": "copy"
-    },
-    "no-comments": {
-      "source": "cursor/plugins",
-      "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-      "sourceType": "github",
-      "skillPath": "harness/pstack/claude-code/skills/no-comments/SKILL.md",
-      "computedHash": "f3479cfe3a44633cf6973aa33810bd52c72ce0aada00bff9aaaef512c67245c0",
       "installMode": "copy"
     },
     "ponytail": {

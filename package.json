@@ -64,9 +64,6 @@
       "plugin/agents/impeccable-finish-reviewer.md",
       "plugin/agents/impeccable-manual-edit-applier.md",
       "plugin/agents/impeccable-motion-reviewer.md"
-    ],
-    "no-comments": [
-      "harness/pstack/claude-code/agents/comment-sicko.md"
     ]
   },
   "devDependencies": {

@@ -13,8 +13,7 @@
     "service-tier"
   ],
   "files": [
-    "pi.ts",
-    "src"
+    "pi.ts"
   ],
   "repository": {
     "type": "git",
@@ -33,7 +32,6 @@
     ]
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*",
-    "@earendil-works/pi-tui": "*"
+    "@earendil-works/pi-coding-agent": "*"
   }
 }

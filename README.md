@@ -117,25 +117,29 @@ pi install npm:@yassimba/pi-loom-mermaid
 
 ## Loom logo and update notice
 
-`loom-banner` shows the Loom logo when a session starts and tells you when
-Loom has a newer commit than the one you installed. It works in Pi and Claude
-Code.
-
-**Pi** gets it with Loom. Update with `pi update`.
-
-**Claude Code** installs it as its own plugin:
+`loom-banner` shows the Loom logo when a session starts. It works in Pi and
+Claude Code. Pi gets it with Loom. Claude Code installs it as its own plugin:
 
 ```bash
 claude plugin install loom-banner@loom
 ```
 
-To update Loom in Claude Code, refresh the marketplace, then update each Loom
-plugin you installed:
+Both hosts tell you at startup when Loom has commits you have not installed
+yet.
+
+**Pi** does this itself for every package, and lists Loom under "Package
+Updates Available". Run `pi update` to get them.
+
+**Claude Code** does not, so `loom-banner` checks and shows a notice. Update
+with:
 
 ```bash
 claude plugin marketplace update loom
 claude plugin update loom@loom
 ```
+
+Or type `/plugin`, open the Marketplaces tab and turn on auto-update for
+`loom`. Claude Code then keeps every Loom plugin current without a notice.
 
 ## Ponytail on in every session
 
@@ -162,7 +166,7 @@ In Codex, open `/hooks` and trust its two hooks, then start a new thread.
 
 [pi-fast](https://github.com/Yassimba/loom/tree/main/extensions/pi-fast) adds
 `/fast` to Pi. It asks OpenAI, Codex and xAI for priority responses and shows
-`fast` beside the model name. Pi gets it with Loom, or on its own:
+`fast` in the status line while it is on. Pi gets it with Loom, or on its own:
 
 ```bash
 pi install npm:@yassimba/pi-fast

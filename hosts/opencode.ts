@@ -10,7 +10,6 @@ function readFrontmatter(path: string) {
   return { name: field("name"), description: field("description"), path, body: body.trim() };
 }
 
-// Only what Loom calls. `@opencode-ai/plugin` 1.19.6 has no types for the version 2 calls.
 type McpServer = { url?: string; headers?: Record<string, string>; command?: string; args?: string[]; env?: Record<string, string> };
 type Config1 = { skills?: { paths?: string[] }; agent?: Record<string, unknown>; mcp?: Record<string, unknown> };
 type Transform<Editor> = { transform(edit: (editor: Editor) => void): Promise<void> };
@@ -75,11 +74,10 @@ async function openCode2(ctx: Context2) {
     for (const [name, server] of Object.entries(openCodeMcpServers)) editor.set(name, server);
   });
 
+  const isThisFolder = (event: { location: { directory: string } }) => event.location.directory === ctx.location.directory;
   const controller = new AbortController();
   void (async () => {
-    // OpenCode 2 runs setup() once per open folder, and each one sees every folder's events.
-    for await (const event of ctx.event.subscribe({ signal: controller.signal, types: ["session.created"] }))
-      if (event.location.directory === ctx.location.directory) runHooks("SessionStart");
+    for await (const event of ctx.event.subscribe({ signal: controller.signal, types: ["session.created"] })) if (isThisFolder(event)) runHooks("SessionStart");
   })();
   return () => controller.abort();
 }
