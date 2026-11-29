@@ -2,4 +2,4 @@
 "loom": minor
 ---
 
-New skill `architecture-documentation`: write or review architecture documentation with the arc42 template. It ships the first section, "Introduction and goals", with the full arc42 guidance, all 25 practical tips, and the same section from twelve real systems, diagrams included. The other eleven sections follow.
+New skill `architecture-documentation`: write or update architecture documentation with the arc42 template. For each of the twelve arc42 sections it carries the full arc42 guidance, all practical tips, and the same section from twelve real systems, diagrams included.

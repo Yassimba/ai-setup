@@ -9,7 +9,7 @@
       "source": "./",
       "strict": false,
       "description": "The Loom skills that fit any kind of work",
-      "skills": ["./skills/write-readme", "./skills/write-simply"]
+      "skills": ["./skills/technical-writing", "./skills/unslop", "./skills/write-simply"]
     },
     {
       "name": "loom-dev",

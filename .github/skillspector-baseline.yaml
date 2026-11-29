@@ -130,3 +130,6 @@ rules:
   - id: P2
     path: references/export.md
     reason: diagram-design, ordinary HTML and SVG comments in example diagrams, or a regex that matches comment markers
+  - id: AR2
+    path: reference/overview.md
+    reason: stitch, "Done when both pass without warnings" is a completion criterion for the build, not an instruction to drop warnings

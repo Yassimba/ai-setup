@@ -154,6 +154,14 @@
       "computedHash": "e260aefb7b75b3548a3ee9883afbf8808e521f2e86feec92399617894f83b7c2",
       "installMode": "copy"
     },
+    "stitch": {
+      "source": "hgarrereyn/STITCHplusplus",
+      "commit": "945ef8b1d50fd6c8d90932849c05e71ee006f27e",
+      "sourceType": "github",
+      "skillPath": "skill/stitch/SKILL.md",
+      "computedHash": "71ca0aaf72b4e36936a8efe8977d12846974beef2fe69eaf2e1b4978dad48864",
+      "installMode": "copy"
+    },
     "teach": {
       "source": "mattpocock/skills",
       "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
