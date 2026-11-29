@@ -18,9 +18,7 @@ function withDiffClasses(source: string): { source: string; dimStrokes: string[]
     return used && !new RegExp(`\\bclassDef\\s+${name}\\b`).test(source);
   });
   return {
-    source: [source, ...defaults.map(([name, stroke]) => `classDef ${name} stroke:${stroke}`)].join(
-      "\n",
-    ),
+    source: [source, ...defaults.map(([name, stroke]) => `classDef ${name} stroke:${stroke}`)].join("\n"),
     dimStrokes: defaults.map(([, stroke]) => stroke),
   };
 }
@@ -96,13 +94,6 @@ export function fenced(text: string): string {
 
 /** The art as ANSI lines, its default diff borders dim. */
 export function ansiLines({ art, dimStrokes }: Drawn): string[] {
-  const sgrValues = dimStrokes.map(
-    (hex) => `38;2;${[1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16)).join(";")}`,
-  );
-  return toAnsi(art).map((line) =>
-    sgrValues.reduce(
-      (result, sgr) => result.replaceAll(`\u001b[${sgr}m`, `\u001b[2;${sgr}m`),
-      line,
-    ),
-  );
+  const sgrValues = dimStrokes.map((hex) => `38;2;${[1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16)).join(";")}`);
+  return toAnsi(art).map((line) => sgrValues.reduce((result, sgr) => result.replaceAll(`\u001b[${sgr}m`, `\u001b[2;${sgr}m`), line));
 }

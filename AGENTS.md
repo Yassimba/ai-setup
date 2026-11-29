@@ -64,8 +64,9 @@ Do not rename `release.yml`: npm trusts the workflow by its file name.
 
 ## Role
 
-A role is a smaller install for one kind of user. It is one entry in
-`.claude-plugin/marketplace.json` that lists skills from `skills/`:
+A role is a group of skills for one kind of work. People install one role or
+combine several. It is one entry in `.claude-plugin/marketplace.json` that
+lists skills from `skills/`:
 
 ```json
 {
@@ -73,7 +74,7 @@ A role is a smaller install for one kind of user. It is one entry in
   "source": "./",
   "strict": false,
   "description": "Loom for developers",
-  "skills": ["./skills/write-simply", "./skills/cleanup"]
+  "skills": ["./skills/cleanup", "./skills/no-comments"]
 }
 ```
 
@@ -81,8 +82,10 @@ A role is a smaller install for one kind of user. It is one entry in
   needs it.
 - A skill calls another skill by writing `/skill-name`. A role that lists one
   must list the other.
-- `loom-general` holds the skills everyone gets. A skill added there must be
-  added to every other role too.
+- Put a skill in one role only. People combine roles, and in Claude Code a
+  skill that two roles list appears once for each.
+- `loom-general` holds the skills that fit any kind of work. No other role
+  repeats them; people add `loom-general` next to the roles they pick.
 - Never add `.claude-plugin/plugin.json` at the repo root. Roles stop loading
   in Claude Code when it exists.
 
@@ -115,8 +118,10 @@ This copies the skill to `skills/<name>/` and records its source in
 Never copy it in. Reference it at an exact version; Renovate updates it.
 
 - **Pi, OpenCode:** add it to `dependencies` in `package.json`. For Pi, also
-  add its extension path to `pi.extensions`, such as
-  `./node_modules/<package>/src/index.ts`.
+  copy the paths from the `pi` key of its own `package.json` into ours, with
+  `./node_modules/<package>/` in front: extensions into `pi.extensions`,
+  skills into `pi.skills`. Name the extension file, not its folder. Leave out
+  skills that `skills/` already has.
 - **Claude Code, Copilot, Codex:** add an entry to
   `.claude-plugin/marketplace.json`. Keep `repo`, `ref`, `sha` in this order,
   or Renovate cannot find them:
@@ -133,6 +138,24 @@ Never copy it in. Reference it at an exact version; Renovate updates it.
   }
   ```
 
+## Tasks
+
+Run `npm test`, not the tools behind it. Turborepo caches each task and
+reruns only what a change touched. One task: `npx turbo run lint`.
+
+| Task       | Runs                                                           |
+| ---------- | -------------------------------------------------------------- |
+| `lint`     | Biome over the whole repo. `npm run format` fixes what it can. |
+| `check`    | `scripts/check.mjs`                                            |
+| `validate` | `claude plugin validate .`                                     |
+| `opencode` | loads `hosts/opencode.ts` in Bun                               |
+| `scan`     | SkillSpector over every skill; needs `uvx`                     |
+| `docs`     | builds the site into `site/`; needs `uvx`                      |
+| `test`     | the `test` script of every extension that has one              |
+
+Each folder in `extensions/` is an npm workspace. To give an extension its own
+tests, add a `test` script to its `package.json`; nothing else needs wiring.
+
 ## Try a change
 
 Every host loads this folder as it is. An edit applies on the next session.
@@ -148,8 +171,10 @@ codex plugin marketplace add . && codex plugin add loom@loom
 To try a role, use its name in place of `loom`, as in `loom-dev@loom`. In Pi
 and OpenCode 2, type `/roles` instead: it lists the roles from
 `.claude-plugin/marketplace.json`, and several can be on at once. `hosts/roles.ts`
-holds the list and the picker for both. Pi saves the choice in `loom-roles.json`
-in its config folder; OpenCode 2 saves it in the plugin's storage.
+holds the list for both. Pi shows it as a `SettingsList` to switch roles on and
+off. OpenCode 2 has no multi-select dialog, so its select opens again after
+each pick. Pi saves the choice in `loom-roles.json` in its config folder;
+OpenCode 2 saves it in the plugin's storage.
 
 OpenCode has two versions. `hosts/opencode.ts` serves both: version 1 calls
 `server()`, version 2 calls `setup()`. Change both together. Version 2 loads
@@ -160,12 +185,20 @@ OpenCode has two versions. `hosts/opencode.ts` serves both: version 1 calls
 | 1       | `"plugin": ["<path>"]`  | `"plugin": [["<path>", { "roles": ["loom-dev"] }]]`  |
 | 2       | `"plugins": ["<path>"]` | type `/roles`                                        |
 
+## Docs
+
+The site at <https://yassimba.github.io/loom/> is built by Zensical from
+`docs/` and `zensical.toml`. The `docs` task builds it, and CI publishes it
+when a change reaches `main` and the checks pass. `docs/index.md` includes `README.md`, so do not repeat the
+README there. Preview it with `uvx zensical serve`.
+
 ## Limits
 
 - Codex gets skills and MCP servers only.
 - A role limits skills only. It still gets every subagent, hook and MCP server.
 - Copilot ignores roles and gets every skill.
-- In Claude Code, Codex and Copilot, install `loom` or one role, not several.
-  Copilot keeps only the last one.
+- Claude Code and Codex install several roles side by side. Each role brings
+  its own copy of the subagents and MCP servers, and a skill that two roles
+  list appears once for each. Copilot keeps only the last role installed.
 - Copilot runs hooks only in a trusted folder and extensions only with
   `--experimental`.

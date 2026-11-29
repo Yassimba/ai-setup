@@ -1,0 +1,39 @@
+{
+  "name": "@yassimba/pi-fast",
+  "version": "2.1.0",
+  "description": "Turn priority requests on or off for OpenAI, Codex, and xAI in Pi",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "openai",
+    "fast",
+    "priority",
+    "service-tier"
+  ],
+  "files": [
+    "pi.ts",
+    "src"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yassimba/loom.git",
+    "directory": "extensions/pi-fast"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./pi.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}

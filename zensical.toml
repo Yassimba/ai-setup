@@ -1,0 +1,25 @@
+[project]
+site_name = "Loom"
+site_description = "Skills, subagents, MCP servers, hooks and extensions for coding agents, in one repo."
+site_url = "https://yassimba.github.io/loom/"
+repo_url = "https://github.com/Yassimba/loom"
+repo_name = "Yassimba/loom"
+
+[project.theme]
+features = ["content.code.copy", "navigation.instant", "navigation.top", "search.highlight"]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+toc.permalink = true
+pymdownx.snippets = {}

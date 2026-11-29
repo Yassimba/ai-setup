@@ -10,12 +10,26 @@ function readFrontmatter(path: string) {
   return { name: field("name"), description: field("description"), path, body: body.trim() };
 }
 
+// Only what Loom calls. `@opencode-ai/plugin` 1.19.6 has no types for the version 2 calls.
+type McpServer = { url?: string; headers?: Record<string, string>; command?: string; args?: string[]; env?: Record<string, string> };
+type Config1 = { skills?: { paths?: string[] }; agent?: Record<string, unknown>; mcp?: Record<string, unknown> };
+type Transform<Editor> = { transform(edit: (editor: Editor) => void): Promise<void> };
+type Context2 = {
+  storage: { get(key: string): Promise<string[] | undefined>; set(key: string, value: string[]): Promise<void> };
+  rpc: { register(contract: typeof rolesRpc, methods: { get(): Promise<string[]>; set(picked: string[]): Promise<string[]> }): Promise<void> };
+  skill: Transform<{ add(skill: { id: string; name: string; description: string; path: string; content: string }): void }> & { reload(): Promise<void> };
+  agent: Transform<{ update(name: string, change: (agent: object) => object): void }>;
+  mcp: Transform<{ set(name: string, server: unknown): void }>;
+  event: { subscribe(options: { signal: AbortSignal; types: string[] }): AsyncIterable<{ location: { directory: string } }> };
+  location: { directory: string };
+};
+
 const agents = readdirSync(join(root, "agents"))
   .filter((file) => file.endsWith(".md"))
   .map((file) => readFrontmatter(join(root, "agents", file)));
 
 const openCodeMcpServers = Object.fromEntries(
-  Object.entries<any>(mcp.mcpServers).map(([name, s]) => [
+  Object.entries<McpServer>(mcp.mcpServers).map(([name, s]) => [
     name,
     s.url
       ? { type: "remote", url: s.url, ...(s.headers && { headers: s.headers }) }
@@ -24,38 +38,40 @@ const openCodeMcpServers = Object.fromEntries(
 );
 
 const openCode1 = async (_input: unknown, options?: { roles?: string[] }) => ({
-  config: async (config: any) => {
-    ((config.skills ??= {}).paths ??= []).push(...skillDirs(options?.roles));
+  config: async (config: Config1) => {
+    config.skills ??= {};
+    config.skills.paths ??= [];
+    config.skills.paths.push(...skillDirs(options?.roles));
     config.agent ??= {};
     for (const a of agents) config.agent[a.name] ??= { mode: "subagent", description: a.description, prompt: a.body };
     config.mcp = { ...openCodeMcpServers, ...config.mcp };
   },
-  event: async ({ event }: any) => {
+  event: async ({ event }: { event: { type: string } }) => {
     if (event.type === "session.created") runHooks("SessionStart");
   },
 });
 
-async function openCode2(ctx: any) {
-  let roles: string[] = (await ctx.storage.get("roles")) ?? [];
+async function openCode2(ctx: Context2) {
+  let roles = (await ctx.storage.get("roles")) ?? [];
   await ctx.rpc.register(rolesRpc, {
     get: async () => roles,
-    set: async (picked: string[]) => {
-      await ctx.storage.set("roles", (roles = picked));
+    set: async (picked) => {
+      roles = picked;
+      await ctx.storage.set("roles", roles);
       await ctx.skill.reload();
       return roles;
     },
   });
-  await ctx.skill.transform((editor: any) => {
+  await ctx.skill.transform((editor) => {
     for (const dir of skillDirs(roles)) {
       const { name, description, path, body } = readFrontmatter(join(dir, "SKILL.md"));
       editor.add({ id: name, name, description, path, content: body });
     }
   });
-  await ctx.agent.transform((editor: any) => {
-    for (const a of agents)
-      editor.update(a.name, (agent: any) => Object.assign(agent, { mode: "subagent", description: a.description, system: a.body }));
+  await ctx.agent.transform((editor) => {
+    for (const a of agents) editor.update(a.name, (agent) => Object.assign(agent, { mode: "subagent", description: a.description, system: a.body }));
   });
-  await ctx.mcp.transform((editor: any) => {
+  await ctx.mcp.transform((editor) => {
     for (const [name, server] of Object.entries(openCodeMcpServers)) editor.set(name, server);
   });
 

@@ -31,9 +31,7 @@ function opener(body: string, inList: boolean): Opener | null {
 
 /** The line closing the fence opened at `start`, or `lines.length` when none does. */
 function closerAt(lines: string[], start: number, { fence, nested }: Opener): number {
-  const closer = new RegExp(
-    `^${nested ? "[ \\t]*" : " {0,3}"}${fence[0]}{${fence.length},}[ \\t]*\\r?\\n?$`,
-  );
+  const closer = new RegExp(`^${nested ? "[ \\t]*" : " {0,3}"}${fence[0]}{${fence.length},}[ \\t]*\\r?\\n?$`);
   let end = start + 1;
   while (end < lines.length && !closer.test(lines[end] as string)) end++;
   return end;

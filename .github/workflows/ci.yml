@@ -8,17 +8,43 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: actions/cache@v6
+        with:
+          path: .turbo
+          key: turbo-${{ github.sha }}
+          restore-keys: turbo-
       - run: npm ci
       - run: npm test
-      - run: npx -y @anthropic-ai/claude-code@2.1.332 plugin validate .
-      - run: npx -y bun@1.4.5 hosts/opencode.ts
-      - run: pipx install git+https://github.com/NVIDIA/skillspector.git@v2.13.7
-      - run: |
-          for skill in skills/*; do
-            skillspector scan $skill --no-llm --baseline .github/skillspector-baseline.yaml
-          done
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  docs:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v5
+        id: deployment

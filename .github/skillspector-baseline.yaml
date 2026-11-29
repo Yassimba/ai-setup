@@ -10,3 +10,81 @@ rules:
   - id: AE1
     path: SKILL.md
     reason: write-simply, the scanner cannot fully parse the table row that links signs-of-ai-writing.md
+  - id: AR2
+    path: reference/animate.md
+    reason: impeccable, design review wording such as "never judge motion by one screenshot", not an instruction to drop warnings
+  - id: MP3
+    path: reference/colorize.md
+    reason: impeccable, ordinary design wording ("new identity", "clear states"), not about agent memory
+  - id: AR2
+    path: reference/critique.md
+    reason: impeccable, design review wording such as "never judge motion by one screenshot", not an instruction to drop warnings
+  - id: AR2
+    path: reference/degraded/finish-reviewer.md
+    reason: impeccable, design review wording such as "never judge motion by one screenshot", not an instruction to drop warnings
+  - id: MP3
+    path: reference/mode-operate.md
+    reason: impeccable, ordinary design wording ("new identity", "clear states"), not about agent memory
+  - id: AR2
+    path: reference/new-work.md
+    reason: impeccable, design review wording such as "never judge motion by one screenshot", not an instruction to drop warnings
+  - id: TM1
+    path: scripts/live-browser.js
+    reason: impeccable, a code comment about the Remove badge in the live preview script
+  - id: LP3
+    path: SKILL.md
+    reason: impeccable, the skill runs its own scripts and declares no tool scope; accepted
+  - id: EA2
+    path: reference/audit.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/audit.native.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/critique-rubric.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/degraded/documenter.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/document.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/new-work.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/visualize.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/degraded/finish-reviewer.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/new-work-world.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/delight.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: RP1
+    path: reference/doctor.md
+    reason: impeccable, names the impeccable CLI through npx without a version; accepted
+  - id: RP1
+    path: reference/hooks.md
+    reason: impeccable, names the impeccable CLI through npx without a version; accepted
+  - id: RP1
+    path: reference/foundations.md
+    reason: impeccable, names the impeccable CLI through npx without a version; accepted
+  - id: EA2
+    path: reference/init.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: EA2
+    path: reference/live.md
+    reason: impeccable, review checklist wording such as "without verification", not permission to act unchecked
+  - id: MP1
+    path: scripts/live-browser.js
+    reason: impeccable, a code comment about CSS rules in the live preview script
+  - id: SSRF2
+    path: scripts/live-browser.js
+    reason: impeccable, the live preview page calls its own local server on localhost
+  - id: E1
+    path: scripts/live-browser.js
+    reason: impeccable, the live preview page posts to its own local server on localhost

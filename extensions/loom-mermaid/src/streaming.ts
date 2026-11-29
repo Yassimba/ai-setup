@@ -19,10 +19,7 @@ function* streamingPrefixes(text: string): Generator<string> {
  * What a fence still arriving draws: its newest complete statements,
  * "pending" before any draws, null when it names no diagram.
  */
-export function drawArriving<T>(
-  source: string,
-  drawSource: (source: string) => T | null,
-): T | "pending" | null {
+export function drawArriving<T>(source: string, drawSource: (source: string) => T | null): T | "pending" | null {
   if (diagramKind(source) === null) return null;
   for (const prefix of streamingPrefixes(source)) {
     const out = drawSource(prefix);

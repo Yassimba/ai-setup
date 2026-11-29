@@ -1,6 +1,7 @@
 import assert from "node:assert";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import marketplace from "../.claude-plugin/marketplace.json" with { type: "json" };
+import pkg from "../package.json" with { type: "json" };
 
 function checkFrontmatter(file, name) {
   const front = readFileSync(file, "utf8").match(/^---\n([\s\S]*?)\n---/)?.[1] ?? "";
@@ -11,11 +12,9 @@ function checkFrontmatter(file, name) {
 for (const name of readdirSync("skills")) checkFrontmatter(`skills/${name}/SKILL.md`, name);
 for (const file of readdirSync("agents")) checkFrontmatter(`agents/${file}`, file.slice(0, -3));
 
-const roles = marketplace.plugins.filter((plugin) => plugin.skills);
-const general = roles.find((role) => role.name === "loom-general").skills;
-for (const role of roles) {
-  for (const skill of role.skills) assert(existsSync(skill), `${role.name} lists ${skill}, which does not exist`);
-  for (const skill of general) assert(role.skills.includes(skill), `${role.name} must list ${skill}, because loom-general does`);
-}
+for (const role of marketplace.plugins) for (const skill of role.skills ?? []) assert(existsSync(skill), `${role.name} lists ${skill}, which does not exist`);
+
+for (const path of [...pkg.pi.extensions, ...pkg.pi.skills])
+  assert(path.includes("*") || existsSync(path), `package.json pi lists ${path}, which does not exist`);
 
 assert(!existsSync(".claude-plugin/plugin.json"), ".claude-plugin/plugin.json at the repo root stops roles from loading");

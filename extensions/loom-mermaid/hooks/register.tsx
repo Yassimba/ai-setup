@@ -25,10 +25,7 @@ function runs({ art }: Drawn) {
       // Only `stroke` colors a border; fills and text colors stay with the theme.
       // It is never drawn dim: `dimColor` replaces a Text's color with the theme's grey.
       const stroke = span.role === "border" ? cls?.stroke : undefined;
-      const style =
-        stroke === undefined
-          ? { ...themed, ...(cls?.bold === true ? { bold: true } : {}) }
-          : { color: stroke, bold: cls?.bold === true };
+      const style = stroke === undefined ? { ...themed, ...(cls?.bold === true ? { bold: true } : {}) } : { color: stroke, bold: cls?.bold === true };
       return { text: span.text, href: span.href, style };
     }),
   );
@@ -37,12 +34,7 @@ function runs({ art }: Drawn) {
 const PENDING = "Drawing Mermaid…";
 
 /** The diagram as one Text per row, each run in its own style. */
-function diagram(
-  { Box, Link, Text }: Pick<Elements[RenderSurface], "Box" | "Link" | "Text">,
-  drawn: Drawn,
-  indent: string,
-  key: string,
-) {
+function diagram({ Box, Link, Text }: Pick<Elements[RenderSurface], "Box" | "Link" | "Text">, drawn: Drawn, indent: string, key: string) {
   return (
     <Box key={key} flexDirection="column">
       {runs(drawn).map((row, y) => (
@@ -50,11 +42,7 @@ function diagram(
           {indent}
           {row.map((run, x) => (
             <Text key={`run-${x}`} {...run.style}>
-              {run.href === undefined || run.text.trim() === "" ? (
-                run.text
-              ) : (
-                <Link href={run.href}>{run.text}</Link>
-              )}
+              {run.href === undefined || run.text.trim() === "" ? run.text : <Link href={run.href}>{run.text}</Link>}
             </Text>
           ))}
         </Text>
@@ -115,11 +103,7 @@ export const register: Register = (on) => {
     const drawing = drawMessage(fence, e.props.bodyColumns, true)[0]?.drawing ?? null;
     if (drawing === null) return next(e);
     const ui = $.ui.resolve(e);
-    return drawing === "pending" ? (
-      <ui.Text italic>{PENDING}</ui.Text>
-    ) : (
-      diagram(ui, drawing, "", "preview")
-    );
+    return drawing === "pending" ? <ui.Text italic>{PENDING}</ui.Text> : diagram(ui, drawing, "", "preview");
   });
 
   on("prompt.compose", async (_$, e, next) => {

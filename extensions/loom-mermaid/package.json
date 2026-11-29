@@ -4,14 +4,30 @@
   "description": "Draw Mermaid diagrams in Pi as colored character art",
   "license": "MIT",
   "type": "module",
-  "keywords": ["pi-package", "pi", "mermaid", "terminal"],
-  "files": ["pi.ts", "src"],
+  "keywords": [
+    "pi-package",
+    "pi",
+    "mermaid",
+    "terminal"
+  ],
+  "files": [
+    "pi.ts",
+    "src"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Yassimba/loom.git",
     "directory": "extensions/loom-mermaid"
   },
-  "publishConfig": { "access": "public" },
-  "pi": { "extensions": ["./pi.ts"] },
-  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" }
+  "publishConfig": {
+    "access": "public"
+  },
+  "pi": {
+    "extensions": [
+      "./pi.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
 }
