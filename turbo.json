@@ -3,7 +3,18 @@
   "tasks": {
     "//#lint": {},
     "//#docs": {
-      "inputs": ["docs/**", "README.md", "zensical.toml"],
+      "inputs": [
+        "docs/**",
+        "README.md",
+        "zensical.toml",
+        "scripts/docs-reference.mjs",
+        "skills/*/SKILL.md",
+        "agents/*.md",
+        "hooks/hooks.json",
+        ".mcp.json",
+        ".claude-plugin/marketplace.json",
+        "skills-lock.json"
+      ],
       "outputs": ["site/**"]
     },
     "test": {}

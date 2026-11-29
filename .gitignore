@@ -4,3 +4,4 @@ extensions/*/.claude-plugin/types/
 site/
 .turbo/
 .cache/
+docs/reference/

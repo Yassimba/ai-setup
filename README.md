@@ -153,6 +153,35 @@ Pi gets all of these with Loom. In Claude Code, each one is its own install.
 [More about the extras](https://yassimba.github.io/loom/extras/): setup in
 each agent, and the Pi packages from other authors that come with Loom.
 
+### Diagrams you can read in the terminal
+
+Agents explain code with Mermaid, a way to write a diagram as text. A terminal
+cannot show the picture, so something must draw it with characters.
+`loom-mermaid` does that in Pi and in Claude Code.
+
+Here is one flowchart, drawn by Pi itself and by `loom-mermaid`:
+
+|                                                                         Pi built-in                                                                          |                                                                     loom-mermaid                                                                      |
+| :----------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------: |
+| ![Pi's own drawing: gray boxes, lines between neighbors, and four lines stacked around the outside](https://raw.githubusercontent.com/Yassimba/loom/main/docs/assets/mermaid-pi-builtin.png) | ![The loom-mermaid drawing: colored borders and short lines between the boxes](https://raw.githubusercontent.com/Yassimba/loom/main/docs/assets/mermaid-loom.png) |
+| Gray boxes. Lines pass through neighbors, and four lines stack around the outside                                                                            | Colored borders. Lines run between the boxes and share a trunk                                                                                        |
+
+The difference comes from the router, the part that decides where each line
+runs:
+
+- **Short lines.** A line that skips a row runs between the boxes. Pi sends
+  it around the outside of the diagram.
+- **Few crossings.** The router orders the boxes in each row, and the lines
+  that run side by side, so that as few lines cross as possible.
+- **Shared trunks.** Lines that leave one box, or arrive at one box, run
+  together and branch at the end.
+- **Honest crossings.** Where two lines must cross, one hops over the other
+  (`╫`), so a crossing never looks like a join.
+
+Red, orange and green borders mark what a change removes, changes and adds.
+[More about loom-mermaid](https://github.com/Yassimba/loom/tree/main/extensions/loom-mermaid):
+install, use, and the 17 kinds of diagram it draws.
+
 ## Update
 
 **Claude Code**
