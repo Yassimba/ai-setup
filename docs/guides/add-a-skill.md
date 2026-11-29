@@ -1,6 +1,6 @@
 # How to add your own skill
 
-This guide adds a skill to your own copy of Loom. Every agent that Loom supports then gets the skill, with no other wiring.
+Add a skill to your own copy of Loom, and every agent that Loom supports gets it. You wire nothing else.
 
 Before you start, you need a fork of [Yassimba/loom](https://github.com/Yassimba/loom) on your machine, and Node.js with `npm`.
 
@@ -43,9 +43,13 @@ The `writing-for-agents` skill helps with the wording. Type `/writing-for-agents
 
 Start your agent with your copy of Loom. An edit applies on the next session.
 
+**Claude Code**
+
 ```bash
 claude --plugin-dir .
 ```
+
+**Pi**
 
 ```bash
 pi install .
@@ -65,7 +69,7 @@ The check fails when the `name` does not match the folder, or when the descripti
 
 ## Put it in a role
 
-Every skill is in `loom` automatically. Add the skill to a [role](../roles.md) only if that role needs it: list its folder under the role's `skills` in `.claude-plugin/marketplace.json`.
+Every skill is in `loom` automatically. If a [role](../roles.md) needs the skill, list its folder under the role's `skills` in `.claude-plugin/marketplace.json`.
 
 A skill belongs in one role at most. If your skill calls another skill, the role must list both.
 
@@ -77,6 +81,6 @@ If the skill already exists in another repository, install it instead of copying
 npx skills add <owner>/<repo> --skill <name> -a openclaw --copy -y
 ```
 
-Commit the new folder together with `skills-lock.json`. Leave an installed skill unedited, because the next update overwrites your edits.
+Commit the new folder together with `skills-lock.json`. Leave an installed skill as it is, because the next update overwrites your edits.
 
 [`AGENTS.md`](https://github.com/Yassimba/loom/blob/main/AGENTS.md) has the rules for the other parts: subagents, MCP servers, hooks and extensions.
