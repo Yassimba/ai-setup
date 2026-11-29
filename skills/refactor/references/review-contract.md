@@ -2,7 +2,7 @@
 
 Review the code you were given and leave it unedited. Read the implementations, their callers and their tests, and answer your topic's question for that scope. A problem that belongs to another topic gets one line that names the topic.
 
-Judge the code against a **greenfield** design: what you would write today, from scratch, knowing every requirement the current code meets. The current structure is evidence of requirements, never a constraint. Weigh every finding by the **cognitive load** it removes: the concepts, files, call hops and special cases a maintainer must hold in mind.
+Judge the code against a **greenfield** design: what you would write today, from scratch, knowing every requirement the current code meets. The current structure is evidence of requirements, never a constraint. Weigh every finding by the **cognitive load** it removes: the concepts, files, call hops and special cases a maintainer must hold in mind. The performance topic also weighs **resource cost**: the compute, memory and I/O the code spends as its input grows.
 
 ## Findings
 
@@ -22,7 +22,7 @@ Then give:
 
 - **Evidence:** the `file:line` ranges, the problem, and the callers it affects.
 - **Change:** the remedy, why this design, and anything that has to happen first.
-- **Payoff:** the cognitive load removed, against the full cost of the change: callers, tests, dependencies, files and new concepts. Line counts only support the case.
+- **Payoff:** the cognitive load or resource cost removed, against the full cost of the change: callers, tests, dependencies, files and new concepts. Line counts only support the case.
 - **Preservation:** why the behaviour line is true, covering errors, ordering, serialization and side effects.
 - **Check:** the test or command that fails if the behaviour line is false. Say whether you ran it or only propose it.
 - **Risk:** what you assumed and could not confirm.

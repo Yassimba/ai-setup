@@ -10,7 +10,7 @@ Ask of every piece: should these change together? The code gets that wrong in th
 
 **Hidden links:** code that has to be edited as a set, with nothing to tell you so.
 
-- One rule or value written in several places: edit one copy and the rest are silently wrong.
+- Copy-paste that has drifted apart, or one rule or value written in several places: edit one copy and the rest are silently wrong.
 - A module that depends on a global, a file or an environment value written elsewhere: the dependency is real and invisible.
 - One feature spread over folders named after layers: every change to it touches all of them.
 - A call order or convention that callers have to know: break it and nothing complains until runtime.
@@ -18,15 +18,15 @@ Ask of every piece: should these change together? The code gets that wrong in th
 
 **Needless links:** code coupled to something it shares no reason to change with.
 
-- Callers that reach into internals: an internal change breaks code that had no stake in it.
 - Stable code that imports volatile code: the stable part is dragged along on every change.
 - A general function with a flag or parameter only one caller understands: that caller's needs now shape everyone's function.
-- A shallow module whose interface mirrors its internals: every internal change reaches its callers.
+- A leaky abstraction: a shallow module whose interface mirrors its internals, or callers that reach into them or have to know them. An internal change breaks code that had no stake in it.
 - Feature logic inside a general-purpose module, or orchestration mixed with business rules.
 
 **Dead weight:** code that would never need an edit for its own sake.
 
-- Pass-through wrappers and identity abstractions.
+- Empty wrappers: pass-through functions and identity abstractions.
+- Temporary workarounds that never got deleted: code marked `TODO`, `HACK` or "temporary", or a patch for a bug or a version that is gone. `git blame` and the history show whether the reason still holds. Where it does, list the code as a special case.
 - Extension points, options and configuration for things that never vary.
 - Dead code, and a bespoke helper beside a canonical one.
 

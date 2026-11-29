@@ -1,4 +1,4 @@
 interface:
   display_name: "Refactor"
-  short_description: "Greenfield redesign that cuts maintainer cognitive load"
-  default_prompt: "Use $refactor to review this code for structural simplifications, show the proposed changes with Mermaid, then implement only what I approve."
+  short_description: "Greenfield redesign that cuts cognitive load and resource cost"
+  default_prompt: "Use $refactor to redesign this code greenfield, show the proposed changes with Mermaid, then implement only what I approve."
