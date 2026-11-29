@@ -1,0 +1,21 @@
+.changeset/implement-impeccable.md
+  s_9082247bc838fe::t_a2552ddbd1045c 1-5
+skills/implement/SKILL.md
+  s_9082247bc838fe::t_7ccda1efb34393 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c3d819a1415e2b6ebe467e45fb093bda86c1685b",
+  "prompts": {},
+  "sessions": {
+    "s_9082247bc838fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4f3a81e-a58c-49a8-87ce-9a69def098ef",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
