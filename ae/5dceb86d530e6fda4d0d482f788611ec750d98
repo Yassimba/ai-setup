@@ -1,0 +1,29 @@
+extensions/loom-mermaid/hooks/register.tsx
+  s_796f2772ee4a9f::t_2304ca927e5f1c 7
+extensions/loom-mermaid/src/shared.ts
+  s_66a3e25fc178b1::t_6fc81703d81c49 91,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ae5dceb86d530e6fda4d0d482f788611ec750d98",
+  "prompts": {},
+  "sessions": {
+    "s_66a3e25fc178b1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a4b01e951b386b1a0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
