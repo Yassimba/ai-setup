@@ -1,21 +1,16 @@
-# When to Mock
+# When to mock
 
-Mock at **system boundaries** only:
+Mock or fake only at **system boundaries**:
 
-- External APIs (payment, email, etc.)
-- Databases (sometimes - prefer test DB)
-- Time/randomness
-- File system (sometimes)
+- External APIs (payment, email)
+- Time and randomness
+- The database and the file system, in unit tests. Integration tests run on the real ones (a test database, a temporary directory): that wiring is what they prove.
 
-Don't mock:
+Everything you control runs as the real thing: your own modules and their internal collaborators.
 
-- Your own classes/modules
-- Internal collaborators
-- Anything you control
+## Designing for mockability
 
-## Designing for Mockability
-
-At system boundaries, design interfaces that are easy to mock:
+Give each system boundary an interface that is easy to fake.
 
 **1. Use dependency injection**
 
@@ -36,7 +31,7 @@ function processPayment(order) {
 
 **2. Prefer SDK-style interfaces over generic fetchers**
 
-Create specific functions for each external operation instead of one generic function with conditional logic:
+Create one function per external operation, so each fake returns one shape and the test shows which operations it exercises:
 
 ```typescript
 // GOOD: Each function is independently mockable
@@ -51,9 +46,3 @@ const api = {
   fetch: (endpoint, options) => fetch(endpoint, options),
 };
 ```
-
-The SDK approach means:
-- Each mock returns one specific shape
-- No conditional logic in test setup
-- Easier to see which endpoints a test exercises
-- Type safety per endpoint
