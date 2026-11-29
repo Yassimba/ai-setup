@@ -1,0 +1,25 @@
+.changeset/architecture-documentation.md
+  s_c02156d8ba6d1b::t_a191eda35fb643 1-5
+skills/architecture-documentation/SKILL.md
+  s_c02156d8ba6d1b::t_4beec52eb432ce 1-14
+skills/architecture-documentation/references/images/introduction-and-goals/iso-25010-quality-characteristics.svg
+  s_c02156d8ba6d1b::t_22c0ac0a627c3d 1-3
+skills/architecture-documentation/references/introduction-and-goals.md
+  s_c02156d8ba6d1b::t_be2d55d63da7c0 1-1321
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d9974d1eb1abebeefca41e65eaeb53bafb92511c",
+  "prompts": {},
+  "sessions": {
+    "s_c02156d8ba6d1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "410a2e40-2026-4460-890a-b156230ae1cd",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
