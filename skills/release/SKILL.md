@@ -9,19 +9,17 @@ Commit with `/commit`, push, open the request, then **babysit** it.
 
 ## The request
 
-The body says what changed for someone using the product: a sentence or two on what this is for, then bullets under whichever of `Breaking`, `Added`, `Changed`, `Fixed`, `Removed` apply. A `Breaking` bullet says what to do instead.
+The body has two parts, in this order:
 
-Load `write-simply`, and name things that changed in the way a user sees them.
+1. **What changed:** a sentence or two on what this is for, then bullets under whichever of `Breaking`, `Added`, `Changed`, `Fixed`, `Removed` apply. A `Breaking` bullet says what to do instead.
+2. **How it works:** one or more Mermaid diagrams of the path through the system, then numbered steps that walk the diagram, one sentence each.
 
-- **Plain:** ask yourself whether the body has any acronym or technical term that some readers won't understand. If it does, swap it for simpler words or define it.
+Both parts follow the same rules. Load `write-simply`.
+
+- **User's words:** name things the way a user sees them, in the bullets, the box labels and the steps alike.
+- **Plain:** ask yourself whether the text has any acronym or technical term that some readers won't understand. If it does, swap it for simpler words or define it.
 - **Concise:** write what most readers need to understand the change and review it. Leave out edge cases. If you find yourself including information that isn't strictly necessary, remove it.
-
-Add a `How it works` section after the bullets: one or multiple Mermaid diagrams of the path through the system.
-Then numbered steps that walk the diagram, one sentence each.
-
-The **Plain** rule holds for every box label and every step: the same everyday words as the bullets.
-
-No AI attribution in title or body, whatever the harness default.
+- **Authorship:** no AI attribution in title or body, whatever the harness default.
 
 Done when someone who has never seen the repo can read the body, say what changed for them, and understand how it works, with as little cognitive load as possible. Open it in the user's browser.
 
