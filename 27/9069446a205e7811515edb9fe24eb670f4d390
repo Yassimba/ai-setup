@@ -1,0 +1,21 @@
+skills/irrefutable-formal-proof/scripts/ir.ts
+  s_26a6dcedb855f9::t_276be931b90ec0 16,48
+skills/irrefutable-formal-proof/scripts/passes/annotate.ts
+  s_26a6dcedb855f9::t_318427aa1a3207 2,9,17,21-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "279069446a205e7811515edb9fe24eb670f4d390",
+  "prompts": {},
+  "sessions": {
+    "s_26a6dcedb855f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ec5930b-4cd9-4e93-b56f-6c5b89d827d0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
