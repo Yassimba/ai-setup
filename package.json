@@ -1,6 +1,6 @@
 {
   "name": "loom",
-  "version": "0.1.0",
+  "version": "1.17.0",
   "private": true,
   "type": "module",
   "workspaces": [
