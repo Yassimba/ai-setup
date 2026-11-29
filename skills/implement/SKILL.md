@@ -20,4 +20,6 @@ Before coding, use `blueprint` to show the design and get approval. Skip it only
 
 Use `tdd` where useful at pre-agreed seams. A ticket's Rules & Examples map is the scenario list: one test per example.
 
+For a ticket that changes a screen, build the screen with `impeccable`.
+
 When implementation is complete, invoke `code-review`.

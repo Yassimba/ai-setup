@@ -17,6 +17,7 @@ Apply the selection rules in the [library catalog](oss-libraries.md). Verify eac
 
 ## General
 
+- **python-statemachine** — lifecycles spread over status flags, hand-written transition checks and per-state callbacks, when the machine needs nested or parallel states, delays or async effects; requires Python 3.10+. A flat lifecycle needs only an enum or union and one transition function.
 - **cachetools** — bounded LRU/TTL caches and eviction loops; check synchronization requirements.
 - **stamina** — retry loops needing backoff; an opinionated wrapper over tenacity, if its retry semantics fit.
 - **msgspec** — JSON/msgpack encode-decode and validation machinery when its model and schema support fit.

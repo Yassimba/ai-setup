@@ -9,14 +9,14 @@
       "source": "./",
       "strict": false,
       "description": "The Loom skills that fit any kind of work",
-      "skills": ["./skills/write-readme", "./skills/write-simply"]
+      "skills": ["./skills/technical-writing", "./skills/unslop", "./skills/write-simply"]
     },
     {
       "name": "loom-dev",
       "source": "./",
       "strict": false,
       "description": "Loom for developers",
-      "skills": ["./skills/cleanup", "./skills/no-comments"]
+      "skills": ["./skills/cleanup", "./skills/codebase-design", "./skills/no-comments"]
     },
     {
       "name": "loom-frontend",
@@ -34,16 +34,6 @@
       "name": "loom-banner",
       "source": "./extensions/loom-banner",
       "description": "Show the Loom logo at startup and say when Loom has an update"
-    },
-    {
-      "name": "ponytail",
-      "source": {
-        "source": "github",
-        "repo": "DietrichGebert/ponytail",
-        "ref": "v5.3.3",
-        "sha": "7801d061243d7b753bad0e0b3c057cd250b11755"
-      },
-      "description": "Keep the ponytail rules on in every session; /ponytail off stops it"
     }
   ]
 }

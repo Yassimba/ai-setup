@@ -33,10 +33,17 @@ Skills, subagents and MCP servers need no other wiring. Every host finds them.
 2. Register it in `hooks/hooks.json` with the path
    `"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/<file>"`.
 
+To give the model context, print
+`{"hookSpecificOutput": {"hookEventName": "<event>", "additionalContext": "<text>"}}`.
+Claude Code replaces a context over 10,000 characters with a file path, so
+keep each hook under that.
+
 Pi and OpenCode run that file through `runHooks` in `hosts/hooks.ts`. They
-ignore `matcher` and send nothing on stdin. Only `SessionStart` is connected;
-for another event, call `runHooks("<event>")` from the matching host event in
-`hosts/pi.ts` and `hosts/opencode.ts`.
+ignore `matcher` and send nothing on stdin. `SessionStart` is connected in
+both, and `SubagentStart` in Pi; for another event, call
+`runHooks("<event>")` from the matching host event in `hosts/pi.ts` and
+`hosts/opencode.ts`. Pi adds the context to the system prompt. OpenCode drops
+it.
 
 ## Extension
 

@@ -1,19 +1,24 @@
 # Library catalog
 
-A seed for replacement candidates, not a vetted dependency list. Load only the ecosystem files relevant to the assigned source:
+A seed of replacement candidates. None is vetted for your project. Load only the files for the ecosystems in scope:
 
 - Python: [standard library and packages](oss-python.md).
-- JavaScript/TypeScript: [web platform and packages](oss-javascript.md).
-- Other ecosystems: inspect the project's helpers, standard library, platform, and declared dependencies directly. Missing catalog coverage does not mean no candidates exist.
+- JavaScript and TypeScript: [web platform and packages](oss-javascript.md).
+- Any other ecosystem: look at the project's own helpers, its standard library, its platform and its declared dependencies. A language with no catalog file can still have candidates.
 
-## Selection rules
+## Selection order
 
-Prefer, in order: reuse the canonical implementation already in the codebase, use stdlib or native platform features, use an existing dependency, then consider a new package with a demonstrated net benefit. Compare semantic fit and total ownership cost under the OSS topic's criteria.
+1. The canonical implementation already in the codebase.
+2. The standard library or the platform.
+3. A dependency the project already declares.
+4. A new package, when the OSS topic's comparison shows a net benefit.
 
-Check copied upstream vocabularies, enums, and schemas against their authoritative version; drift may be a bug rather than a refactor opportunity. A transitive package is not automatically a declared dependency available for direct imports.
+A package that is installed only because another package needs it is undeclared. Importing it directly makes it a new dependency.
 
-The writer adds approved dependencies through the project's dependency tool, keeping manifests and lockfiles consistent.
+Check a copied upstream vocabulary (enums, schemas, status codes) against the authoritative version. Drift there is probably a bug, so report it as a behaviour change.
 
-## Catalog maintenance
+## Adding to the catalog
 
-The OSS topic owns candidate reporting. Target-project approval does not authorize edits to the installed skill or catalog; obtain separate authorization. Group entries by ecosystem and purpose, not date. Name the package, machinery it retires, and essential constraints. Update rather than duplicate entries; prune obsolete candidates when evidence warrants it.
+A review reports candidates. Edit the catalog itself only when the user asks.
+
+Group entries by ecosystem and purpose. Each names the package, the machinery it retires and its essential constraints. Update an existing entry before adding a second one for the same package.

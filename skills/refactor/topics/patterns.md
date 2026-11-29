@@ -1,23 +1,24 @@
 # Patterns review
 
-What recurring collaboration needs a clearer shape?
+Which recurring collaboration needs one consistent shape?
 
-Read the [review contract](../references/review-contract.md). Trace participants, responsibilities, and actual variation before naming a pattern.
+Read the [review contract](../references/review-contract.md). A **collaboration** is a set of pieces that work together on one job. Before naming a pattern, trace who takes part, what each is responsible for, and what actually varies.
 
-## Recognize, align, dissolve
+## Four moves
 
-- **Recognize:** express a recurring collaboration as a pattern justified by actual variation or an invariant.
-- **Align:** repair unclear responsibilities or contract mismatches in an existing pattern.
-- **Dissolve:** replace machinery whose variation disappeared or whose concepts exceed its benefit with a direct function, native construct, or existing module.
+- **Recognize:** a collaboration that recurs gets a named pattern, when real variation or an invariant justifies one.
+- **Unify:** a collaboration the code solves in several ways gets one shape everywhere.
+- **Align:** an existing pattern with unclear responsibilities or a mismatched contract gets repaired.
+- **Dissolve:** pattern machinery whose variation is gone, or that costs more concepts than it saves, becomes a direct function, a language construct or an existing module.
 
-For a candidate, consult the [pattern index](../references/python-patterns/README.md), then only its relevant implementation. Adapt the collaboration to the target language: the Python reference explains trade-offs, not a mandatory class structure.
+For a candidate, read the [pattern index](../references/design-patterns/README.md), then only its file. Where that file links a [Python implementation](../references/python-patterns/README.md), read it as one example: adapt the collaboration to the target language, and leave the class structure behind.
 
-## Patterns must pay rent
+## A pattern must pay rent
 
-Apply the contract's total-cost comparison. A pattern earns its cost by owning an invariant, hiding complexity, isolating actual variation, or removing stable duplication.
+A pattern **pays rent** by owning an invariant, hiding complexity, isolating variation that exists today, or removing stable duplication.
 
-Compare each candidate with the simplest direct implementation, including what callers must learn and maintain. A controller/service/repository chain forwarding one database call adds little; hiding a meaningful persistence contract can pay rent. A callable can express a strategy without a hierarchy.
+Compare each candidate with the simplest direct code, counting what callers must learn and maintain. A controller, service and repository chain that forwards one database call pays nothing. A repository that hides a real persistence contract can pay. A callable expresses a strategy without a class hierarchy.
 
 ## Completion
 
-Account for recurring collaborations and existing pattern machinery. Each proposal names its move, rent, and comparison with the direct alternative while preserving the required contract. Keep near-patterns with reasons; cite broader ownership/state-model reframings as cross-topic structural findings.
+Every recurring collaboration and every piece of pattern machinery in scope is accounted for. Each proposal names its move, its rent, and the direct alternative it beat. A near-pattern left alone is kept with its reason.

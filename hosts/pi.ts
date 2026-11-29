@@ -11,7 +11,14 @@ const savedRoles = (): string[] => (existsSync(rolesFile) ? JSON.parse(readFileS
 
 export default function (pi: ExtensionAPI) {
   for (const [name, config] of Object.entries(mcp.mcpServers)) pi.registerMcpServer(name, config as McpServerConfig);
-  pi.on("session_start", () => runHooks("SessionStart"));
+  let hookContext = "";
+  pi.on("session_start", async (_event, ctx) => {
+    // Pi has no subagent event. A subagent session has no UI; neither do print and JSON mode.
+    hookContext = await runHooks(ctx.hasUI ? "SessionStart" : "SubagentStart");
+  });
+  pi.on("before_agent_start", (event) => {
+    if (hookContext) event.systemPromptOptions.sections.loom = hookContext;
+  });
   pi.on("resources_discover", () => ({ skillPaths: skillDirs(savedRoles()) }));
   pi.registerCommand("roles", {
     description: "Pick which Loom roles are on",

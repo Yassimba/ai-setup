@@ -119,10 +119,10 @@ _This analysis was performed using the [Balanced Coupling](https://coupling.dev)
 
 ## Output
 
-Write both files to `docs/modularity-review/!`date +%Y-%m-%d`/`:
+Write both files to `docs/modularity-review/{YYYY-MM-DD}/`, where `{YYYY-MM-DD}` is today's date:
 
-1. `docs/modularity-review/!`date +%Y-%m-%d`/modularity-review.md` — the Markdown version
-2. `docs/modularity-review/!`date +%Y-%m-%d`/modularity-review.html` — the HTML version
+1. `docs/modularity-review/{YYYY-MM-DD}/modularity-review.md` — the Markdown version
+2. `docs/modularity-review/{YYYY-MM-DD}/modularity-review.html` — the HTML version
 
 ### HTML generation
 

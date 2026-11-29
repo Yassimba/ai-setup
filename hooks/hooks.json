@@ -1,5 +1,23 @@
 {
   "hooks": {
-    "SessionStart": []
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SessionStart i-have-adhd" },
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SessionStart ponytail" },
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SessionStart commit" },
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SessionStart write-simply" }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SubagentStart ponytail" },
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SubagentStart commit" },
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/load-skill.mjs\" SubagentStart write-simply" }
+        ]
+      }
+    ]
   }
 }
