@@ -43,14 +43,24 @@ interface. It lives in `extensions/<name>/`.
 
 | File                                   | Host        | Also register it in               |
 | -------------------------------------- | ----------- | --------------------------------- |
-| `src/*.mjs`                            | shared      |                                   |
+| `src/`                                 | shared      |                                   |
 | `pi.ts`                                | Pi          | nothing                           |
 | `extension.mjs`                        | Copilot     | nothing                           |
 | `opencode.ts`                          | OpenCode    | an import in `hosts/opencode.ts`  |
 | `hooks/`, `.claude-plugin/plugin.json` | Claude Code | `.claude-plugin/marketplace.json` |
 
-Put the logic in `src/` as plain `.mjs` with no host or npm imports. The host
-files only pass calls between the host and `src/`.
+Put the logic in `src/` with no host or npm imports, as plain `.mjs`, or as
+`.ts` when the extension only targets hosts that load TypeScript (Pi, Claude
+Code and OpenCode do). The host files only pass calls between the host and
+`src/`.
+
+To also offer an extension on its own in Pi, give it a `package.json` with a
+name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. The
+Release workflow publishes every extension whose `version` is not on npm yet,
+so raise `version` to release. An extension for Claude Code only needs no
+`package.json`: its marketplace entry is how people get it.
+
+Do not rename `release.yml`: npm trusts the workflow by its file name.
 
 ## Role
 
