@@ -1,5 +1,12 @@
 # loom
 
+## 2.1.0
+
+### Minor Changes
+
+- 35436c3: New skill `/reframe`, from pstack: it teaches you the expert terms for what you are building and rewrites your description with them.
+- 1a0125f: `/cleanup` now also looks for custom code that a package or the platform already provides, needless wrappers, deep nesting, type casts and restating comments.
+
 ## 2.0.0
 
 ### Major Changes
