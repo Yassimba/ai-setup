@@ -55,10 +55,20 @@ Code and OpenCode do). The host files only pass calls between the host and
 `src/`.
 
 To also offer an extension on its own in Pi, give it a `package.json` with a
-name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. The
-Release workflow publishes every extension whose `version` is not on npm yet,
-so raise `version` to release. An extension for Claude Code only needs no
-`package.json`: its marketplace entry is how people get it.
+name, a `version` and a `pi.extensions` entry, as `loom-mermaid` has. An
+extension for Claude Code only needs no `package.json`: its marketplace entry
+is how people get it.
+
+## Release
+
+Raise `version` in a `package.json` and merge. The Release workflow does the
+rest:
+
+- The root `package.json` is Loom itself. It gets a GitHub release.
+- An extension's `package.json` gets a GitHub release, and is published to npm.
+
+GitHub writes the release notes from the pull requests merged since the last
+release, so give pull requests titles that a user can read.
 
 Do not rename `release.yml`: npm trusts the workflow by its file name.
 
