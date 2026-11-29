@@ -130,6 +130,14 @@
       "computedHash": "1e3ba2202a5b77b8aa50bc4447432331d6e42590e53ec0935689662cfed199ca",
       "installMode": "copy"
     },
+    "reframe": {
+      "source": "cursor/plugins",
+      "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+      "sourceType": "github",
+      "skillPath": "harness/pstack/claude-code/skills/reframe/SKILL.md",
+      "computedHash": "bd984cd86420a4b8ec8561d43767f99bfb3b1818f8ab823b264030c17daf31ef",
+      "installMode": "copy"
+    },
     "research": {
       "source": "mattpocock/skills",
       "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
