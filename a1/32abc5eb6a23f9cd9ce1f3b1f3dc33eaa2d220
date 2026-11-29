@@ -1,0 +1,19 @@
+skills/irrefutable-proof/SKILL.md
+  s_e7a28998dfb204::t_7a830769336249 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a132abc5eb6a23f9cd9ce1f3b1f3dc33eaa2d220",
+  "prompts": {},
+  "sessions": {
+    "s_e7a28998dfb204": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59cf084a-7b92-445c-956e-e15b2c75f8ac",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
