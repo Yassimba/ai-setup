@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm ci
+      - run: npm test
+      - run: npx -y @anthropic-ai/claude-code@2.1.332 plugin validate .
+      - run: npx -y bun@1.4.5 hosts/opencode.ts
+      - run: pipx install git+https://github.com/NVIDIA/skillspector.git@v2.13.7
+      - run: |
+          for skill in skills/*; do
+            skillspector scan $skill --no-llm --baseline .github/skillspector-baseline.yaml
+          done

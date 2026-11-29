@@ -3,6 +3,7 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
+    "test": "node scripts/check.mjs",
     "update-skills": "node scripts/update-skills.mjs"
   },
   "keywords": [

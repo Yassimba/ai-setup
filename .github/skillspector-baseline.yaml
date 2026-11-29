@@ -1,0 +1,12 @@
+# Reviewed false positives. Paths are relative to each skill.
+version: 2
+rules:
+  - id: AR2
+    path: references/humanizer.md
+    reason: write-simply, before and after example sentences, not instructions to the agent
+  - id: P2
+    path: references/signs-of-ai-writing.md
+    reason: write-simply, quoted sample of AI writing, not instructions to the agent
+  - id: AE1
+    path: SKILL.md
+    reason: write-simply, the scanner cannot fully parse the table row that links signs-of-ai-writing.md
