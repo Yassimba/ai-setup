@@ -36,6 +36,7 @@ Names should feel intuitive: a newcomer understands them at first read, and they
 - `synonym:` one concept with several names (`customer`, `client`, `account`), or one name with several meanings. Use one term everywhere and update the glossary.
 - `name:` a name that states type instead of meaning (`list` for `unpaidInvoices`), lacks its unit (`timeoutSeconds`), or is no longer true of the code
 - `comment:` a comment that says what well-named code already says. Keep only the why, or a fact the code cannot show.
+- `docstring:` a docstring that is unclear, no longer true of the code, or missing from a public symbol. Rewrite it with `/technical-writing`, by its rules for docstrings.
 - `dishonest:` a name that cannot be made true, so the code does two things or is wrong. Report it.
 
 Rename for meaning, never for taste. Names that outside code or stored data depend on stay: report a bad one. Every other rename moves all its references, including strings, templates, docs and CI config.
