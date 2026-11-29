@@ -1,0 +1,29 @@
+.github/workflows/release.yml
+  s_796f2772ee4a9f::t_097d761d9573f7 1-26
+AGENTS.md
+  s_796f2772ee4a9f::t_dad528cf8cb6cf 57-60
+README.md
+  s_796f2772ee4a9f::t_ce17303eeedce7 75-83,95-101
+extensions/loom-mermaid/LICENSE
+  s_796f2772ee4a9f::t_9813478ca31bb5 1-21
+extensions/loom-mermaid/README.md
+  s_796f2772ee4a9f::t_c48cc8c348a788 1-94
+extensions/loom-mermaid/package.json
+  s_796f2772ee4a9f::t_ba7368ac5d2f9e 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "273b7d83f3a6337cf755120696053c87392e032b",
+  "prompts": {},
+  "sessions": {
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
