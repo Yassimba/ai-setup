@@ -1,0 +1,14 @@
+.changeset/add-reframe-skill.md
+  h_f4f8b47c8af6c2 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "35436c3e75989d72364d729490195ca95c2736f5",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
