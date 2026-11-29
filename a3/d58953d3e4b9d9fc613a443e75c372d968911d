@@ -1,0 +1,16 @@
+.changeset/cleanup-names.md
+  h_f4f8b47c8af6c2 1-5
+skills/cleanup/SKILL.md
+  h_f4f8b47c8af6c2 3,6,8,10,14-20,24-25,27-41,45-58,60,62-65,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a3d58953d3e4b9d9fc613a443e75c372d968911d",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
