@@ -1,0 +1,21 @@
+{
+  "name": "loom",
+  "owner": { "name": "Yassimba" },
+  "plugins": [
+    { "name": "loom", "source": "./", "description": "Everything in Loom" },
+    {
+      "name": "loom-general",
+      "source": "./",
+      "strict": false,
+      "description": "The Loom skills every role includes",
+      "skills": ["./skills/write-readme", "./skills/write-simply"]
+    },
+    {
+      "name": "loom-dev",
+      "source": "./",
+      "strict": false,
+      "description": "Loom for developers",
+      "skills": ["./skills/write-readme", "./skills/write-simply", "./skills/cleanup", "./skills/no-comments"]
+    }
+  ]
+}

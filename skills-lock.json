@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "skills": {
+    "no-comments": {
+      "source": "cursor/plugins",
+      "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
+      "sourceType": "github",
+      "skillPath": "harness/pstack/claude-code/skills/no-comments/SKILL.md",
+      "computedHash": "f3479cfe3a44633cf6973aa33810bd52c72ce0aada00bff9aaaef512c67245c0",
+      "installMode": "copy"
+    }
+  }
+}

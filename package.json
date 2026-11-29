@@ -1,0 +1,39 @@
+{
+  "name": "loom",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "update-skills": "node scripts/update-skills.mjs"
+  },
+  "keywords": [
+    "pi-package"
+  ],
+  "main": "./hosts/opencode.ts",
+  "exports": {
+    ".": "./hosts/opencode.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./hosts/pi.ts",
+      "./extensions/*/pi.ts",
+      "./node_modules/@tintinweb/pi-subagents/src/index.ts"
+    ],
+    "skills": [
+      "./skills",
+      "./node_modules/@tintinweb/pi-subagents/skills"
+    ],
+    "subagents": {
+      "agents": [
+        "./agents"
+      ]
+    }
+  },
+  "dependencies": {
+    "@tintinweb/pi-subagents": "0.26.3"
+  },
+  "importedAgents": {
+    "no-comments": [
+      "harness/pstack/claude-code/agents/comment-sicko.md"
+    ]
+  }
+}
