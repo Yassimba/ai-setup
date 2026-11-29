@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: ["extensions/*/package.json"]
+
+permissions:
+  contents: read
+  id-token: write # npm trusts this workflow by its file name, so do not rename it
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: Publish each extension whose version is not on npm yet
+        run: |
+          for package in extensions/*/package.json; do
+            published=$(npm view "$(jq -r '.name + "@" + .version' $package)" version 2>/dev/null || true)
+            [ -n "$published" ] || npm publish $(dirname $package)
+          done
