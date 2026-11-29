@@ -1,13 +1,12 @@
 import {
-  findLoop,
-  findTrace,
+  type Find,
   type Graph,
   hasRule,
   type Lasso,
   type Mark,
   must,
   type Past,
-  pastState,
+  type PastState,
   type PathStep,
   type Rule,
   stateKey,
@@ -15,8 +14,48 @@ import {
   type Trace,
   type TraceState,
   type Value,
+  type Vars,
   valuesOf,
 } from "../ir.ts";
+
+const findTrace = <Id>(
+  counterexample: TraceState[],
+  names: string[],
+  rule: Rule,
+  find: Find<Id>,
+) => {
+  const trace: (TraceState & { values: Value[]; id: Id | undefined })[] = [];
+  for (const { action, vars } of counterexample) {
+    const values = valuesOf(vars, names);
+    trace.push({ action, vars, values, id: find(values) });
+  }
+  const end = trace.length - 1;
+  if (end < 0) throw new Error(`TLC's trace for ${rule.name} has no states.`);
+  for (let i = 0; i < end; i++)
+    if (trace[i].id === undefined)
+      throw new Error(
+        `TLC's trace for ${rule.name} has a state before its last that the dump does not list.`,
+      );
+  return trace;
+};
+
+const findLoop = <Id>({ seq, loop }: Trace, names: string[], find: Find<Id>) => {
+  const found: { action: string; id: Id | undefined }[] = [];
+  for (const { action, vars } of seq)
+    found.push({ action, id: vars && find(valuesOf(vars, names)) });
+  return { seq: found, loop };
+};
+
+const pastState = (
+  vars: Vars,
+  start: boolean,
+  marked: Iterable<Rule>,
+  excluded: boolean,
+): PastState => {
+  const breaks: Rule[] = [];
+  for (const r of marked) if (!hasRule(breaks, r)) breaks.push(r);
+  return { vars, start, breaks, ends: [], past: true, excluded };
+};
 
 export const finder = (graph: Graph, names: string[]) => {
   let ids: Map<string, string> | undefined;
