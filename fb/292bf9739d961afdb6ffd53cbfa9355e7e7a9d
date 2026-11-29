@@ -1,0 +1,19 @@
+skills/unslop/SKILL.md
+  s_ddabe24d6b0cfd::t_ca2afa9381d23d 8-10,15-16,18-19,42-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fb292bf9739d961afdb6ffd53cbfa9355e7e7a9d",
+  "prompts": {},
+  "sessions": {
+    "s_ddabe24d6b0cfd": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "00503aa8-aa5c-4fa8-99d2-c569b0c309a0",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
