@@ -1,0 +1,21 @@
+.github/workflows/release.yml
+  s_796f2772ee4a9f::t_ad1b7b1a000564 6,21-25
+AGENTS.md
+  s_796f2772ee4a9f::t_36c78a360dd458 57-63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5634e08a1b6cca373aa521c16e741d06aecb9191",
+  "prompts": {},
+  "sessions": {
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
