@@ -1,0 +1,31 @@
+.github/skillspector-baseline.yaml
+  s_796f2772ee4a9f::t_6ec0f339cf2d0d 1-12
+renovate.json
+  s_b11292f5030e4a::t_68503d499dd239 15-28
+scripts/check.mjs
+  s_796f2772ee4a9f::t_2fd7f7f81569dd 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "87a2c0f517402cd619014a813d8ca4c6f1fb2836",
+  "prompts": {},
+  "sessions": {
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_b11292f5030e4a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb9d8ec5-6c1a-4e09-86f3-798411e49f6e",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
