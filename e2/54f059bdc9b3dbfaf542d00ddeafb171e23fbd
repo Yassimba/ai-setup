@@ -1,0 +1,18 @@
+README.md
+  h_f4f8b47c8af6c2 3-4,6-16,18,20,49,55,57,59-60,62-66,68,75,77-78,80,82,84-89,91-92,94,96,103,106,119-120,124-126
+docs/extras.md
+  h_f4f8b47c8af6c2 1-102
+docs/roles.md
+  h_f4f8b47c8af6c2 1-52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e254f059bdc9b3dbfaf542d00ddeafb171e23fbd",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
