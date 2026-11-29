@@ -1,0 +1,31 @@
+.changeset/refactor-performance.md
+  s_9082247bc838fe::t_20b76ac566d795 1-5
+.changeset/refactor-untangle.md
+  s_9082247bc838fe::t_241ee1c83930bb 1-5
+skills/refactor/SKILL.md
+  s_9082247bc838fe::t_50d24f024be3b1 3,12-17,41,49,51,55-56,63-64,75-77,83,85,87,93-103,105,109,116
+skills/refactor/agents/openai.yaml
+  s_9082247bc838fe::t_40b0c6621c3a3a 3-4
+skills/refactor/references/review-contract.md
+  s_9082247bc838fe::t_8299a0fb3da6f9 5,25
+skills/refactor/topics/performance.md
+  s_9082247bc838fe::t_6d6a8682758b3a 1-49
+skills/refactor/topics/simplify.md
+  s_9082247bc838fe::t_aa2a78c4107f30 13,23,28-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0fe83e892aa1d824381b128427380d607b244c2f",
+  "prompts": {},
+  "sessions": {
+    "s_9082247bc838fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b4f3a81e-a58c-49a8-87ce-9a69def098ef",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
