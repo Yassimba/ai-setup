@@ -11,7 +11,8 @@
   ],
   "main": "./hosts/opencode.ts",
   "exports": {
-    ".": "./hosts/opencode.ts"
+    ".": "./hosts/opencode.ts",
+    "./tui": "./hosts/opencode-tui.ts"
   },
   "pi": {
     "extensions": [
@@ -20,7 +21,6 @@
       "./node_modules/@tintinweb/pi-subagents/src/index.ts"
     ],
     "skills": [
-      "./skills",
       "./node_modules/@tintinweb/pi-subagents/skills"
     ],
     "subagents": {
@@ -33,6 +33,13 @@
     "@tintinweb/pi-subagents": "0.26.3"
   },
   "importedAgents": {
+    "impeccable": [
+      "plugin/agents/impeccable-asset-producer.md",
+      "plugin/agents/impeccable-documenter.md",
+      "plugin/agents/impeccable-finish-reviewer.md",
+      "plugin/agents/impeccable-manual-edit-applier.md",
+      "plugin/agents/impeccable-motion-reviewer.md"
+    ],
     "no-comments": [
       "harness/pstack/claude-code/agents/comment-sicko.md"
     ]

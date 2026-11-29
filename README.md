@@ -36,10 +36,16 @@ codex plugin add loom@loom
 pi install git:github.com/Yassimba/loom
 ```
 
-**OpenCode**
+**OpenCode 2**
 
 ```bash
 opencode plugin add github:Yassimba/loom
+```
+
+**OpenCode 1**
+
+```bash
+opencode plugin github:Yassimba/loom
 ```
 
 ## Don't want everything?
@@ -58,17 +64,18 @@ Use the role's name where the install lines say `loom`:
 claude plugin install loom-dev@loom
 ```
 
-OpenCode has no install line for a role. Set it in `opencode.json`:
+In Pi and OpenCode 2, install Loom as above and type `/roles`. Tick the roles
+you want and choose Done. The skills reload right away, and nothing ticked
+means every skill.
+
+OpenCode 1 has no `/roles`. Install it with `opencode plugin github:Yassimba/loom`
+and set the roles in `opencode.json`:
 
 ```json
-{
-  "plugins": [
-    { "package": "github:Yassimba/loom", "options": { "role": "loom-dev" } }
-  ]
-}
+{ "plugin": [["github:Yassimba/loom", { "roles": ["loom-dev"] }]] }
 ```
 
-Copilot and Pi can't do roles yet. They always get everything.
+Copilot can't do roles yet. It always gets everything.
 
 ## What works where
 

@@ -135,23 +135,27 @@ copilot plugin marketplace add . && copilot plugin install loom@loom
 codex plugin marketplace add . && codex plugin add loom@loom
 ```
 
-To try a role, use its name in place of `loom`, as in `loom-dev@loom`. Pi has
-no role names; list the skills in its settings:
-`{ "source": "<path>", "skills": ["skills/write-simply", "skills/cleanup"] }`.
+To try a role, use its name in place of `loom`, as in `loom-dev@loom`. In Pi
+and OpenCode 2, type `/roles` instead: it lists the roles from
+`.claude-plugin/marketplace.json`, and several can be on at once. `hosts/roles.ts`
+holds the list and the picker for both. Pi saves the choice in `loom-roles.json`
+in its config folder; OpenCode 2 saves it in the plugin's storage.
 
 OpenCode has two versions. `hosts/opencode.ts` serves both: version 1 calls
-`server()`, version 2 calls `setup()`. Change both together. In `opencode.json`:
+`server()`, version 2 calls `setup()`. Change both together. Version 2 loads
+`hosts/opencode-tui.ts` for `/roles`. In `opencode.json`:
 
-| Version | Everything              | A role                                                                    |
-| ------- | ----------------------- | ------------------------------------------------------------------------- |
-| 1       | `"plugin": ["<path>"]`  | `"plugin": [["<path>", { "role": "loom-dev" }]]`                          |
-| 2       | `"plugins": ["<path>"]` | `"plugins": [{ "package": "<path>", "options": { "role": "loom-dev" } }]` |
+| Version | Everything              | Roles                                                |
+| ------- | ----------------------- | ---------------------------------------------------- |
+| 1       | `"plugin": ["<path>"]`  | `"plugin": [["<path>", { "roles": ["loom-dev"] }]]`  |
+| 2       | `"plugins": ["<path>"]` | type `/roles`                                        |
 
 ## Limits
 
 - Codex gets skills and MCP servers only.
 - A role limits skills only. It still gets every subagent, hook and MCP server.
-- Copilot ignores roles and gets every skill. Pi has no role names.
-- Install `loom` or one role, not several. Copilot keeps only the last one.
+- Copilot ignores roles and gets every skill.
+- In Claude Code, Codex and Copilot, install `loom` or one role, not several.
+  Copilot keeps only the last one.
 - Copilot runs hooks only in a trusted folder and extensions only with
   `--experimental`.

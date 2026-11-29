@@ -1,11 +1,8 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import marketplace from "../.claude-plugin/marketplace.json" with { type: "json" };
 import mcp from "../.mcp.json" with { type: "json" };
-import { runHooks } from "./hooks";
-
-const root = join(import.meta.dirname, "..");
-const tools = {};
+import { root, runHooks } from "./hooks";
+import { rolesRpc, skillDirs } from "./roles";
 
 function readFrontmatter(path: string) {
   const [, front = "", body = ""] = readFileSync(path, "utf8").match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/) ?? [];
@@ -26,16 +23,9 @@ const openCodeMcpServers = Object.fromEntries(
   ]),
 );
 
-function skillDirs(role?: string) {
-  if (!role) return readdirSync(join(root, "skills")).map((name) => join(root, "skills", name));
-  const entry = marketplace.plugins.find((plugin: any) => plugin.name === role && plugin.skills);
-  if (!entry) throw new Error(`Loom has no role named "${role}"`);
-  return entry.skills.map((skill: string) => join(root, skill));
-}
-
-const openCode1 = async (_input: unknown, options?: { role?: string }) => ({
+const openCode1 = async (_input: unknown, options?: { roles?: string[] }) => ({
   config: async (config: any) => {
-    ((config.skills ??= {}).paths ??= []).push(...skillDirs(options?.role));
+    ((config.skills ??= {}).paths ??= []).push(...skillDirs(options?.roles));
     config.agent ??= {};
     for (const a of agents) config.agent[a.name] ??= { mode: "subagent", description: a.description, prompt: a.body };
     config.mcp = { ...openCodeMcpServers, ...config.mcp };
@@ -43,12 +33,20 @@ const openCode1 = async (_input: unknown, options?: { role?: string }) => ({
   event: async ({ event }: any) => {
     if (event.type === "session.created") runHooks("SessionStart");
   },
-  tool: tools,
 });
 
 async function openCode2(ctx: any) {
+  let roles: string[] = (await ctx.storage.get("roles")) ?? [];
+  await ctx.rpc.register(rolesRpc, {
+    get: async () => roles,
+    set: async (picked: string[]) => {
+      await ctx.storage.set("roles", (roles = picked));
+      await ctx.skill.reload();
+      return roles;
+    },
+  });
   await ctx.skill.transform((editor: any) => {
-    for (const dir of skillDirs(ctx.options?.role)) {
+    for (const dir of skillDirs(roles)) {
       const { name, description, path, body } = readFrontmatter(join(dir, "SKILL.md"));
       editor.add({ id: name, name, description, path, content: body });
     }
@@ -59,15 +57,6 @@ async function openCode2(ctx: any) {
   });
   await ctx.mcp.transform((editor: any) => {
     for (const [name, server] of Object.entries(openCodeMcpServers)) editor.set(name, server);
-  });
-  await ctx.tool.transform((editor: any) => {
-    for (const [name, tool] of Object.entries<any>(tools))
-      editor.add({
-        name,
-        description: tool.description,
-        input: { type: "object", properties: {}, additionalProperties: false },
-        execute: async (input: unknown) => ({ content: await tool.execute(input) }),
-      });
   });
 
   const controller = new AbortController();
