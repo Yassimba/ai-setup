@@ -54,6 +54,10 @@ Put the logic in `src/` with no host or npm imports, as plain `.mjs`, or as
 Code and OpenCode do). The host files only pass calls between the host and
 `src/`.
 
+To also offer an extension on its own in Pi, give it a `package.json` with a
+`pi.extensions` entry. `.github/workflows/release.yml` publishes it to npm when
+a new `version` in that file reaches `main`.
+
 ## Role
 
 A role is a smaller install for one kind of user. It is one entry in

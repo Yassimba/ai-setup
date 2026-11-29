@@ -79,9 +79,15 @@ Copilot can't do roles yet. It always gets everything.
 
 ## Mermaid diagrams in the terminal
 
-`loom-mermaid` draws the Mermaid diagrams in a reply as colored character art,
-and tells the agent to use a diagram when one is clearer than text. It works in
-Pi and Claude Code.
+[loom-mermaid](extensions/loom-mermaid) draws the Mermaid diagrams in a reply
+as colored character art, and tells the agent to use a diagram when one is
+clearer than text. It works in Pi and Claude Code.
+
+```
+┌─────┐    ┌─────┐    ╔═══════╗
+│ Old ├───▶│ New ├───▶║ Ship? ║
+└─────┘    └─────┘    ╚═══════╝
+```
 
 **Pi** gets it with Loom. Turn off Pi's own Mermaid drawing so that this one
 can draw: set `markdown.mermaid` to `"off"` in `~/.pi/agent/settings.json`,
@@ -91,6 +97,13 @@ then run `/reload`.
 
 ```bash
 claude plugin install loom-mermaid@loom
+```
+
+Want only the diagrams in Pi, without the rest of Loom? Install the npm
+package:
+
+```bash
+pi install npm:@yassimba/pi-loom-mermaid
 ```
 
 ## What works where
