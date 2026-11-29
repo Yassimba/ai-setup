@@ -1,34 +1,38 @@
 # Types review
 
-Which domain rules remain implicit or unenforced?
+Which domain rules are implicit or unenforced?
 
-Read the [review contract](../references/review-contract.md). Establish language version, type-checker configuration, and modeling conventions. Cover all four passes; mark inapplicable ones in coverage.
+Read the [review contract](../references/review-contract.md). Find the language version, the type-checker configuration, and how the project already models its data.
 
 ## 1. Encode invariants
 
-Trace external, persisted, IPC, and network input through parsing to consumers. Find lost validation proofs, repeated checks, and impossible boolean/nullable combinations.
+Follow input that comes from outside (users, storage, other processes, the network) from where it is parsed to where it is used. Look for a validation whose result is thrown away, the same check repeated, and combinations of booleans or nullable fields that mean nothing.
 
-- Parse into trusted values; let internal signatures carry the proof. Static types and assertions cannot replace runtime validation of untrusted input.
-- Represent mutually exclusive states with unions or equivalent idioms; check exhaustive handling of closed state sets.
-- Introduce domain IDs, versions, paths, or result types where they prevent a concrete mix-up or clarify a caller's contract.
-- Pass required state explicitly instead of discovering optional ambient state deep in the flow.
+- Parse input into a value that is valid by construction, and have internal signatures take that value. Untrusted input is still checked at runtime, where it enters.
+- Represent states that exclude each other as a union, and check that every closed set of states is handled exhaustively.
+- Give an id, version, path or result its own type where that prevents a concrete mix-up or makes a caller's contract clear.
+- Pass required state as an argument, in place of a lookup of ambient state deep in the flow.
 
-`version = Version.parse(raw); install(version)` carries proof that `validate_version(raw); install(raw)` discards. Name each proposed type's invariant and affected consumers.
+`version = Version.parse(raw); install(version)` carries the proof that `validate_version(raw); install(raw)` throws away.
 
 ## 2. Model records
 
-Use records where field-specific types or construction rules clarify a contract; retain mappings for dynamic keys, lookup tables, and open-ended data.
+Use a record where fields have their own types or construction rules. Keep a mapping for dynamic keys, lookup tables and open-ended data.
 
-Prefer existing modeling tools. In Python, dataclasses can own internal invariants, `TypedDict` describes dict-shaped interfaces, and existing schema libraries parse external input. Freeze only where immutability preserves behavior; new validation dependencies need a benefit beyond replacing a few checks.
+Use the modelling tools the project already has. In Python, a dataclass owns internal invariants, a `TypedDict` describes an interface shaped like a dict, and the project's schema library parses outside input. Freeze a record only where nothing mutates it today. A new validation dependency has to do more than replace a few checks.
 
-Account for every producer and consumer, including outside the edited function. Check serialization, equality, mutation, and public call-site compatibility.
+Account for every producer and consumer of the record, including those outside the function being edited. Check that serialization, equality, mutation and public call sites still work.
 
-## 3. Place behavior with its owner
+## 3. Put behaviour with its owner
 
-Localize invariant-preserving operations with their state, following language idioms. `session.promote(message)` can replace separate message/status mutations when they form one domain operation.
+An operation that keeps an invariant lives on the type that holds the state. `session.promote(message)` replaces separate edits to the message and the status when the two form one domain operation.
 
-Keep independent transformations as functions when privileged state access is unnecessary. File/network construction belongs on a type only when that dependency fits its responsibility. Judge locality of changes and validation, not method count.
+A transformation that needs no private state stays a function. Construction from a file or the network goes on a type only when that is the type's job. Judge by whether a change and its validation land in one place, and ignore the method count.
 
-## 4. Modernize supported spellings
+## 4. Modernize spellings
 
-After contract review, separate compatible mechanical rewrites from design changes. For Python, read [Python typing](../references/python-typing.md); otherwise follow the configured compiler and project conventions. Each recommendation must clarify a contract or remove a concrete maintenance cost.
+After the first three passes, list the rewrites that are purely mechanical apart from the design changes. For Python, read [Python typing](../references/python-typing.md); for other languages, follow the configured compiler and the project's conventions. Each rewrite has to make a contract clearer or remove a named maintenance cost.
+
+## Completion
+
+All four passes are covered, or marked as not applicable, in the coverage table. Every proposed type names its invariant and the consumers it affects.

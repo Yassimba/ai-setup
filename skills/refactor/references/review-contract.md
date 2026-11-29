@@ -1,34 +1,36 @@
 # Review contract
 
-Review the assigned snapshot read-only. Read implementations, relevant callers, and tests; apply the topic's question within scope and cite cross-topic findings for reconciliation.
+Review the code you were given and leave it unedited. Read the implementations, their callers and their tests, and answer your topic's question for that scope. A problem that belongs to another topic gets one line that names the topic.
+
+Judge the code against a **greenfield** design: what you would write today, from scratch, knowing every requirement the current code meets. The current structure is evidence of requirements, never a constraint. Weigh every finding by the **cognitive load** it removes: the concepts, files, call hops and special cases a maintainer must hold in mind.
 
 ## Findings
 
-Return numbered findings, each starting with one concise line about user- or caller-visible behavior:
+Number the findings. Each starts with its **behaviour line**: one line on what a user or caller will see.
 
 | Label | Content |
 | --- | --- |
-| **Behavior: unchanged** | Observable contract preserved |
-| **Behavior: changed — explicit approval required** | Affected case: `current outcome → proposed outcome` |
-| **Behavior: uncertain — pending investigation** | What remains unverified |
+| **Behaviour: unchanged** | What callers observe stays the same |
+| **Behaviour: changed** | The affected case, as `current outcome → proposed outcome` |
+| **Behaviour: uncertain** | What is still unverified |
 
-Example: **Behavior: changed — explicit approval required:** Invalid config uses defaults → startup fails with an error. Bug fixes count as behavior changes.
+Example: **Behaviour: changed:** Invalid config uses defaults → startup fails with an error.
 
-Then include:
+A bug fix is a behaviour change.
 
-- **Evidence:** snapshot, repository-relative file/line ranges, problem, and affected callers.
-- **Change:** concrete remedy, design rationale, prerequisites, and incompatible alternatives.
-- **Payoff:** complexity, ambiguity, or maintenance removed versus total cost across callers, implementation, tests, dependencies, interfaces, files, configuration, call hops, and concepts. Line deltas are supporting estimates.
-- **Preservation:** evidence for the behavior line, covering relevant errors, ordering, serialization, and side effects.
-- **Check:** named tests/commands or a specific proposed check detecting a broken preservation claim; distinguish run from proposed checks.
-- **Risk:** compatibility constraints, unresolved assumptions, and required scope expansion.
+Then give:
 
-Follow with **Before** (verbatim relevant source) and **After** (proposed replacement), each in source-language-tagged fenced blocks. Include changed call sites needed to judge the design; use labeled file blocks for structural changes. Mark omissions and illustrative sketches.
+- **Evidence:** the `file:line` ranges, the problem, and the callers it affects.
+- **Change:** the remedy, why this design, and anything that has to happen first.
+- **Payoff:** the cognitive load removed, against the full cost of the change: callers, tests, dependencies, files and new concepts. Line counts only support the case.
+- **Preservation:** why the behaviour line is true, covering errors, ordering, serialization and side effects.
+- **Check:** the test or command that fails if the behaviour line is false. Say whether you ran it or only propose it.
+- **Risk:** what you assumed and could not confirm.
 
-**Implementation-ready** means a concrete design, resolved behavior claims, and specified verification checks. Unresolved sketches or equivalence questions remain investigations. Readiness does not grant approval; the parent applies the skill's approval rules.
+Close each finding with **Before**, the source as it is, and **After**, the replacement, in fenced blocks tagged with the language. Include the call sites that change. Mark anything left out or only sketched.
 
 ## Coverage
 
-End with a compact table accounting for every assigned area against the topic's completion criterion: proposed, kept with reason, or unresolved. Include inspected files/boundaries/flows and mark unread areas or missing evidence as gaps.
+End with a table that accounts for every area you were given against your topic's completion criterion: proposed, kept with its reason, or unresolved. List any area you did not read as a gap.
 
-No findings is valid: account for scope rather than meeting a suggestion quota. Return the report through the assigned artifact destination; the parent owns presentation and decisions.
+A review with no findings is a valid result. Its table still accounts for the whole scope.
