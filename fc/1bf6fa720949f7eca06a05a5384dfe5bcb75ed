@@ -1,0 +1,27 @@
+README.md
+  s_24017ce00d541c::t_dd1373c2c41fdb 162,178-179
+docs/about-one-repo.md
+  s_24017ce00d541c::t_3ba7f61365a0a3 3,7,33,37,43,49,57
+docs/guides/add-a-skill.md
+  s_24017ce00d541c::t_acaaf1b659b7a1 3,46-47,52-53,72,84
+docs/guides/set-up-a-repo.md
+  s_24017ce00d541c::t_41586815ea1d3b 3,62-73
+docs/tutorial.md
+  s_24017ce00d541c::t_0d9b181d6a059e 3,15,20,43,45,67,69,77,95,103,119,139-141
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "fc1bf6fa720949f7eca06a05a5384dfe5bcb75ed",
+  "prompts": {},
+  "sessions": {
+    "s_24017ce00d541c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e8807752-9144-4674-a9b5-a5125de81c1a",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
