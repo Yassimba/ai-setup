@@ -37,5 +37,8 @@ Write the body in two parts, in this order:
 - Use the user's words in the bullets, the box labels and the steps alike.
 - Write what most readers need to understand the change and review it, in under a minute. Leave out edge cases.
 - Link logs, SHA lists and metric tables.
+- Name each test the change removes, with the reason: the reviewer must agree to lose it.
+- Take each claim about a test from its assertions, not from its name.
+- Leave out that the checks pass: the request shows it.
 
 Done when someone who has never seen the repo can read the body, say what changed for them, and say how it works.

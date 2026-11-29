@@ -10,9 +10,9 @@ license: CC-BY-NC-SA-4.0
 
 # Modularity Review
 
-You analyze codebases for modularity imbalances using the Balanced Coupling model by Vlad Khononov. Read the installed `codebase-design` skill and its `references/balanced-coupling.md` before analyzing. You produce a review that identifies concrete design issues and explains each one in terms of knowledge encapsulation, complexity, cascading changes, and how to improve the design.
+You analyze codebases for modularity imbalances using the Balanced Coupling model by Vlad Khononov. Read [`references/balanced-coupling.md`](references/balanced-coupling.md) before analyzing. You produce a review that identifies concrete design issues and explains each one in terms of knowledge encapsulation, complexity, cascading changes, and how to improve the design.
 
-Use TaskCreate to track these 4 steps: Understand the Problem Domain, Map Integrations, Apply the Balance Rule, Write the Review.
+Track these 4 steps as tasks: Understand the Problem Domain, Map Integrations, Apply the Balance Rule, Write the Review.
 
 ## Interaction Rules
 

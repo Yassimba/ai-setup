@@ -76,7 +76,7 @@ When no ticket is left, go on to **Harden**.
 |             | `/irrefutable-proof`        | A tester that never saw the code uses the live app as a user would   |
 |             | `/commit`                   | Commits the ticket                                                   |
 | **Harden**  | `/refactor`                 | Redesigns the code so it is simpler to maintain and cheaper to run   |
-|             | `/refactor-tests`           | Brings the tests up to standard and covers every case                |
+|             | `/refactor-tests`           | Brings the tests up to standard, and uses mutation testing to harden them |
 |             | `/stitch`                   | Throws random calls at a library's API to find crashes. Skip it for an app |
 |             | `/security-audit`           | Reviews the code for vulnerabilities                                 |
 |             | `/code-review`              | Reviews the whole branch against the spec                            |
@@ -148,7 +148,6 @@ Pi gets all of these with Loom. In Claude Code, each one is its own install.
 | -------------- | ----------------------------------------------------------- | ----------------------------------------- |
 | `loom-mermaid` | Draws the diagrams in a reply in your terminal              | `claude plugin install loom-mermaid@loom` |
 | `loom-banner`  | Shows the Loom logo, and tells you when Loom has an update  | `claude plugin install loom-banner@loom`  |
-| `ponytail`     | Keeps the agent to the smallest change that solves the task | `claude plugin install ponytail@loom`     |
 | `pi-fast`      | Adds `/fast` to Pi, which asks for quicker responses        | Pi only                                   |
 
 [More about the extras](https://yassimba.github.io/loom/extras/): setup in

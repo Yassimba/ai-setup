@@ -50,29 +50,25 @@ auto-update for `loom`.
 **Pi** gets the logo with Loom. Pi itself lists Loom under "Package Updates
 Available" when there is an update.
 
-## Ponytail
+## Skills that are always on
 
-[Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert
-keeps the agent to the smallest change that solves the task. It is on from the
-first message, and `/ponytail lite|full|ultra|off` changes how strict it is.
+Loom loads four skills at the start of every session, with a hook:
 
-**Pi** gets it with Loom.
+| Skill                                                    | What it does                                                |
+| -------------------------------------------------------- | ----------------------------------------------------------- |
+| [`ponytail`](https://github.com/DietrichGebert/ponytail) | Keeps the agent to the smallest change that solves the task |
+| [`i-have-adhd`](https://github.com/ayghri/i-have-adhd)   | Short replies that start with the action                    |
+| `commit`                                                 | Rules for commit messages and for splitting commits         |
+| `write-simply`                                           | Plain prose in docs, messages and interface text            |
 
-**Claude Code, Copilot and Codex**
+Say "stop ponytail" or "stop adhd mode" to turn one of the first two off for
+the session.
 
-```bash
-claude plugin install ponytail@loom
-copilot plugin install ponytail@loom
-codex plugin add ponytail@loom
-```
+Subagents get all of them except `i-have-adhd`, because nobody reads their
+replies.
 
-In Codex, open `/hooks` and trust its two hooks, then start a new thread.
-
-**OpenCode**
-
-```bash
-opencode plugin add @dietrichgebert/ponytail
-```
+This works in Claude Code and Pi. In Pi, `pi -p` and JSON mode count as a
+subagent. In the other agents, start a skill by name, for example `/ponytail`.
 
 ## Fast Mode in Pi
 
@@ -97,6 +93,4 @@ In Pi, Loom also loads these packages, each at an exact version:
 | [`@ff-labs/pi-fff`](https://github.com/dmtrKovalenko/fff)                      | Fast search for files and their contents                          |
 | [`pi-rewind-hook`](https://github.com/nicobailon/pi-rewind-hook)               | Restores files when you go back to an earlier message             |
 | [`pi-autoresearch`](https://github.com/davebcn87/pi-autoresearch)              | `/autoresearch`: change, measure, keep or revert, repeat          |
-| [`@dietrichgebert/ponytail`](https://github.com/DietrichGebert/ponytail)       | Ponytail, described above                                         |
-| [`i-have-adhd`](https://github.com/ayghri/i-have-adhd)                         | `/i-have-adhd on` for short replies that start with the action    |
 | [`@gotgenes/pi-anthropic-auth`](https://github.com/gotgenes/pi-anthropic-auth) | Bills a Claude subscription login to the plan, not to extra usage |

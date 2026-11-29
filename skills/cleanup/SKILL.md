@@ -41,6 +41,13 @@ Names should feel intuitive: a newcomer understands them at first read, and they
 
 Rename for meaning, never for taste. Names that outside code or stored data depend on stay: report a bad one. Every other rename moves all its references, including strings, templates, docs and CI config.
 
+Structure, from a linter:
+
+Run [`deslop-please`](https://github.com/deterministic-machines/deslop-please) over the same scope; each error is a finding under its own label. If the command is missing, offer once to install it from its README.
+
+- Fix the cause: ask why outside code needs the field or function, then hide it behind a narrow interface. A move that only silences the error, or an allow file, is not a fix.
+- Fix what stays inside one module. Report what needs a redesign and point the user to `/codebase-design`.
+
 Keep observable behaviour the same. When a fix changes it on purpose (a removed shim, a removed guard), say so in that finding.
 
 Print your findings, fix them, then look again for cleanups the last round made visible, and repeat. Be brutally honest with yourself: stop only when a reinspection finds nothing left and this truly is the best code possible, with the lowest cognitive load.

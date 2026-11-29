@@ -24,16 +24,17 @@ Web component tests sit beside route handlers and have no file here. **Push down
 
 ## Steps
 
-Each test is polished once, at its final place in the pyramid, so work in this order. Steps 2 to 4 change code in **rounds** (**Refactoring**).
+Each test is polished once, at its final place in the pyramid, so work in this order. Steps 2 to 5 change code in **rounds** (**Refactoring**).
 
-1. **Baseline.** Measure the base commit as **Measuring** in `references/speed.md` says. Done when the suite's CPU time, its test count and one category table per package in scope are recorded.
+1. **Baseline.** Measure the base commit as **Measuring** in `references/speed.md` says. Done when the suite's CPU time, its test count and one category table per package in scope are recorded, with the **shortcuts** in scope that `references/landmines.md` finds.
 2. **Push down.** Done when every test in scope outside `references/pure-functions.md` has a **verdict**, and the **pyramid check** holds.
 3. **Rules and cases.** Read the file of each test type in scope. List the cases for each public method before you write or move a test, then tick each one off against a named `it`. Done when both hold:
    - Every test in scope whose type has a file follows every rule of that file, **Examples** and **Assertions**, with the file's naming and shape.
    - Every public method of the code in scope has tests, and every case its type's **Cases** list names has a test of its own, at the lowest type that can prove it. A case with no test is a gap, whatever else passes.
-4. **Speed.** Measure again, and fix as **Fixing** in `references/speed.md` says. Done when every test, file and the suite is within its budget, or is in the report with its cause.
-5. **Check.** Done when `pnpm format`, `pnpm lint` and `pnpm test` pass, and the tests also pass shuffled (`pnpm vitest run --sequence.shuffle <file>` in the test's package) and one at a time. Browser tests run as **Running** in `references/browser.md` says.
-6. **Report.** Done when every item of **Report** is written, or marked as none.
+4. **Mutate.** Run a mutation tool over the unit tests in scope, as `references/mutation.md` says. Done when every **survivor** in scope is killed by a test or is in the report with its reason, and every unit test in scope that kills no mutant has a **verdict**.
+5. **Speed.** Measure again, and fix as **Fixing** in `references/speed.md` says. Done when every test, file and the suite is within its budget, or is in the report with its cause.
+6. **Check.** Done when `pnpm format`, `pnpm lint` and `pnpm test` pass, and the tests also pass shuffled (`pnpm vitest run --sequence.shuffle <file>` in the test's package) and one at a time. Browser tests run as **Running** in `references/browser.md` says. Run `references/landmines.md` again: the scope's tests hold no shortcut.
+7. **Report.** Done when every item of **Report** is written, or marked as none.
 
 ## Push down
 
@@ -113,6 +114,8 @@ The first two items go in your final summary and in the PR description, the rest
 - Each test or file still over budget, with its time, its cause and the change that would fix it.
 - Each change of behaviour left unmade: a bug with its pin and its skipped test, a speed fix that would change behaviour.
 - Each case left untested, and why.
+- Mutants made, killed and surviving, before and after, and each survivor left with its reason.
+- Each shortcut found, and the ones left: in application code, or outside the scope.
 - Each inverted layer of the pyramid, with its test counts and what keeps it there.
 - Duplicates outside the scope, each with the lower test that covers it.
 - Slow tests outside the scope or owned by another runner, left as they are.
