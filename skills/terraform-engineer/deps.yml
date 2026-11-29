@@ -1,4 +1,0 @@
-upstream:
-  repository: https://github.com/jeffallan/claude-skills
-  path: skills/terraform-engineer
-  commit: 02b05028ba6c93f7aed45314b15c0dd5abead9d6

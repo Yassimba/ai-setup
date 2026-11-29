@@ -1,0 +1,23 @@
+name: Update skills
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm run update-skills
+      - uses: peter-evans/create-pull-request@v8
+        with:
+          # A personal token, because CI does not run on a pull request opened with the default one.
+          token: ${{ secrets.RELEASE_PLEASE_TOKEN }}
+          branch: update-skills
+          title: Update installed skills
+          commit-message: Update installed skills

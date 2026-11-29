@@ -4,84 +4,21 @@ on:
   pull_request:
   push:
     branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read
 
-concurrency:
-  group: ci-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
-
 jobs:
-  quality:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
-        with:
-          node-version: 24
-          cache: npm
+      - uses: actions/checkout@v7
       - run: npm ci
-      - name: Install pinned Bun for packaged CLI tests
-        run: npm install --global bun@1.4.2
-      - name: Install pinned Claude Code for the mod checks
-        run: npm install --global @anthropic-ai/claude-code@2.1.289
-      - run: npm run check:js
-      - run: bash -n install.sh
-
-  powershell-installer:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Parse installer
-        shell: powershell
-        run: '[scriptblock]::Create((Get-Content install.ps1 -Raw)) | Out-Null'
-
-  rust:
-    name: rust · ${{ matrix.crate }} · ${{ matrix.os }}
-    runs-on: ${{ matrix.os }}
-    strategy:
-      fail-fast: false
-      matrix:
-        crate: [loom, loom-teams]
-        os: [ubuntu-latest, windows-latest]
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: dtolnay/rust-toolchain@b725eda525362e7cf34af9a7243cac1e3f01a7ec # stable
-        with:
-          components: rustfmt, clippy
-      - if: matrix.crate == 'loom'
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
-        with:
-          node-version: 24
-          cache: npm
-      - if: matrix.crate == 'loom'
-        run: npm ci
-      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2
-        with:
-          workspaces: cli/${{ matrix.crate }}
-      - if: runner.os == 'Linux'
-        run: cargo fmt --manifest-path cli/${{ matrix.crate }}/Cargo.toml -- --check
-      - if: runner.os == 'Linux'
-        run: cargo clippy --manifest-path cli/${{ matrix.crate }}/Cargo.toml --all-targets --all-features -- -D warnings
-      - run: cargo test --manifest-path cli/${{ matrix.crate }}/Cargo.toml --all-features
-      - if: runner.os == 'Windows'
-        run: |
-          rustup target add aarch64-pc-windows-msvc
-          cargo check --manifest-path cli/${{ matrix.crate }}/Cargo.toml --all-features --target aarch64-pc-windows-msvc
-
-  result:
-    if: always()
-    needs: [quality, powershell-installer, rust]
-    runs-on: ubuntu-latest
-    steps:
-      - name: Require every applicable CI job
-        env:
-          QUALITY: ${{ needs.quality.result }}
-          POWERSHELL: ${{ needs.powershell-installer.result }}
-          RUST: ${{ needs.rust.result }}
-        run: |
-          test "$QUALITY" = success
-          test "$POWERSHELL" = success
-          test "$RUST" = success
+      - run: npm test
+      - run: npx -y @anthropic-ai/claude-code@2.1.332 plugin validate .
+      - run: npx -y bun@1.4.5 hosts/opencode.ts
+      - run: pipx install git+https://github.com/NVIDIA/skillspector.git@v2.13.7
+      - run: |
+          for skill in skills/*; do
+            skillspector scan $skill --no-llm --baseline .github/skillspector-baseline.yaml
+          done

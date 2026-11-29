@@ -1,8 +1,0 @@
-# Skills/tools this skill invokes; installers pull them in transitively.
-tools:
-  - qmd
-
-upstream:
-  repository: https://github.com/tobi/qmd
-  path: skills/qmd
-  commit: 86d2365d17fc682e491c2c53d1e4a884aee8682a

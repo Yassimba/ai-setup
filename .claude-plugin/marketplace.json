@@ -1,97 +1,21 @@
 {
   "name": "loom",
-  "owner": {
-    "name": "Yassimba"
-  },
-  "metadata": {
-    "description": "Yassimba's collection of reviewed agent skills"
-  },
+  "owner": { "name": "Yassimba" },
   "plugins": [
+    { "name": "loom", "source": "./", "description": "Everything in Loom" },
     {
-      "name": "loom",
+      "name": "loom-general",
       "source": "./",
-      "description": "Reviewed skills for coding, architecture, diagrams, presentations, observability, and general agent workflows",
-      "author": {
-        "name": "Yassimba"
-      },
-      "homepage": "https://github.com/Yassimba/loom",
-      "repository": "https://github.com/Yassimba/loom",
-      "license": "MIT",
-      "category": "development",
-      "tags": [
-        "agent-skills",
-        "coding",
-        "observability",
-        "productivity"
-      ]
+      "strict": false,
+      "description": "The Loom skills every role includes",
+      "skills": ["./skills/write-readme", "./skills/write-simply"]
     },
     {
-      "name": "loom-mermaid",
-      "source": "./plugins/pi-loom-mermaid",
-      "description": "Draw Mermaid diagrams in replies as colored character art.",
-      "author": {
-        "name": "Yassimba"
-      },
-      "homepage": "https://github.com/Yassimba/loom/tree/main/plugins/pi-loom-mermaid",
-      "repository": "https://github.com/Yassimba/loom",
-      "license": "MIT",
-      "category": "development",
-      "tags": [
-        "mermaid",
-        "diagrams",
-        "terminal"
-      ]
-    },
-    {
-      "name": "ponytail-mode",
-      "source": "./plugins/ponytail-mode",
-      "description": "Turn on Loom's ponytail skill for every session, with level switching.",
-      "author": {
-        "name": "Yassimba"
-      },
-      "homepage": "https://github.com/Yassimba/loom/tree/main/plugins/ponytail-mode",
-      "repository": "https://github.com/Yassimba/loom",
-      "license": "MIT",
-      "category": "development",
-      "tags": [
-        "ponytail",
-        "yagni",
-        "hooks"
-      ]
-    },
-    {
-      "name": "loom-sessions",
-      "source": "./plugins/loom-sessions",
-      "description": "Copy Claude Code, pi, OpenCode and Amp sessions into your Loom Wiki Vaults, so agents can search past work.",
-      "author": {
-        "name": "Yassimba"
-      },
-      "homepage": "https://github.com/Yassimba/loom/tree/main/plugins/loom-sessions",
-      "repository": "https://github.com/Yassimba/loom",
-      "license": "MIT",
-      "category": "development",
-      "tags": [
-        "sessions",
-        "wiki",
-        "hooks"
-      ]
-    },
-    {
-      "name": "better",
-      "source": "./plugins/better",
-      "description": "/better rewrites a prompt into a deeper version, checked against your files, and puts it in the prompt box.",
-      "author": {
-        "name": "Yassimba"
-      },
-      "homepage": "https://github.com/Yassimba/loom/tree/main/plugins/better",
-      "repository": "https://github.com/Yassimba/loom",
-      "license": "MIT",
-      "category": "development",
-      "tags": [
-        "prompts",
-        "subagents",
-        "hooks"
-      ]
+      "name": "loom-dev",
+      "source": "./",
+      "strict": false,
+      "description": "Loom for developers",
+      "skills": ["./skills/write-readme", "./skills/write-simply", "./skills/cleanup", "./skills/no-comments"]
     }
   ]
 }

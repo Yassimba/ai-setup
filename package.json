@@ -1,42 +1,40 @@
 {
   "name": "loom",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Development workspace for Yassimba's agent skills and Pi extensions",
-  "license": "MIT",
+  "version": "0.0.1",
   "type": "module",
-  "workspaces": [
-    "plugins/*"
-  ],
-  "engines": {
-    "node": ">=22.6"
-  },
   "scripts": {
-    "catalog:generate": "node scripts/generate-setup-catalog.mjs",
-    "catalog:check": "node scripts/generate-setup-catalog.mjs --check",
-    "check:rust": "cargo fmt --manifest-path cli/loom/Cargo.toml -- --check && cargo clippy --manifest-path cli/loom/Cargo.toml --all-targets -- -D warnings && cargo test --manifest-path cli/loom/Cargo.toml",
-    "test": "node --experimental-strip-types --test test/*.test.mjs test/*.test.ts && npm run test --workspaces --if-present",
-    "typecheck": "tsc --noEmit && npm run typecheck --workspaces --if-present",
-    "lint": "biome check .",
-    "lint:fix": "biome check --write .",
-    "audit": "fallow audit",
-    "audit:brief": "fallow review --brief",
-    "pack:check": "npm pack --dry-run --workspaces",
-    "check:mods": "claude plugin validate plugins/pi-loom-mermaid && claude plugin test plugins/pi-loom-mermaid && claude plugin validate plugins/ponytail-mode && claude plugin test plugins/ponytail-mode && claude plugin validate plugins/loom-sessions && claude plugin test plugins/loom-sessions && claude plugin validate plugins/better && claude plugin test plugins/better",
-    "check:js": "npm test && npm run typecheck && npm run lint && npm run catalog:check && npm run pack:check && npm run check:mods",
-    "check": "npm run check:js && npm run check:rust"
+    "test": "node scripts/check.mjs",
+    "update-skills": "node scripts/update-skills.mjs"
   },
-  "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@earendil-works/pi-coding-agent": "1.4.0",
-    "@earendil-works/pi-tui": "1.5.2",
-    "@types/node": "26.6.5",
-    "fallow": "3.43.2",
-    "typescript": "7.0.2",
-    "yaml": "2.9.1"
+  "keywords": [
+    "pi-package"
+  ],
+  "main": "./hosts/opencode.ts",
+  "exports": {
+    ".": "./hosts/opencode.ts"
   },
-  "overrides": {
-    "minimatch": "11.0.9",
-    "undici": "8.12.4"
+  "pi": {
+    "extensions": [
+      "./hosts/pi.ts",
+      "./extensions/*/pi.ts",
+      "./node_modules/@tintinweb/pi-subagents/src/index.ts"
+    ],
+    "skills": [
+      "./skills",
+      "./node_modules/@tintinweb/pi-subagents/skills"
+    ],
+    "subagents": {
+      "agents": [
+        "./agents"
+      ]
+    }
+  },
+  "dependencies": {
+    "@tintinweb/pi-subagents": "0.26.3"
+  },
+  "importedAgents": {
+    "no-comments": [
+      "harness/pstack/claude-code/agents/comment-sicko.md"
+    ]
   }
 }

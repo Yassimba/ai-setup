@@ -1,119 +1,157 @@
-# skills
+# Loom
 
-A public hub for my favorite agent skills to share with people. Install with `npx skills add` (Vercel)
-or through the Claude plugin marketplace.
+Skills, subagents, MCP servers, hooks and extensions that install in Claude Code,
+Copilot, Codex, Pi and OpenCode from this one repo.
 
-## Layout
+## Rules
 
-`skills/<name>/SKILL.md` — the shared skills, one flat directory per skill.
-The category grouping shown by skills.sh lives in `skills.sh.json`, not in
-folders. The Claude plugin is the repo root itself: `.claude-plugin/plugin.json`
-plus auto-discovered `skills/`, listed by `.claude-plugin/marketplace.json`
-(`source: "./"`).
-`plugins/<name>/` — one flat directory per plugin package: npm workspaces
-(Pi extensions, discovered by their `package.json`).
-A package folder may also be a Claude Code mod: `.claude-plugin/plugin.json`
-plus `hooks/`, listed as its own plugin in `.claude-plugin/marketplace.json`
-(`loom-mermaid` → `./plugins/pi-loom-mermaid`). A hooks module may import only
-files inside its own folder — no npm packages — so code a mod shares with the
-Pi package stays in that folder's `src/`. See
-`ai-docs/adr/0005-ship-claude-code-mods-beside-pi-packages.md`.
-`cli/loom/` — the Rust onboarding CLI installed by the root bootstrap
-scripts. `cli/loom/setup-catalog.json` is generated from reviewed skills and opted-in
-plugin metadata; the CLI embeds it, copies skills into user-selected agent
-trees at global or current-project scope, and delegates Pi package installs
-to Pi.
-`manifest/loom.toml` — the published tool manifest, the MENU: every
-tool this setup can provide, exact-pinned (node, Pi, herdr, gh, the
-loom binary, …), with wizard metadata in
-`manifest/tools.json`. What lands on a machine is the SELECTION —
-`~/.config/mise/conf.d/loom.toml` holds the core block plus
-wizard-chosen tools; `loom update` refreshes its pins without changing
-the set. Tool versions move only when a manifest change lands on main (the
-weekly `mise-bump` PR proposes bumps; release automation owns the
-loom pin). The root `mise.toml` is the
-contributor dev-env + tasks, a separate file so the consumer manifest never
-activates on `cd`. See `ai-docs/adr/0002-distribute-tools-via-mise.md`.
-`drafts/` — pulled from a global agent tree, not yet reviewed.
-`personal/` — machine-specific skills, not for anyone else. Kept outside
-`skills/` so no installer surface (npx, Claude plugin, the CLI) can ever see
-them.
+1. **Everything exists once.** Do not copy a file to make it work in another
+   host. If no host-native way exists, ask before you add machinery.
+2. **Read the host's current documentation online before you change wiring.**
+   These hosts change often.
 
-## Sync
+## Where things go
 
-The repo is the only real copy of each skill. `scripts/sync-skills.sh link`
-symlinks `skills/<name>` and `personal/<name>` into the global agent trees
-(`~/.claude/skills`, `~/.agents/skills`, `~/.codex/skills`,
-`~/.config/opencode/skills`, `~/.cursor/skills`, and `~/.grok/skills`), so an edit made from
-either side is the same file and
-syncing means committing. `pull` brings
-a diverged or unknown global skill back into the repo (unknown ones land in
-`drafts/`), `status` shows the picture, `unlink` materializes a real copy for
-testing what installers ship. No command destroys information: link only
-replaces dirs proven identical, pull requires a clean git path.
+| To add                | Do this                                                                                               |
+| --------------------- | ----------------------------------------------------------------------------------------------------- |
+| A skill               | `skills/<name>/SKILL.md`, frontmatter `name` (the folder name) and `description`                      |
+| A subagent            | `agents/<name>.md`, frontmatter `name` and `description` only; the body is the prompt                 |
+| An MCP server         | An entry in `.mcp.json` that uses `npx`, `uvx`, a command on PATH or a URL, never a file in this repo |
+| A hook                | See [Hook](#hook)                                                                                     |
+| An extension          | See [Extension](#extension)                                                                           |
+| A role                | See [Role](#role)                                                                                     |
+| Someone else's skill  | See [Someone else's skill](#someone-elses-skill)                                                      |
+| Someone else's plugin | See [Someone else's plugin](#someone-elses-plugin)                                                    |
 
-Pi extensions follow the same model. `scripts/sync-pi-extensions.sh link`
-discovers the concrete `pi.extensions` entrypoints in `plugins/*/package.json`
-and symlinks them into `~/.pi/agent/extensions`. Use `status`, `pull`, and
-`unlink` with the same meanings and safety guarantees as the skill sync.
-The script skips full Pi packages (ones that also declare `pi.skills` or
-`pi.prompts`): those only load correctly through `pi install <path>` package
-installs, and a bare extension symlink would drop their skills/prompts and
-double-load the extension.
+Skills, subagents and MCP servers need no other wiring. Every host finds them.
 
-Note: the global `merge` skill is not a rename of `resolving-merge-conflicts`
-— it performs a branch merge rather than resolving a conflict in progress.
+## Hook
 
-## Releases
+1. Write the logic as a script in `hooks/scripts/`.
+2. Register it in `hooks/hooks.json` with the path
+   `"${CLAUDE_PLUGIN_ROOT}/hooks/scripts/<file>"`.
 
-Use Conventional Commits. [release-please](https://github.com/googleapis/release-please)
-(`release.yml`, config in `release-please-config.json`) keeps one release PR
-per changed component — `cli/loom`, `cli/loom-teams`, `plugins/pi-fast`, `plugins/pi-guardrails` —
-with the version bump and changelog. Merging it tags `<component>-vX.Y.Z`,
-uploads the binaries, then moves the `manifest/loom.toml` pin to the new tag
-and publishes to npm. A skill
-change regenerates `cli/loom/setup-catalog.json`, which is what makes it a
-loom release. Do not create component tags by hand.
+Pi and OpenCode run that file through `runHooks` in `hosts/hooks.ts`. They
+ignore `matcher` and send nothing on stdin. Only `SessionStart` is connected;
+for another event, call `runHooks("<event>")` from the matching host event in
+`hosts/pi.ts` and `hosts/opencode.ts`.
 
-## Quality checks
+## Extension
 
-After finishing code changes (plugins/, scripts/, test/), run
-`npm run audit` — it gates on dead code, complexity, and duplication that the
-changeset introduced (config in `.fallowrc.json`; `npm run audit:brief` gives
-a non-gating orientation report). `npm run check` covers the rest: tests,
-tsc, biome lint, catalog, packaging, and the mods (`check:mods` runs
-`claude plugin validate` and `claude plugin test`, which need the `claude`
-binary but no login).
+An extension is code that changes the host itself: tools, prompt sections,
+interface. It lives in `extensions/<name>/`.
 
-## Rule
+| File                                   | Host        | Also register it in               |
+| -------------------------------------- | ----------- | --------------------------------- |
+| `src/*.mjs`                            | shared      |                                   |
+| `pi.ts`                                | Pi          | nothing                           |
+| `extension.mjs`                        | Copilot     | nothing                           |
+| `opencode.ts`                          | OpenCode    | an import in `hosts/opencode.ts`  |
+| `hooks/`, `.claude-plugin/plugin.json` | Claude Code | `.claude-plugin/marketplace.json` |
 
-Everything under `skills/` is public: npx, the Claude plugin, and the CLI all
-discover the flat tree directly. `skills.sh.json` lists shared skills only —
-it is the grouping shown by skills.sh, nothing more.
+Put the logic in `src/` as plain `.mjs` with no host or npm imports. The host
+files only pass calls between the host and `src/`.
 
-Never move anything from `drafts/` or `personal/` into `skills/` or list it in
-`skills.sh.json` without review. All are public install surfaces; drafts are
-unreviewed and personal skills hardcode local paths. Promote a draft into
-`skills/` first (`sync-skills.sh promote <name>`), then list it.
+## Role
 
-A skill whose flow invokes another skill (`Run a /grill-me session`, `route
-through /diagnosing-bugs`) declares it in a per-skill `deps.yml` next to its
-SKILL.md, as a bare skill name, so installers pull deps in transitively (the
-catalog generator bakes the graph into `cli/loom/setup-catalog.json` for the CLI).
-Declare invocations only — not soft "if installed" mentions or pointers. An
-imported skill records immutable provenance in the same file under `upstream`,
-with `repository`, repository-relative `path`, and full `commit` SHA; a
-provenance-only `deps.yml` is valid. `sync-skills.sh deps` validates the
-sidecars: every dep must be a shared skill at its stated path, provenance must
-be complete, and the graph must stay acyclic. On this machine the agent trees
-are symlinked into the repo (`sync-skills.sh link`); `loom update` never writes
-through those symlinks, so keep using `pull` before `link` for divergences.
+A role is a smaller install for one kind of user. It is one entry in
+`.claude-plugin/marketplace.json` that lists skills from `skills/`:
 
-<!-- loom:section:project-setup hash:267500200da2cf72 -->
+```json
+{
+  "name": "loom-dev",
+  "source": "./",
+  "strict": false,
+  "description": "Loom for developers",
+  "skills": ["./skills/write-simply", "./skills/cleanup"]
+}
+```
 
-## Project setup
+- Every skill is in `loom` automatically. Add it to a role only if that role
+  needs it.
+- A skill calls another skill by writing `/skill-name`. A role that lists one
+  must list the other.
+- `loom-general` holds the skills everyone gets. A skill added there must be
+  added to every other role too.
+- Never add `.claude-plugin/plugin.json` at the repo root. Roles stop loading
+  in Claude Code when it exists.
 
-- Issue workflow: `ai-docs/agents/issue-tracker.md`
-- Domain documentation: `ai-docs/agents/domain.md`
-- Editor links: `ai-docs/agents/editor.md`
-<!-- /loom:section:project-setup -->
+## Someone else's skill
+
+Never write or paste it into `skills/` by hand. Install it with the skills CLI:
+
+```bash
+npx skills add <owner>/<repo> --skill <name> -a openclaw --copy -y
+```
+
+This copies the skill to `skills/<name>/` and records its source in
+`skills-lock.json`. Commit both.
+
+- Keep `-a openclaw --copy`. It makes the CLI write to `skills/`.
+- If the skill needs a subagent from the same repo, list that file in
+  `package.json`, then run the update:
+
+  ```json
+  "importedAgents": { "<skill>": ["<path in their repo>/<agent>.md"] }
+  ```
+
+- Update everything with `npm run update-skills`. It refreshes each skill and
+  writes its agents to `agents/` from the same commit.
+- Never run `npx skills update`. Run by an agent, it leaves `skills/` stale.
+- Never edit an installed skill or agent. The next update overwrites it.
+
+## Someone else's plugin
+
+Never copy it in. Reference it at an exact version; Renovate updates it.
+
+- **Pi, OpenCode:** add it to `dependencies` in `package.json`. For Pi, also
+  add its extension path to `pi.extensions`, such as
+  `./node_modules/<package>/src/index.ts`.
+- **Claude Code, Copilot, Codex:** add an entry to
+  `.claude-plugin/marketplace.json`. Keep `repo`, `ref`, `sha` in this order,
+  or Renovate cannot find them:
+
+  ```json
+  {
+    "name": "<name>",
+    "source": {
+      "source": "github",
+      "repo": "<owner>/<repo>",
+      "ref": "<tag>",
+      "sha": "<commit>"
+    }
+  }
+  ```
+
+## Try a change
+
+Every host loads this folder as it is. An edit applies on the next session.
+
+```bash
+npm install          # once
+claude --plugin-dir . --plugin-dir extensions/<name>
+pi install .         # `pi -e .` skips the subagents
+copilot plugin marketplace add . && copilot plugin install loom@loom
+codex plugin marketplace add . && codex plugin add loom@loom
+```
+
+To try a role, use its name in place of `loom`, as in `loom-dev@loom`. Pi has
+no role names; list the skills in its settings:
+`{ "source": "<path>", "skills": ["skills/write-simply", "skills/cleanup"] }`.
+
+OpenCode has two versions. `hosts/opencode.ts` serves both: version 1 calls
+`server()`, version 2 calls `setup()`. Change both together. In `opencode.json`:
+
+| Version | Everything              | A role                                                                    |
+| ------- | ----------------------- | ------------------------------------------------------------------------- |
+| 1       | `"plugin": ["<path>"]`  | `"plugin": [["<path>", { "role": "loom-dev" }]]`                          |
+| 2       | `"plugins": ["<path>"]` | `"plugins": [{ "package": "<path>", "options": { "role": "loom-dev" } }]` |
+
+## Limits
+
+- Codex gets skills and MCP servers only.
+- A role limits skills only. It still gets every subagent, hook and MCP server.
+- Copilot ignores roles and gets every skill. Pi has no role names.
+- Install `loom` or one role, not several. Copilot keeps only the last one.
+- Copilot runs hooks only in a trusted folder and extensions only with
+  `--experimental`.
