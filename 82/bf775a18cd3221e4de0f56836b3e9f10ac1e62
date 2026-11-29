@@ -1,0 +1,23 @@
+.gitignore
+  s_32fe00931bdc1f::t_409fbf661f89c9 6
+AGENTS.md
+  s_32fe00931bdc1f::t_269b1a975723d4 158-163
+package.json
+  s_32fe00931bdc1f::t_877fdcf09ba775 11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "82bf775a18cd3221e4de0f56836b3e9f10ac1e62",
+  "prompts": {},
+  "sessions": {
+    "s_32fe00931bdc1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf728710-e7d5-4f9e-9b21-37820d9b8bc9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
