@@ -1,0 +1,14 @@
+AGENTS.md
+  h_f4f8b47c8af6c2 12-13,69-87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a9ec7d1f9f55ac175671279eea202ff04ac7fa33",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
