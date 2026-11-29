@@ -1,0 +1,37 @@
+.changeset/config.json
+  s_796f2772ee4a9f::t_7f8e557b41f391 1-7
+.changeset/rebuilt-loom.md
+  s_796f2772ee4a9f::t_1d87caf75c72b2 1-5
+.github/workflows/release.yml
+  s_796f2772ee4a9f::t_2da4f8ef2f8e1a 11-12,14,20,22-26
+AGENTS.md
+  s_796f2772ee4a9f::t_e879c73e561a5e 58-73
+package-lock.json
+  s_32fe00931bdc1f::t_039bc235060bda 10-13,15-26,452-726,903-957,1159-1162,1257-1266,1382-1398,1415-1442,1635-1644,1655-1665,1683-1689,1720-1726,1750-1760,1768-1771,1956-1962,1980-1999,2146-2158,2166-2175,2187-2213
+package.json
+  s_32fe00931bdc1f::t_9052b693d20fdc 39-46
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "262ab0150a55dc44bfc4af8a2f256b655d8713ba",
+  "prompts": {},
+  "sessions": {
+    "s_32fe00931bdc1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf728710-e7d5-4f9e-9b21-37820d9b8bc9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_796f2772ee4a9f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f04804be-ba11-4da9-9e06-f6d53b8893b9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
