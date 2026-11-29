@@ -36,5 +36,13 @@
     "no-comments": [
       "harness/pstack/claude-code/agents/comment-sicko.md"
     ]
+  },
+  "private": true,
+  "workspaces": [
+    ".",
+    "extensions/*"
+  ],
+  "devDependencies": {
+    "@changesets/cli": "3.1.0"
   }
 }
