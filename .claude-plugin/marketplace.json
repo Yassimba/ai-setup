@@ -16,6 +16,11 @@
       "strict": false,
       "description": "Loom for developers",
       "skills": ["./skills/write-readme", "./skills/write-simply", "./skills/cleanup", "./skills/no-comments"]
+    },
+    {
+      "name": "loom-mermaid",
+      "source": "./extensions/loom-mermaid",
+      "description": "Draw Mermaid diagrams in replies as colored character art"
     }
   ]
 }

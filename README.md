@@ -70,6 +70,22 @@ OpenCode has no install line for a role. Set it in `opencode.json`:
 
 Copilot and Pi can't do roles yet. They always get everything.
 
+## Mermaid diagrams in the terminal
+
+`loom-mermaid` draws the Mermaid diagrams in a reply as colored character art,
+and tells the agent to use a diagram when one is clearer than text. It works in
+Pi and Claude Code.
+
+**Pi** gets it with Loom. Turn off Pi's own Mermaid drawing so that this one
+can draw: set `markdown.mermaid` to `"off"` in `~/.pi/agent/settings.json`,
+then run `/reload`.
+
+**Claude Code** installs it as its own plugin:
+
+```bash
+claude plugin install loom-mermaid@loom
+```
+
 ## What works where
 
 |             | Claude Code | Copilot | Codex | Pi  | OpenCode |
