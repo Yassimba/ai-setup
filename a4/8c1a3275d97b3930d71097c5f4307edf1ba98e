@@ -1,0 +1,27 @@
+.changeset/tdd-pyramid.md
+  s_55b43f466a32cb::t_2de7993b98766f 1-5
+skills/tdd/SKILL.md
+  s_55b43f466a32cb::t_96e0f2d82bf0ab 3,8,10,14,16,24-39,42,44,52-54,60-61
+skills/tdd/mocking.md
+  s_55b43f466a32cb::t_c68fc4a47da869 1,3,5-7,9,11,13,34
+skills/tdd/property-tests.md
+  s_55b43f466a32cb::t_ed0663ad47faa6 1-99
+skills/tdd/tests.md
+  s_55b43f466a32cb::t_83f7f5671b2016 1,3,5,7,17-24,26,44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a48c1a3275d97b3930d71097c5f4307edf1ba98e",
+  "prompts": {},
+  "sessions": {
+    "s_55b43f466a32cb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "59d20342-b737-40e7-8399-6d05acecb8e9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
