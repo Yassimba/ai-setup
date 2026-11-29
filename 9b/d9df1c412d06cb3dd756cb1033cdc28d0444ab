@@ -1,0 +1,21 @@
+.changeset/simplify-commit-skill.md
+  s_c02156d8ba6d1b::t_d9eab46ac106bb 1-5
+skills/commit/SKILL.md
+  s_c02156d8ba6d1b::t_eb168bd3c6bd72 3,8,10,12,14,16,19,22,24,27-31,33,35,37,39-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "9bd9df1c412d06cb3dd756cb1033cdc28d0444ab",
+  "prompts": {},
+  "sessions": {
+    "s_c02156d8ba6d1b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "410a2e40-2026-4460-890a-b156230ae1cd",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
