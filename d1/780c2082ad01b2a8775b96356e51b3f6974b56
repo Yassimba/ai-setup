@@ -1,0 +1,23 @@
+.changeset/config.json
+  s_32fe00931bdc1f::t_e3c27da0b6611f 1-7
+.github/workflows/release.yml
+  s_32fe00931bdc1f::t_9ab419e038f6e1 11-12,14,20,22-26
+CHANGELOG.md
+  s_32fe00931bdc1f::t_f390f6397e5a39 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d1780c2082ad01b2a8775b96356e51b3f6974b56",
+  "prompts": {},
+  "sessions": {
+    "s_32fe00931bdc1f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bf728710-e7d5-4f9e-9b21-37820d9b8bc9",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
