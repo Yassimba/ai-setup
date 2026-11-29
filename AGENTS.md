@@ -229,6 +229,11 @@ The site at <https://yassimba.github.io/loom/> is built by Zensical from
 when a change reaches `main` and the checks pass. `docs/index.md` includes `README.md`, so do not repeat the
 README there. Preview it with `uvx zensical serve`.
 
+`scripts/docs-reference.mjs` writes the pages in `docs/reference/` from the
+skills, subagents, MCP servers and hooks. Git ignores that folder, and the
+`docs` task runs the script first. A new page needs an entry under `nav` in
+`zensical.toml`.
+
 ## Limits
 
 - Codex gets skills and MCP servers only.

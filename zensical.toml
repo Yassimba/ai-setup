@@ -4,6 +4,21 @@ site_description = "Skills, subagents, MCP servers, hooks and extensions for cod
 site_url = "https://yassimba.github.io/loom/"
 repo_url = "https://github.com/Yassimba/loom"
 repo_name = "Yassimba/loom"
+nav = [
+  { "Home" = "index.md" },
+  { "Tutorial" = "tutorial.md" },
+  { "How-to guides" = [
+    { "Set up a repo for Loom" = "guides/set-up-a-repo.md" },
+    { "Install only part of it" = "roles.md" },
+    { "Add your own skill" = "guides/add-a-skill.md" },
+  ] },
+  { "Reference" = [
+    { "Skills" = "reference/skills.md" },
+    { "Subagents, MCP servers and hooks" = "reference/parts.md" },
+    { "Extras" = "extras.md" },
+  ] },
+  { "About one repo for five agents" = "about-one-repo.md" },
+]
 
 [project.theme]
 features = ["content.code.copy", "navigation.instant", "navigation.top", "search.highlight"]
@@ -23,3 +38,6 @@ toggle.name = "Switch to light mode"
 [project.markdown_extensions]
 toc.permalink = true
 pymdownx.snippets = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
