@@ -1,0 +1,18 @@
+.github/workflows/scan.yml
+  h_f4f8b47c8af6c2 1-18
+AGENTS.md
+  h_f4f8b47c8af6c2 182-185
+package.json
+  h_f4f8b47c8af6c2 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b9fc5f66db482c8a8d416f8b773fbf3d5d786be0",
+  "prompts": {},
+  "humans": {
+    "h_f4f8b47c8af6c2": {
+      "author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
