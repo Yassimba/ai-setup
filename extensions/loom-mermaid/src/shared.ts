@@ -88,10 +88,10 @@ export function drawMessage(markdown: string, columns: number, arriving: boolean
 }
 
 /** `text` as a code fence long enough to hold any backtick run inside it. */
-export function fenced(text: string, info = ""): string {
+export function fenced(text: string): string {
   const longestRun = Math.max(0, ...Array.from(text.matchAll(/`+/g), (match) => match[0].length));
   const fence = "`".repeat(Math.max(3, longestRun + 1));
-  return `${fence}${info}\n${text}\n${fence}\n`;
+  return `${fence}\n${text}\n${fence}\n`;
 }
 
 /** The art as ANSI lines, its default diff borders dim. */

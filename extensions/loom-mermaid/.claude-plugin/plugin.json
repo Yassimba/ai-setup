@@ -1,6 +1,5 @@
 {
   "name": "loom-mermaid",
-  "version": "0.10.0",
   "description": "Draw Mermaid diagrams in replies as colored character art.",
   "author": { "name": "Yassimba" },
   "repository": "https://github.com/Yassimba/loom",

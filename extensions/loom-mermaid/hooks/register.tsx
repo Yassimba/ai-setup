@@ -4,7 +4,7 @@ import { resolveClassStyle } from "../src/loom-mermaid/class-style.ts";
 import type { Role } from "../src/loom-mermaid/types.ts";
 import { ansiLines, type Drawn, drawMessage, fenced, GUIDANCE } from "../src/shared.ts";
 
-/** A surface that has not measured draws at the document transformer's width. */
+/** The width a surface draws at before it has measured. */
 const DEFAULT_COLUMNS = 100;
 /** The columns the transcript keeps for a reply's bullet. */
 const GUTTER = 2;
