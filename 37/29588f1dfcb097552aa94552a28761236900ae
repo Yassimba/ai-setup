@@ -1,0 +1,680 @@
+skills/impeccable/reference/clarify.md
+  s_b2c89a36dceba8::t_dc35884eff538a 94
+skills/diagram-design/assets/example-treemap.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,52,95
+skills/diagram-design/assets/example-scatter.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,116,120,130
+skills/diagram-design/assets/example-quadrant-consultant.html
+  s_b2c89a36dceba8::t_dc35884eff538a 15,17,77,89-91,131
+skills/impeccable/reference/hooks.md
+  s_b2c89a36dceba8::t_dc35884eff538a 1,5,7,9,15,17,19-27,35,43,51,54-55,61,65,71,73,81,87,93,100,106,111-115,119-120
+skills/diagram-design/scripts/mermaid_extract.py
+  s_b2c89a36dceba8::t_dc35884eff538a 35-38,56-63,73-76,78,122,132,140-142,155,225-241,256,274,277-280,283,286-289,293,295,447-453,468-479,481-483,604-605,624,648-650,669-678,681-692,694-695,698,701-730,732,735,743-749,751,795,842-846,865-866,872-874,917-920,927,932,935,939-940,997-1002,1010-1012,1017-1031,1049,1051-1057,1080,1082-1088,1093-1106,1114-1115,1130-1131,1138,1159-1160,1166-1174,1195-1199,1207-1208,1313-1334,1337,1343-1344,1371,1455,1459,1481-1482,1484,1486-1487,1489,1491,1497-1504,1526,1528,1530
+skills/ponytail/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-sankey-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,71-72,119
+plugins/pi-loom-mermaid/src/loom-mermaid/graph-render.ts
+  s_b2c89a36dceba8::t_27dde462c930ac 319-320,325-326
+  s_b2c89a36dceba8::t_a321d30843a222 419-421
+skills/diagram-design/references/type-nested.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,7,11
+skills/impeccable/reference/init.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7,27-29,106,114,116,126-127,130-131,133,135
+skills/diagram-design/assets/example-sequence-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 78,110,133,162,164,172,188,208
+skills/diagram-design/references/export.md
+  s_b2c89a36dceba8::t_dc35884eff538a 23-25,31-42,44,46,49-62,65-68,71-72,76-80,82-91,93-274,277-280,292-293,296,299-302,304-306,313-317,319,321,323,327,331,368-376
+skills/qmd/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 8
+skills/impeccable/reference/routing.md
+  s_b2c89a36dceba8::t_dc35884eff538a 1,3,5-11,16-17,19,22
+skills/diagram-design/assets/example-er-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,108-112,163
+skills/diagram-design/assets/example-sequence-oauth-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 76,96,98,122,124,130,132,144-146,174
+skills/diagram-design/assets/example-org-chart-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 4,42,44
+skills/diagram-design/assets/example-story-map.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,140,142,154,157-158,176,179
+skills/diagram-design/assets/example-high-level-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,55,84-87,91-96,151-156,190,192
+skills/diagram-design/references/type-uml-class.md
+  s_b2c89a36dceba8::t_dc35884eff538a 19-21,39,47
+plugins/pi-loom-mermaid/src/loom-mermaid/canvas.ts
+  s_b2c89a36dceba8::t_f35159b84e09e8 56
+  s_b2c89a36dceba8::t_872e7f49f31b0f 57-61,88-94,103,118
+  s_b2c89a36dceba8::t_be53c8c9b10eff 62
+test/fixtures/mermaid/baseline.json
+  s_b2c89a36dceba8::t_75cbbe2df4168d 7-8,17-18,27-28,37-38,47-48,57-58,67-68,77-78,87-88,97-98,107-108,117-118,127-128,137-138,147-148,157-158,167-168,177-178,187-188,197-198,207-208,217-218,227-228,237-238,247-248,257-258,267-268
+  s_b2c89a36dceba8::t_97865588c47ca6 10,50
+  s_b2c89a36dceba8::t_c8b048b108451d 30
+skills/diagram-design/assets/example-story-map-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,122,124,136,139-140,158,161
+skills/diagram-design/assets/example-slopegraph-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 90-93
+skills/diagram-design/references/type-state.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3-9,12,14,28-30
+skills/diagram-design/assets/example-dp-security-matrix-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 8,12
+skills/diagram-design/assets/example-tree.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,97-99,160
+skills/diagram-design/assets/template-terminal.html
+  s_b2c89a36dceba8::t_dc35884eff538a 112,115-127,145-169,171-176,178,180-184
+skills/database-pro/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/icons.html
+  s_b2c89a36dceba8::t_dc35884eff538a 1-230
+skills/diagram-design/references/type-kanban.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8-9,23,43
+skills/impeccable/reference/animate.md
+  s_b2c89a36dceba8::t_dc35884eff538a 63-66,85-97,106
+skills/impeccable/reference/colorize.md
+  s_b2c89a36dceba8::t_dc35884eff538a 76
+skills/impeccable/reference/delight.md
+  s_b2c89a36dceba8::t_dc35884eff538a 70
+skills/impeccable/reference/harden.md
+  s_b2c89a36dceba8::t_dc35884eff538a 31,112-130,227-231,331,335,356,360-362
+skills/browser-usage/references/snapshot-refs.md
+  s_b2c89a36dceba8::t_dc35884eff538a 83-85,95,97
+skills/diagram-design/references/type-tree.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7
+skills/skill-doctor/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-medallion-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,46,67,131
+skills/diagram-design/assets/example-process-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/assets/example-sequence-oauth-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 16,19-20,196,231,233,267-269,274-276,290,306
+skills/diagram-design/assets/example-deployment.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,93,106,112,145-147,167,182
+skills/terraform-engineer/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-venn-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,66,71,82,96,103
+skills/diagram-design/assets/example-db-schema-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 73-74,80,84,90-91,96-97,253-259,262,264-278
+skills/diagram-design/assets/example-high-level-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 95-98,102-107
+skills/browser-usage/references/authentication.md
+  s_b2c89a36dceba8::t_dc35884eff538a 129-130,142,148-167,170,172,220-225,336
+  s_b2c89a36dceba8::t_58b970d82827c2 337
+skills/diagram-design/assets/example-loop-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,65,67
+skills/skill-doctor/scripts/test_render_report.py
+  s_b2c89a36dceba8::t_dc35884eff538a 52-87,207-208,224-226,229-236,271-272
+skills/diagram-design/references/type-process.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5,107-110,124-125,130-132,171-173,180,182-184,188-189,286-299
+skills/diagram-design/assets/example-nested-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 6,59,62-63,119
+skills/diagram-design/assets/example-bump-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,126,128-132,143-144
+skills/diagram-design/assets/example-slopegraph.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,90-93,97-99,110-111
+skills/impeccable/reference/degraded/asset-producer.md
+  s_b2c89a36dceba8::t_dc35884eff538a 2,14,16,18,20,22,24,26,28,30,32-36,38,42
+skills/diagram-design/assets/example-quadrant-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,55,68,75,106
+skills/diagram-design/references/type-org-chart.md
+  s_b2c89a36dceba8::t_dc35884eff538a 13-14
+skills/diagram-design/references/type-story-map.md
+  s_b2c89a36dceba8::t_dc35884eff538a 15-18
+skills/impeccable/reference/typeset.md
+  s_b2c89a36dceba8::t_dc35884eff538a 27,59-74,86
+skills/diagram-design/assets/example-quadrant.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,74,87,94,125
+skills/diagram-design/assets/example-pyramid.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,82,88,94,97,100,109
+skills/diagram-design/assets/example-scatter-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/assets/example-policy-trace-animated.html
+  s_b2c89a36dceba8::t_dc35884eff538a 15,18-19,238-240,242,249,252,262,268-269,275,277
+skills/diagram-design/assets/example-bubble-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,109,150
+skills/browser-usage/templates/authenticated-session.sh
+  s_b2c89a36dceba8::t_dc35884eff538a 38,59-60,84-85,92-94
+skills/diagram-design/assets/example-uml-class-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,64,66,91-95
+skills/update-docstrings/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8,10,12,14-21,23,25-31,35,37,39-42
+skills/diagram-design/assets/example-high-level-vertical-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 106-109,115-116
+skills/diagram-design/assets/example-medallion.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,45,58,62,114-116
+skills/diagram-design/assets/example-paved-road-animated.html
+  s_b2c89a36dceba8::t_dc35884eff538a 15,18-19,201,215-217,234-236,278-281,288-290,298,313,321,325
+skills/impeccable/reference/adapt.native.md
+  s_b2c89a36dceba8::t_dc35884eff538a 51,53
+skills/diagram-design/references/type-db-schema.md
+  s_b2c89a36dceba8::t_dc35884eff538a 11-14,18,22
+skills/diagram-design/references/type-polar.md
+  s_b2c89a36dceba8::t_dc35884eff538a 90-92,112
+skills/diagram-design/assets/example-line.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,69,73,76-83,99-100
+skills/diagram-design/assets/example-venn-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 85,101
+skills/diagram-design/references/type-wardley.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8-9,12
+skills/qmd/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 10,204-270,350-352
+skills/diagram-design/assets/example-layers.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,91-93,95
+skills/diagram-design/assets/example-bump-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 116
+skills/diagram-design/references/semantic-patterns.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,19,123,135-147
+  s_b2c89a36dceba8::t_c0c5e9fc5045fc 148
+skills/diagram-design/assets/example-bar.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,89-90,112,121
+skills/ponytail/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 4-9,15,17,19,21,23,25,27-32,34-42,44,46,48-52
+plugins/pi-loom-mermaid/src/loom-mermaid/graph.ts
+  s_b2c89a36dceba8::t_51262ec923c1d7 166-167
+skills/diagram-design/assets/example-loop.html
+  s_b2c89a36dceba8::t_dc35884eff538a 11-12,45,47
+skills/diagram-design/assets/example-dp-security-matrix-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 8,13-14
+skills/diagram-design/assets/example-tree-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,78-80,141
+skills/impeccable/reference/adapt.md
+  s_b2c89a36dceba8::t_dc35884eff538a 31,164,168,170,191-197,232
+skills/diagram-design/references/type-fishbone.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7-9
+skills/diagram-design/assets/example-flowchart-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,17-19,51,69,72-73,75-76,78-79,81-82,85,94-95,98,104-105,107-109,113,130
+skills/diagram-design/assets/template-motion.html
+  s_b2c89a36dceba8::t_dc35884eff538a 7,14-15,18,45-52,170-174,191-200,202-205,207-230,232-236
+skills/diagram-design/assets/example-high-level-vertical.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,66,128-132,139-142,148,239-242,245-246,311,314
+skills/impeccable/reference/extract.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,34,62
+skills/diagram-design/assets/example-gantt-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/assets/example-data-flow-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,48,80,139
+skills/diagram-design/assets/example-pyramid-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,63,69,75,78,81,90
+skills/diagram-design/assets/example-flowchart.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,31-32,54-58,66-69,75,93,96-97,99-100,102-103,105-106,109,118-119,122,128-129,131-133,137,154,160
+skills/diagram-design/assets/example-timeline.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,82,108-110,115-117,128
+skills/show-me/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-datalake-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 97-100,104
+skills/diagram-design/assets/example-architecture.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,85-87,89,103,105-106,108-109,113-115,123,130-133,157,169,175
+skills/diagram-design/references/type-sankey.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5-7,16,19
+skills/diagram-design/assets/example-import-drawio.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,66,74,77,80,100,103,106,109,112,115,118,122,126,131,165,174
+skills/diagram-design/assets/example-swimlane.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,94-95,100-101,106-107,109-110,112-113,147,158,167
+skills/diagram-design/references/output-spec.md
+  s_b2c89a36dceba8::t_dc35884eff538a 53,57-104,123-164,227,241,267-268
+skills/diagram-design/assets/example-layers-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,72-74,76
+skills/diagram-design/assets/example-sankey.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,91-92,140
+skills/diagram-design/references/type-scatter.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,11-13,19-20,23-24,46,49,57,64,72,77,80,83,86,122,125,150,153,156,159
+skills/diagram-design/assets/example-fishbone.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,77,114-115,128-130,141,147
+skills/diagram-design/assets/example-beeswarm.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,356,377
+skills/diagram-design/references/type-er.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9-10,12
+test/pi-loom-mermaid-fixtures.test.ts
+  s_b2c89a36dceba8::t_fc4ac921c872d1 251-253
+  s_b2c89a36dceba8::t_d326f2758b7dad 234-235
+  s_b2c89a36dceba8::t_bc1df36707e296 225,231
+  s_b2c89a36dceba8::t_706954eebadd67 108-109,190-224,226-230,232-233,236-240,247-248
+skills/diagram-design/references/type-quadrant.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7,28,51-52,55-58,75
+skills/diagram-design/assets/example-data-flow.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,47,65,78,82,99-100,123,138
+skills/diagram-design/references/type-bar.md
+  s_b2c89a36dceba8::t_dc35884eff538a 11-14,22,24,26,29,48,59-61,64,66,72,80-85,90,94,107-108
+skills/diagram-design/references/animation.md
+  s_b2c89a36dceba8::t_dc35884eff538a 107-108,111,125
+skills/impeccable/reference/document.md
+  s_b2c89a36dceba8::t_dc35884eff538a 20,23,71-73,80,330,371,390
+skills/diagram-design/references/type-line.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,22,24,28,42,44,58,72-74,96-97,102-108,111,155,184-188,207-277,291,313-316,332-334
+skills/diagram-design/assets/example-dp-integration.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/assets/example-wardley-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,51,83,91,118-119
+skills/diagram-design/assets/example-process-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,13,40,61
+skills/diagram-design/assets/example-polar.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,88-89
+skills/diagram-design/assets/example-uml-class.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,83,85,110-114
+skills/impeccable/reference/degraded/manual-edit-applier.md
+  s_b2c89a36dceba8::t_dc35884eff538a 2,24,49-50
+skills/diagram-design/references/type-gantt.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7,10-11,20-22,26-28
+skills/diagram-design/assets/example-bubble.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,99,140
+skills/diagram-design/assets/example-org-chart-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 4,26-27,42,44
+skills/terraform-engineer/references/best-practices.md
+  s_b2c89a36dceba8::t_dc35884eff538a 241
+skills/diagram-design/assets/example-journey-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,71,77,92-93,95-96,111-112,115
+skills/diagram-design/assets/example-high-level.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,66,109-113,120-121,124,127,129,132,135,228-231,234-235,290,293
+skills/diagram-design/assets/example-swimlane-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 94-95,100-101,106-107,109-110,112-113
+cli/loom/setup-catalog.json
+  s_b2c89a36dceba8::t_dc35884eff538a 649-659,675,735,757,912
+  s_b2c89a36dceba8::t_ea98dbad329249 648
+skills/diagram-design/assets/example-high-level-vertical-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,52,87-90,94-95,97,150-155,193,195
+skills/diagram-design/assets/example-tree-block-decomposition.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,87,92-93
+skills/browser-usage/references/commands.md
+  s_b2c89a36dceba8::t_dc35884eff538a 31-34,55-56,59-60,77,85-87,118-119,123-124,131,135-140,143-144,152-154,158-159,163-165,171-172,199,262-263,337-338,344,351-354,377-386,392-402,441,450-451,459,462,464,473-474,528,531-532,561-564,566,572-573
+skills/diagram-design/references/import-mermaid.md
+  s_b2c89a36dceba8::t_dc35884eff538a 10,24,26-29,71,100,103,114,132-137
+skills/diagram-design/assets/example-dependency-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,50,91,93,198
+skills/diagram-design/assets/example-deployment-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12,14,59,83,96,102,135-137,157,172
+skills/diagram-design/assets/example-kanban-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,71-72,100-101,142,151
+skills/diagram-design/references/type-high-level.md
+  s_b2c89a36dceba8::t_dc35884eff538a 112,116,118,130,141,155,175,194,235,237,247-250,256-259,396,398-415,417-422
+skills/diagram-design/assets/example-timeline-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,63,89-91,96-98,109
+skills/impeccable/reference/quieter.md
+  s_b2c89a36dceba8::t_dc35884eff538a 31,33,44,57,83,99
+skills/diagram-design/assets/example-kanban.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,89-90,118-119,160,169
+skills/diagram-design/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,11,13,21,23,25,27,31,52,56,58,79,83,87-89,99,104-105,109,111,114,126,164,172,176-177,191,193,195,211,213-214,218,220-225,231,243,245,251,288-293,298-300,323,325,327,341,343,347,356,361,365,381,383-388,392,394
+skills/api-design/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 307
+skills/impeccable/reference/polish.md
+  s_b2c89a36dceba8::t_dc35884eff538a 22,32,35,95,98-105
+skills/diagram-design/assets/example-deployment-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 70,90,92,97,103,112,179
+skills/diagram-design/references/type-deployment.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9-11,13,15
+skills/impeccable/reference/live-setup.md
+  s_b2c89a36dceba8::t_dc35884eff538a 1,35,37,45-46,50,71,83,98,102,104
+skills/diagram-design/assets/example-nested-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 6,10,37-38,43-44,63,79,100,117,130
+skills/diagram-design/assets/example-gantt.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,105,107-108,126
+skills/diagram-design/references/type-journey.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5-6,11-15,18
+skills/diagram-design/assets/example-er.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,127-131,182
+skills/diagram-design/references/type-dp-integration.md
+  s_b2c89a36dceba8::t_dc35884eff538a 60-61,181,192,202-206,212-216,237,309-321
+skills/impeccable/reference/visualize.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,5,9,11-15,17,19,27,29,33,35,37,39,41,43,45,47
+skills/diagram-design/assets/example-dependency.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,110,112,217
+skills/impeccable/reference/distill.md
+  s_b2c89a36dceba8::t_dc35884eff538a 24,26,37,44,51,73,77,86,111
+skills/diagram-design/assets/example-medallion-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,65,78,82,134-136
+skills/diagram-design/assets/template-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 7,16,32-35,57-65,74-81,83-89,91,93,95-96
+skills/diagram-design/assets/example-data-flow-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,67,85,98,102,119-120,143,158
+skills/impeccable/reference/degraded/finish-reviewer.md
+  s_b2c89a36dceba8::t_dc35884eff538a 2,14,19-20,22-24,30
+skills/impeccable/reference/doctor.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,16,29,41,45-48,53,58
+skills/diagram-design/assets/example-architecture-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12,14,59,75-76,78,92,94-95,97-98,102-104,112,119-122,146,158,164
+skills/browser-usage/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 14-25,33,64,82,98-99,102-103,144,154,160,198-202,209-212,242-251,259,338-339,342-343,359-362,402,408-410,447-448,464-465,500-501,510,513,517,519,526-527,572-581
+  s_b2c89a36dceba8::t_e11e77216d246f 582
+skills/diagram-design/assets/example-loop-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 11-12,46-47
+skills/diagram-design/assets/example-state-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,50,62,78,108-110
+skills/diagram-design/references/type-loop.md
+  s_b2c89a36dceba8::t_dc35884eff538a 63
+skills/impeccable/reference/onboard.md
+  s_b2c89a36dceba8::t_dc35884eff538a 26,170,198-199,206-209,212,214,235
+skills/diagram-design/assets/index.html
+  s_b2c89a36dceba8::t_dc35884eff538a 46,52,54,66,73,97-101,133,144,169-210,212-224,231-235,242,248-249,264-283,288-305,307-316,319-322,325-328,331,334,337,340-358,360-361,363-364,366-367,369-370,372-373,375-376,378-379,381-382,384-385,387-388,390-391,393-394,396-397,399-400,402-403,405-406,408-409,411-412,414-415,417-418,420-421,423-424,426-427,429-430,432-433,435-436,438-439,441-442,444-492,495,498,501,504,507,510,513,516,519,522-523,527-528,544-601,606-608,629-630,633,654,660
+skills/show-me/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-dp-integration-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/assets/example-radar.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,110,113-117,123
+skills/diagram-design/assets/example-treemap-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,60,103
+skills/impeccable/reference/audit.native.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,105,121-122,124,130,132,134,140-150
+skills/impeccable/reference/audit.md
+  s_b2c89a36dceba8::t_dc35884eff538a 14,50-51,56-63,69-70,81-82,112,128-129,131,137,139,141,147-157
+skills/diagram-design/assets/example-radar-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,84,86-90,95
+skills/diagram-design/assets/example-slopegraph-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,100-103,107-109,120-121
+skills/diagram-design/assets/template.html
+  s_b2c89a36dceba8::t_dc35884eff538a 7,14,16,32-35,57-65,74-81,83-89,91-92,94,96-97
+skills/diagram-design/references/type-dependency.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8-10,14,36
+skills/diagram-design/assets/example-dependency-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 72
+skills/browser-usage/references/profiling.md
+  s_b2c89a36dceba8::t_dc35884eff538a 66,86
+skills/diagram-design/assets/example-import-mermaid.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,27,32,34,39,45-51,53-55,62,65
+skills/diagram-design/assets/example-org-chart.html
+  s_b2c89a36dceba8::t_dc35884eff538a 4,26-27,42,44
+skills/diagram-design/references/onboarding.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9-11,32-34,54-65,178,359-368
+skills/diagram-design/assets/example-beeswarm-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,366,387
+skills/diagram-design/assets/example-fishbone-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,57,88-89,101-103,113,119
+skills/diagram-design/assets/example-venn.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,82
+skills/diagram-design/assets/template-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 7,17,20-21,24,83-91,206,236,238,241-242,253,255-256,263-265,279,288,292,295-296,302,324-326,340,352,359,365
+skills/diagram-design/references/type-architecture.md
+  s_b2c89a36dceba8::t_dc35884eff538a 24,27-28,32-34,60,62-63,68-101,107-109,115-117
+skills/skill-doctor/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,92,96-97,99,105-106,110-111,113,115,135,147-154
+skills/diagram-design/references/primitive-annotation.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8-10,13,15,28-30
+skills/impeccable/reference/android.md
+  s_b2c89a36dceba8::t_dc35884eff538a 45
+skills/impeccable/scripts/live-browser-dom.js
+  s_b2c89a36dceba8::t_dc35884eff538a 67-86,88-97,112-236,238-242,283-291,298,303-307,312
+skills/diagram-design/references/type-swimlane.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5-6,8
+skills/impeccable/scripts/live-browser-session.js
+  s_b2c89a36dceba8::t_dc35884eff538a 11-42,45-49,82-85,99,113-125,128-130,134,137-144,182
+skills/diagram-design/references/type-layers.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9-12,14
+skills/diagram-design/assets/example-tree-block-decomposition-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,68,73-74
+skills/diagram-design/assets/example-it-state-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,41,53-55,59-60,72-74,78-79,82
+plugins/pi-loom-mermaid/src/loom-mermaid/diagrams/c4.ts
+  s_b2c89a36dceba8::t_beac7d2c2fb3da 9-10,18,35-41,60,64-65,70,81-84
+  s_b2c89a36dceba8::t_148036a5b524df 88-89
+skills/blueprint/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 16
+skills/diagram-design/assets/example-nested.html
+  s_b2c89a36dceba8::t_dc35884eff538a 6,14,59,62-63,82,98,123
+skills/impeccable/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3-7,10,13-15,19-23,29,45-70,75-77,80-82,84,86,88,90
+skills/browser-usage/references/video-recording.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,12-14,20-25,28-29,50,53-55,60-98,101-113,153,233-235,241,243-244
+skills/diagram-design/assets/example-process.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,13,37,58
+skills/diagram-design/references/type-timeline.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7,9
+skills/diagram-design/references/profiles.md
+  s_b2c89a36dceba8::t_dc35884eff538a 56,91
+plugins/pi-loom-mermaid/src/loom-mermaid/diagrams/xychart.ts
+  s_b2c89a36dceba8::t_bfbfa825854c5c 2-6,11-12,18-57,59-78,95,117-120
+  s_b2c89a36dceba8::t_17f8b6e2145ecd 58
+skills/diagram-design/assets/example-dp-integration-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10
+skills/diagram-design/references/type-treemap.md
+  s_b2c89a36dceba8::t_dc35884eff538a 15,22-28,32-33,46,48-50,53,70-129,135-137
+skills/diagram-design/references/style-guide.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5,22,35-50,103,106-126,171-184,228
+skills/diagram-design/assets/example-sequence.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,75,122,149,162-164,172,178-180,188,200,216
+skills/diagram-design/references/type-sequence.md
+  s_b2c89a36dceba8::t_dc35884eff538a 30,34,38,45,48-50,54,60,68-69,73,90,102,108,118
+plugins/pi-loom-mermaid/src/loom-mermaid/labels.ts
+  s_b2c89a36dceba8::t_148036a5b524df 226,254-256,258-261,302-304,339-341
+skills/security-review/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/assets/example-sequence-oauth.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,73,130,132,178-180,186-188,206,222
+skills/diagram-design/assets/example-dp-security-matrix.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,20-21
+skills/diagram-design/scripts/self_check.py
+  s_b2c89a36dceba8::t_dc35884eff538a 10-12,32-116,130,132,147-151,161-162,246-409,457-490,534-536,541-569,676,681,686-689,691,700-704,709
+skills/diagram-design/assets/example-swimlane-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,50,75-76,81-82,87-88,90-91,93-94,128,139,148
+skills/diagram-design/assets/example-it-state-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,21-22,40,46,50,53,57-58
+skills/diagram-design/references/type-radar.md
+  s_b2c89a36dceba8::t_dc35884eff538a 10-11,47,56-65,75
+skills/impeccable/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 3-4
+skills/impeccable/reference/new-work.md
+  s_b2c89a36dceba8::t_dc35884eff538a 5-6,14,21,28,40,42,46,48,50,54,58-60,64-66,70-72,74,76,80,86-88,90-92,95-98,101,107,111,113,115,117,121-125
+skills/diagram-design/assets/example-flowchart-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 31-32,54-58,66-69,96-97,99-100,102-103,105-106,109,118-119,122,128-129,131-133,137,160
+skills/diagram-design/assets/example-journey.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,93,99,118-119,121-122,139-140,143
+skills/diagram-design/assets/example-queue-animated.html
+  s_b2c89a36dceba8::t_dc35884eff538a 15,18-19,211,250-251,272-273,276,280-281,284-285,288-291,297,300-301,308,340,344,352,356
+skills/diagram-design/assets/example-line-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,62-65,76
+skills/browser-usage/references/proxy-support.md
+  s_b2c89a36dceba8::t_dc35884eff538a 64-66,185-188,191-192,195
+plugins/pi-loom-mermaid/README.md
+  s_b2c89a36dceba8::t_5a05fd33693070 52-77
+skills/diagram-design/assets/example-polar-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,98-99
+skills/impeccable/reference/optimize.md
+  s_b2c89a36dceba8::t_dc35884eff538a 20,235,237,257
+plugins/pi-loom-mermaid/src/loom-mermaid/diagrams/flowchart.ts
+  s_b2c89a36dceba8::t_148036a5b524df 340,347
+skills/explain-simply/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 12-22
+skills/impeccable/reference/overdrive.md
+  s_b2c89a36dceba8::t_dc35884eff538a 10,17,22,24,60,97
+skills/impeccable/scripts/command-metadata.json
+  s_b2c89a36dceba8::t_dc35884eff538a 7,22-25,91
+skills/browser-usage/templates/capture-workflow.sh
+  s_b2c89a36dceba8::t_dc35884eff538a 30
+skills/diagram-design/assets/example-architecture-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 70,84,86,88,96,104-105,107-108,112,114,122,168,171
+skills/impeccable/reference/bolder.md
+  s_b2c89a36dceba8::t_dc35884eff538a 9,33
+test/pi-loom-mermaid.test.ts
+  s_b2c89a36dceba8::t_86baac816ec753 1079-1085
+  s_b2c89a36dceba8::t_268150f9118c88 587
+  s_b2c89a36dceba8::t_fc4ac921c872d1 1095-1111,1117-1125
+  s_b2c89a36dceba8::t_51d1f1b7ea9e38 948-958,1047-1051,1053-1054
+  s_b2c89a36dceba8::t_7f187e342339f3 1064
+  s_b2c89a36dceba8::t_583b906171fae5 586
+  s_b2c89a36dceba8::t_ea4d7fa4e9d110 1112-1116
+  s_b2c89a36dceba8::t_75cbbe2df4168d 668-669
+  s_b2c89a36dceba8::t_13d2d81ac565d8 1086-1094
+  s_b2c89a36dceba8::t_bfbfa825854c5c 1052
+  s_b2c89a36dceba8::t_d76682e8baa19f 1055,1126-1148
+  s_b2c89a36dceba8::t_b77eaddf5601df 1059,1072-1073
+  s_b2c89a36dceba8::t_17f8b6e2145ecd 1056-1058,1060-1063,1065-1071,1074-1078
+skills/browser-usage/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 8
+skills/impeccable/reference/critique.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,7-8,11,26,33-34,39,41,44,46,55,57-61,67,71,77,85,88,90-93,95,97,99,101,103,105,114,117,147,164,167,169,206,208,212,216-217,219,225,238,240,244,248,262,264,274-275,279,286,292,298,300
+skills/browser-usage/templates/form-automation.sh
+  s_b2c89a36dceba8::t_dc35884eff538a 22-23,49
+skills/ticket-overview/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 15,22,41,51-53,65,72-73,76
+skills/diagram-design/assets/example-sequence-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 16,19-20,200,247,274,287-289,297,303-305,313,325,341
+skills/diagram-design/assets/example-gantt-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,84,86-87,98
+scripts/mermaid-metrics.ts
+  s_b2c89a36dceba8::t_2e37beca80508c 150-151
+  s_b2c89a36dceba8::t_19c39fc76d483b 159-170
+  s_b2c89a36dceba8::t_872e7f49f31b0f 49-50,85-87,90-91,148,154,156-157,211-212,230-233,246-253
+  s_b2c89a36dceba8::t_68b9eca7633285 88-89,94-95,149,152-153,155,158,214,234,239
+  s_b2c89a36dceba8::t_be53c8c9b10eff 51,92-93,213,235-238
+  s_b2c89a36dceba8::t_cf447d53274abc 171-172,240
+skills/diagram-design/references/type-venn.md
+  s_b2c89a36dceba8::t_dc35884eff538a 8,10-12
+skills/diagram-design/assets/example-ridgeline.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,74,95-96
+skills/diagram-design/references/type-pyramid.md
+  s_b2c89a36dceba8::t_dc35884eff538a 16-17,22
+skills/impeccable/reference/degraded/documenter.md
+  s_b2c89a36dceba8::t_dc35884eff538a 2,8,12,18,24
+skills/diagram-design/assets/example-datalake-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,57,66,72,80,83-87,90,137-140,143-144,201,209
+skills/diagram-design/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/diagram-design/references/doctor.md
+  s_b2c89a36dceba8::t_dc35884eff538a 33-38,44-47,54,67,73,125
+plugins/pi-loom-mermaid/src/loom-mermaid/paint.ts
+  s_b2c89a36dceba8::t_f35159b84e09e8 65,341,348-352,355-367,387-388
+  s_b2c89a36dceba8::t_872e7f49f31b0f 62,67
+  s_b2c89a36dceba8::t_50287f14daf504 347
+  s_b2c89a36dceba8::t_8ac214a1c5ec24 353-354
+  s_b2c89a36dceba8::t_66bb51753152e1 368-374
+  s_b2c89a36dceba8::t_51042839ac9396 375-379,381-386
+  s_b2c89a36dceba8::t_1b555e155a204d 380
+skills/skill-doctor/scripts/render_report.py
+  s_b2c89a36dceba8::t_dc35884eff538a 242-243,273-274,466-467
+skills/impeccable/reference/live.md
+  s_b2c89a36dceba8::t_dc35884eff538a 7,11,13-15,18-19,25,36,46,50-51,59,62,66-72,79-81,84,100,104,121-129,132,136,177,183-184,215,217,256,261,268,275,281,283-284,288,295,299,301,305,309,323-324,327,331,336,339,343
+skills/impeccable/scripts/live-browser.js
+  s_b2c89a36dceba8::t_dc35884eff538a 16-20,23,33-40,73-76,80-94,114,127-132,149-152,163-165,193-200,222,228-230,251,293,315,320-324,329,898-904,906,988-991,1013-1016,1018,1038-1048,1052-1054,1738,2104,2111-2120,2128,2199,2206,2504,2536,2590,2640,2720,2835,2856,2957-2962,2975,3156-3161,3238,3298-3345,3357-3364,3389,3400,3404,3431,3438-3439,3448,3468,3828,3836-3837,3863,3869-3870,3882-4031,4160,4235,4240-4241,4297,4304,4307,4312-4329,4331-4337,4340-4343,4345-4346,4352,4356,4370,4375-4376,4384,4403,4450,4462,4464,4480-4481,4518,4520,4581,4625-4629,4770-4777,4807,4977,5016-5056,5058,5162,5173-5175,5184,5203,5242-5243,5307,5358,6123,6255,6480,6484-6485,6518-6648,6666-6700,6713-6714,6739,6741,6743-6744,6747-6760,6764-6765,6896,6906,6998-7001,7004,7007,7010,7016-7090,7234-7269,7299,7383-7386,7421-7829,7839,7850,7852-7862,7868,7872-7874,7878-7880,7938,7943-7947,8004,8065,8111-8119,8141-8148,8243-8247,8298,8316,8321,8344-8345,8401-8408,8411,8482-8488,8508,8513,8528,8571,8597-8614,8675,8757-8762,8767,8774-8775,8784-8815,8819,8991,9051-9052,9093-9096,9184-9192,9339-9344,9346-9353,9360,9385-9394,9417,9457,9463,9469-9472,9491,9528,9536-9537,9550,9572,9598,9607-9612,9621,9623-9624,9630,9657-9660,9664-9674,9676,9680,9682,9693,9696,9703,9712,9715-9716,9737-9738,9746-9750,9752-9770,9772,9835,9838,9926-9931,9989,10044,10083-10084,10091,10103-10107,10109,10112-10129,10131-10149,10151,10170-10171,10188,10190,10207,10211-10233,10259-10373,10377-10379,10399,10453-10460,10477-10494,10499-10507,10586-10604,10622,10660,10677,10789-10793,10951-10955,11164,11199,11248-11250,11262,11265,11341,11352-11353,11600-11603,11638,11832,11953-11967,12007-12010,12015,12031-12034,12084,12114-12115,12213,12228,12298,12301,12347,12382,12388-12393,12421-12423,12460,12481-12501,12505-12510,12620-12626,12641,12679,13815-13817,13825-13832,13846-13849,13852-13853,13855-13863,13882,13887,13891-13892,13894-13903,13905,13908,13915
+skills/security-review/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 127-129,131,136-139
+  s_b2c89a36dceba8::t_3a312277df8d1a 140
+skills/diagram-design/assets/example-it-state.html
+  s_b2c89a36dceba8::t_dc35884eff538a 12-13,31,36,53,77,79,93,101,111,113,121,123
+skills/api-design/deps.yml
+  s_b2c89a36dceba8::t_dc35884eff538a 4
+skills/code-review/SKILL.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,11,60,74,76,78,80
+skills/diagram-design/assets/example-scatter-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,80,82,87
+skills/diagram-design/scripts/drawio_extract.py
+  s_b2c89a36dceba8::t_dc35884eff538a 15,27,45-46,179,356-357,359-361,385-388,414-415,419-440,443,449,466-468,495-496,498-528,539,554-557,565-566,575-585,601,604-605,619-620,774-775,778,784-788,921,966-969
+skills/diagram-design/assets/example-bar-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,64,72,78
+skills/diagram-design/assets/example-state.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,81,97,127-129
+skills/diagram-design/assets/example-db-schema-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,47,54-55,61,65,71-72,77-78,154-155,234-240,243,245-259,278
+skills/diagram-design/references/import-drawio.md
+  s_b2c89a36dceba8::t_dc35884eff538a 27-34
+skills/diagram-design/assets/example-timeline-dark.html
+  s_b2c89a36dceba8::t_dc35884eff538a 82
+skills/diagram-design/assets/example-ridgeline-full.html
+  s_b2c89a36dceba8::t_dc35884eff538a 10,84,105-106
+plugins/pi-loom-mermaid/src/loom-mermaid/layout.ts
+  s_b2c89a36dceba8::t_37e4f70de73ce5 1812-1819,2300,2307-2311
+  s_b2c89a36dceba8::t_75845b719d724f 1870,1872
+  s_b2c89a36dceba8::t_97865588c47ca6 731,733-734
+  s_b2c89a36dceba8::t_7d8585863582d1 1498
+  s_b2c89a36dceba8::t_f35159b84e09e8 156-157,2273,2277-2284
+  s_b2c89a36dceba8::t_2e37beca80508c 1871
+  s_b2c89a36dceba8::t_ff9f185f89768a 197-199,247-249,258,1168-1190,1300
+  s_b2c89a36dceba8::t_13d2d81ac565d8 1500
+  s_b2c89a36dceba8::t_a321d30843a222 307,718-727,736-741,2051
+  s_b2c89a36dceba8::t_0fda561964f9c5 1502-1504
+  s_b2c89a36dceba8::t_583b906171fae5 1278-1279,1665
+  s_b2c89a36dceba8::t_268150f9118c88 1276-1277,1685
+  s_b2c89a36dceba8::t_27dde462c930ac 963-990
+  s_b2c89a36dceba8::t_c8b048b108451d 1528-1529
+  s_b2c89a36dceba8::t_8ea76410de05f4 1438-1439
+  s_b2c89a36dceba8::t_336a3440102e46 1505,1515-1521,1809,2233-2234
+  s_b2c89a36dceba8::t_37a219b7d89443 1506-1514
+  s_b2c89a36dceba8::t_a030319a83bdb2 2078
+  s_b2c89a36dceba8::t_01443d416e6a0a 2271-2272,2274-2276
+  s_b2c89a36dceba8::t_7e791630cfe518 728-730,732,735
+skills/diagram-design/assets/example-bump.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,116,118-122,133-134
+skills/diagram-design/assets/example-wardley.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,69,107,117,145-146
+skills/impeccable/reference/layout.md
+  s_b2c89a36dceba8::t_dc35884eff538a 28,74
+skills/diagram-design/assets/example-db-schema.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,66,73-74,80,84,90-91,96-97,173-174,253-259,262,264-278,297
+skills/diagram-design/references/type-it-state.md
+  s_b2c89a36dceba8::t_dc35884eff538a 135
+skills/impeccable/reference/craft-floor.md
+  s_b2c89a36dceba8::t_dc35884eff538a 3,7,35,39
+skills/diagram-design/assets/example-datalake.html
+  s_b2c89a36dceba8::t_dc35884eff538a 14,66,77,84,103,109,123,179-182,185-186,252,264
+skills/diagram-design/references/primitive-icons.md
+  s_b2c89a36dceba8::t_b747b56298a651 1-827
+skills/impeccable/reference/component-review.md
+  s_866e4ac6601e40::t_cae7789af11e5c 1-63
+skills/impeccable/reference/critique-rubric.md
+  s_866e4ac6601e40::t_575fe9496ee0bb 1-496
+skills/impeccable/reference/degraded/motion-reviewer.md
+  s_866e4ac6601e40::t_03e6aba7cbfc46 1-29
+skills/impeccable/reference/foundations.md
+  s_866e4ac6601e40::t_af1a4fcecc8b5d 1-44
+skills/impeccable/reference/generate.md
+  s_866e4ac6601e40::t_e83d8ee543d675 1-101
+skills/impeccable/reference/mode-operate.md
+  s_866e4ac6601e40::t_19e11d7d16d60a 1-21
+skills/impeccable/reference/mode-persuade.md
+  s_866e4ac6601e40::t_35cea8c5bbadcd 1-19
+skills/impeccable/reference/mode-read.md
+  s_866e4ac6601e40::t_918434474ea377 1,3,5,7,9,11,13,15,17,19,21
+skills/impeccable/reference/new-work-comp.md
+  s_866e4ac6601e40::t_140063d4704bd2 1-24
+skills/impeccable/reference/new-work-world.md
+  s_866e4ac6601e40::t_91d00ebfe8f41e 1,3,5,7-11,13,15-16,18,20
+skills/impeccable/reference/region-map.md
+  s_866e4ac6601e40::t_b5dc542966a5ba 1-26
+skills/impeccable/scripts/VERSION
+  s_866e4ac6601e40::t_be139d10b1b2de 1
+skills/impeccable/scripts/data/font-index-failures.json
+  s_866e4ac6601e40::t_d1144114ae3c5c 1-121
+skills/impeccable/scripts/data/font-index.json
+  s_866e4ac6601e40::t_2cc841cabd6d92 1
+skills/impeccable/scripts/engine-checksums.txt
+  s_866e4ac6601e40::t_04148f344b10ff 1-9
+skills/impeccable/scripts/impeccable
+  s_866e4ac6601e40::t_ceff965d700342 1-19,21-32,34-38,40-55,57-80,83-100,102-111,113-115,117-136,138-141,143-181,183-189,191-222,224-234,236-246,248-342
+skills/impeccable/scripts/impeccable.cmd
+  s_866e4ac6601e40::t_fc744d2045c305 1-363
+skills/impeccable/scripts/live-browser-ignores.js
+  s_866e4ac6601e40::t_6e0f04bfea256a 2,4-9,11-22,24-36,38-45,48-54,57-75,77-91,93-95,98-127,129-138,140-153,155-157,160-170,172-173,176-183,185-186,189-210,213-236,239,242-246
+ai-docs/loom-redesign.md
+  s_579ec55bd140f3::t_8529421e2dfce7 1-377,379-437,439-620
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "3729588f1dfcb097552aa94552a28761236900ae",
+  "prompts": {},
+  "sessions": {
+    "s_579ec55bd140f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6989ab02-fa69-417f-abfd-19e5af789057",
+        "model": "unknown"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_866e4ac6601e40": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1c3efc89-7c29-4e9c-bca5-ade4bb5ce153",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    },
+    "s_b2c89a36dceba8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "777a2e21-240d-44d5-90f6-cdc488200c63",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "Yassin Chibrani - Derks <y.chibrani@gmail.com>"
+    }
+  }
+}
